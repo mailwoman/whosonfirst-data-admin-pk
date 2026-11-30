@@ -26,6 +26,12 @@
     "lbl:bbox":"73.88394,32.63783,73.92394,32.67783",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8971408091651: \"d443d815-eee4-4843-aed5-a97539e4ddb6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1380334
+        "gn:id":1380334,
+        "ovtr:id":"d443d815-eee4-4843-aed5-a97539e4ddb6"
     },
     "wof:country":"PK",
     "wof:geomhash":"36e9433397d713a87cebbb3d5b21b9ff",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242800929,
-    "wof:lastmodified":1566592150,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jalal Din",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

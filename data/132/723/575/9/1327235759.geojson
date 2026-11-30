@@ -26,6 +26,12 @@
     "lbl:bbox":"68.08833,27.605,68.12833,27.645",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8455688965792: \"9238643d-bc2e-4e0d-a317-686f7e17c3bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1357308
+        "gn:id":1357308,
+        "ovtr:id":"9238643d-bc2e-4e0d-a317-686f7e17c3bd"
     },
     "wof:country":"PK",
     "wof:geomhash":"fef17991e8e00cc3c9486f38f7ee4baa",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327235759,
-    "wof:lastmodified":1566582070,
+    "wof:lastmodified":1796066469,
     "wof:name":"Parial Khuawar",
     "wof:parent_id":1108692355,
     "wof:placetype":"locality",

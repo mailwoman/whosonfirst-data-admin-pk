@@ -26,6 +26,12 @@
     "lbl:bbox":"73.56486,32.98287,73.60486,33.02287",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8576272234976: \"d6a5e420-769f-45e2-8640-42b973b15882\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11068743
+        "gn:id":11068743,
+        "ovtr:id":"d6a5e420-769f-45e2-8640-42b973b15882"
     },
     "wof:country":"PK",
     "wof:geomhash":"9ae79ce86c9ab6d3f5f4b815d91e1af8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193013217,
-    "wof:lastmodified":1566589515,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pir Shah Wasan",
     "wof:parent_id":1108692227,
     "wof:placetype":"locality",

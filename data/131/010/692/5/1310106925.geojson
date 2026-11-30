@@ -26,6 +26,12 @@
     "lbl:bbox":"73.07007,33.98519,73.11007,34.02519",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8044607021196: \"b8c5f618-5fa5-4f06-a585-8b039b4facbe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1183676
+        "gn:id":1183676,
+        "ovtr:id":"b8c5f618-5fa5-4f06-a585-8b039b4facbe"
     },
     "wof:country":"PK",
     "wof:geomhash":"d00a472b2086f846427b5b398d1684df",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310106925,
-    "wof:lastmodified":1566590758,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baldher",
     "wof:parent_id":1108692205,
     "wof:placetype":"locality",

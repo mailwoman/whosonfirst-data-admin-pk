@@ -26,6 +26,12 @@
     "lbl:bbox":"74.01069,36.5239,74.05069,36.5639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8163575705974: \"3c3b4c3d-41d6-4d28-8d21-7700f4981423\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1184026
+        "gn:id":1184026,
+        "ovtr:id":"3c3b4c3d-41d6-4d28-8d21-7700f4981423"
     },
     "wof:country":"PK",
     "wof:geomhash":"dcf4d7893f03021b1bb1d170b2985f77",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1243168189,
-    "wof:lastmodified":1566592897,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bad Swat",
     "wof:parent_id":1108692187,
     "wof:placetype":"locality",

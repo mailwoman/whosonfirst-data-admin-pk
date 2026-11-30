@@ -26,6 +26,12 @@
     "lbl:bbox":"68.09329,26.23615,68.13329,26.27615",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8452555749004: \"07369649-bd89-4c29-9176-6157a7bdb0ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1178237
+        "gn:id":1178237,
+        "ovtr:id":"07369649-bd89-4c29-9176-6157a7bdb0ec"
     },
     "wof:country":"PK",
     "wof:geomhash":"9b526e1ae14d001d11736cec8ff459e4",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225837857,
-    "wof:lastmodified":1566595219,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Gouhra Marri",
     "wof:parent_id":1108692371,
     "wof:placetype":"locality",

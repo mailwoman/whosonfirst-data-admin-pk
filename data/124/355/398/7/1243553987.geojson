@@ -26,6 +26,12 @@
     "lbl:bbox":"73.69247,31.6078,73.73247,31.6478",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8023727460014: \"2a48dfcb-2b63-4c1d-bb52-f1173ec7e992\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1419768
+        "gn:id":1419768,
+        "ovtr:id":"2a48dfcb-2b63-4c1d-bb52-f1173ec7e992"
     },
     "wof:country":"PK",
     "wof:geomhash":"65ec4880350eb4c396c7221b785d77b9",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243553987,
-    "wof:lastmodified":1566592076,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goraewala",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

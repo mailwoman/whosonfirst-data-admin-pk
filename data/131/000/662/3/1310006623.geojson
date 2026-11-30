@@ -26,6 +26,12 @@
     "lbl:bbox":"72.4411,34.08184,72.4811,34.12184",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8632888298314: \"a47b5030-6c43-4d56-a4c7-76ea9368071a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1385076
+        "gn:id":1385076,
+        "ovtr:id":"a47b5030-6c43-4d56-a4c7-76ea9368071a"
     },
     "wof:country":"PK",
     "wof:geomhash":"acf6cf569cf4fd6a7ba545ba08762898",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310006623,
-    "wof:lastmodified":1566590435,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ismailabad",
     "wof:parent_id":1108692397,
     "wof:placetype":"locality",

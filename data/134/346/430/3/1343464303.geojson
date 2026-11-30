@@ -26,6 +26,12 @@
     "lbl:bbox":"74.20371,31.79846,74.24371,31.83846",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8309460827865: \"00adfced-76f2-4f9c-a3cd-b53d557a8498\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1330392
+        "gn:id":1330392,
+        "ovtr:id":"00adfced-76f2-4f9c-a3cd-b53d557a8498"
     },
     "wof:country":"PK",
     "wof:geomhash":"661cba8109b6ef716b2cfebc4bd07ec7",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343464303,
-    "wof:lastmodified":1566583743,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qila Ratianwala",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"74.16226,30.74635,74.20226,30.78635",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8506306610193: \"13d675d4-4b87-4d6a-b4bf-437aa241c50c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1421248
+        "gn:id":1421248,
+        "ovtr:id":"13d675d4-4b87-4d6a-b4bf-437aa241c50c"
     },
     "wof:country":"PK",
     "wof:geomhash":"3c8c95a56393b11aae4b71c9766f755f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243067385,
-    "wof:lastmodified":1566592021,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaim Shahwala",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

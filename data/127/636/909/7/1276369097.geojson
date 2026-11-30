@@ -26,6 +26,12 @@
     "lbl:bbox":"74.74235,32.04612,74.78235,32.08612",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8619752899643: \"09c63bfc-bc30-4b9b-8a1d-482e48d93e16\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11466167
+        "gn:id":11466167,
+        "ovtr:id":"09c63bfc-bc30-4b9b-8a1d-482e48d93e16"
     },
     "wof:country":"PK",
     "wof:geomhash":"a6079b7106e2173b4e8de392d7675b2b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276369097,
-    "wof:lastmodified":1566587977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kal Khana",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

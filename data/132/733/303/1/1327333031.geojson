@@ -26,6 +26,12 @@
     "lbl:bbox":"74.54917,32.58336,74.58917,32.62336",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8802521385640: \"a026e7c6-7134-4710-b980-18ab8fd3365d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1371929
+        "gn:id":1371929,
+        "ovtr:id":"a026e7c6-7134-4710-b980-18ab8fd3365d"
     },
     "wof:country":"PK",
     "wof:geomhash":"2b207783372ccf055fb6d5bc10c65172",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327333031,
-    "wof:lastmodified":1566582316,
+    "wof:lastmodified":1796066469,
     "wof:name":"Putlian da Chak",
     "wof:parent_id":1108692381,
     "wof:placetype":"locality",

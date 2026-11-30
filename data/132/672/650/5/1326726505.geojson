@@ -26,6 +26,12 @@
     "lbl:bbox":"75.15219,35.60029,75.19219,35.64029",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8906088391660: \"4fecc964-69de-4c41-9f14-ca0c42025e62\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11070579
+        "gn:id":11070579,
+        "ovtr:id":"4fecc964-69de-4c41-9f14-ca0c42025e62"
     },
     "wof:country":"PK",
     "wof:geomhash":"9398e50e055ffed5832d230dc50ba1f6",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326726505,
-    "wof:lastmodified":1566581557,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lashithing",
     "wof:parent_id":1108692133,
     "wof:placetype":"locality",

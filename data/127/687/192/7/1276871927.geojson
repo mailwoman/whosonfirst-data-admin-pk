@@ -26,6 +26,12 @@
     "lbl:bbox":"73.4781,33.30517,73.5181,33.34517",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8989785942434: \"66ca7c05-df64-4ca9-ba12-2a8048d07dc2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1171316
+        "gn:id":1171316,
+        "ovtr:id":"66ca7c05-df64-4ca9-ba12-2a8048d07dc2"
     },
     "wof:country":"PK",
     "wof:geomhash":"d8ad5a35f179aa397f8e7c7225195c43",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276871927,
-    "wof:lastmodified":1566586939,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malikpur",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"74.13057,32.0625,74.17057,32.1025",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8242540923450: \"1c3d1b05-e16f-4a89-96d6-1daff9a5ecd7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1413202
+        "gn:id":1413202,
+        "ovtr:id":"1c3d1b05-e16f-4a89-96d6-1daff9a5ecd7"
     },
     "wof:country":"PK",
     "wof:geomhash":"931c692842e3c5dc21c1950dedc94f90",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209520901,
-    "wof:lastmodified":1566588390,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kot Bhano Shah",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

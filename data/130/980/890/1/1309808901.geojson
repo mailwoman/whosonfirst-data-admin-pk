@@ -26,6 +26,12 @@
     "lbl:bbox":"74.23022,31.07959,74.27022,31.11959",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8920523564262: \"6e63d9bf-2a40-4e04-8524-1cc186c45163\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11510633
+        "gn:id":11510633,
+        "ovtr:id":"6e63d9bf-2a40-4e04-8524-1cc186c45163"
     },
     "wof:country":"PK",
     "wof:geomhash":"e0c7d4a56a4a2d7955709d0e1860710d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309808901,
-    "wof:lastmodified":1566591715,
+    "wof:lastmodified":1796066469,
     "wof:name":"Basti Chhaper",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

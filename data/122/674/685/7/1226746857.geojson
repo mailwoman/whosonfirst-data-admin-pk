@@ -26,6 +26,12 @@
     "lbl:bbox":"73.90275,31.34589,73.94275,31.38589",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8227265457399: \"87f7c66d-b739-4e6f-9a77-63983f1b31ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1388420
+        "gn:id":1388420,
+        "ovtr:id":"87f7c66d-b739-4e6f-9a77-63983f1b31ea"
     },
     "wof:country":"PK",
     "wof:geomhash":"afc2c14f98bfb9f15a7969952ca3a715",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226746857,
-    "wof:lastmodified":1566594283,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qila Mian Singh",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

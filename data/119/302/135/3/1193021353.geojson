@@ -26,6 +26,12 @@
     "lbl:bbox":"73.18491,31.78027,73.22491,31.82027",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8936801308806: \"c5164bf4-b258-48a6-9f34-dd434199ef06\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1389049
+        "gn:id":1389049,
+        "ovtr:id":"c5164bf4-b258-48a6-9f34-dd434199ef06"
     },
     "wof:country":"PK",
     "wof:geomhash":"9a20e7f33d47be5a7afe0e8f5c27341c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193021353,
-    "wof:lastmodified":1566589634,
+    "wof:lastmodified":1796066469,
     "wof:name":"Japianwala",
     "wof:parent_id":1108692155,
     "wof:placetype":"locality",

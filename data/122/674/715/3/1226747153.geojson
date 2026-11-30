@@ -26,6 +26,12 @@
     "lbl:bbox":"72.7846,31.0579,72.8246,31.0979",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8854282469811: \"8bf62e27-c58c-4558-a87d-b5e7a5d2b267\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1180994
+        "gn:id":1180994,
+        "ovtr:id":"8bf62e27-c58c-4558-a87d-b5e7a5d2b267"
     },
     "wof:country":"PK",
     "wof:geomhash":"7ec5505dfd44a241a9ca5830c929b51b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226747153,
-    "wof:lastmodified":1566594275,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Two Hundred Twenty-five Gugera Branch",
     "wof:parent_id":1108692413,
     "wof:placetype":"locality",

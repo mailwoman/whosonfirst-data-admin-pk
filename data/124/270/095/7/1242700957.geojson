@@ -26,6 +26,12 @@
     "lbl:bbox":"73.66183,32.09028,73.70183,32.13028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8398825267739: \"f4250c80-0f5e-4533-97cd-1b8b28a99f51\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1380246
+        "gn:id":1380246,
+        "ovtr:id":"f4250c80-0f5e-4533-97cd-1b8b28a99f51"
     },
     "wof:country":"PK",
     "wof:geomhash":"6c3dcbb93dbb764d567c74b886c3a1e6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242700957,
-    "wof:lastmodified":1566592643,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jaganwala",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

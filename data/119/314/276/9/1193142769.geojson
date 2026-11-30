@@ -26,6 +26,12 @@
     "lbl:bbox":"71.2546,31.63686,71.2946,31.67686",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8790398220301: \"ede062f5-a48e-4608-b380-f1de4ea219af\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7324577
+        "gn:id":7324577,
+        "ovtr:id":"ede062f5-a48e-4608-b380-f1de4ea219af"
     },
     "wof:country":"PK",
     "wof:geomhash":"618aadb4263d36cfbd2ce48a07b57f14",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1193142769,
-    "wof:lastmodified":1566589603,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhattianwala",
     "wof:parent_id":1108692143,
     "wof:placetype":"locality",

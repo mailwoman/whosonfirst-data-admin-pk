@@ -26,6 +26,12 @@
     "lbl:bbox":"74.39639,31.63109,74.43639,31.67109",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8050693554345: \"d2308a9f-7940-4ac8-a899-ab53fb960d3d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1331578
+        "gn:id":1331578,
+        "ovtr:id":"d2308a9f-7940-4ac8-a899-ab53fb960d3d"
     },
     "wof:country":"PK",
     "wof:geomhash":"1f1b61b8019d5ef79b2d469206e8613e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310210563,
-    "wof:lastmodified":1566590826,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rat Garh",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

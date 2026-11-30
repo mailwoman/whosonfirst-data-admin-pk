@@ -26,6 +26,12 @@
     "lbl:bbox":"74.10335,32.27998,74.14335,32.31998",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8486281964190: \"86ff0e49-06ba-42eb-a5b5-3f20b50e702d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11452158
+        "gn:id":11452158,
+        "ovtr:id":"86ff0e49-06ba-42eb-a5b5-3f20b50e702d"
     },
     "wof:country":"PK",
     "wof:geomhash":"753a451bd817a53d929979d5bc368182",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1210016141,
-    "wof:lastmodified":1566589394,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kot Nur",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

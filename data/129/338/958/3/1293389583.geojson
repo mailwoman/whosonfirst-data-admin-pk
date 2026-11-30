@@ -26,6 +26,12 @@
     "lbl:bbox":"74.22902,31.94466,74.26902,31.98466",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8562342138617: \"0868da70-bb21-44d5-a3c7-83bde57f810e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1330481
+        "gn:id":1330481,
+        "ovtr:id":"0868da70-bb21-44d5-a3c7-83bde57f810e"
     },
     "wof:country":"PK",
     "wof:geomhash":"1db1a3ef87553fdb8c8e751254fb75ba",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293389583,
-    "wof:lastmodified":1566584950,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chhajoke",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

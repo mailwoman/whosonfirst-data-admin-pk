@@ -26,6 +26,12 @@
     "lbl:bbox":"72.94317,33.79177,72.98317,33.83177",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8016220075867: \"38db386e-b520-438b-afce-b7129b9fa4a4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1338270
+        "gn:id":1338270,
+        "ovtr:id":"38db386e-b520-438b-afce-b7129b9fa4a4"
     },
     "wof:country":"PK",
     "wof:geomhash":"41e8e0cafe59bf6f649218ac1515e3a8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344057967,
-    "wof:lastmodified":1566584568,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saradhna",
     "wof:parent_id":1108692205,
     "wof:placetype":"locality",

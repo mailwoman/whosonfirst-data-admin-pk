@@ -26,6 +26,12 @@
     "lbl:bbox":"67.75991,26.62811,67.79991,26.66811",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8030992142032: \"cc7f2036-358a-4f64-b157-8474921d6f4b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1404571
+        "gn:id":1404571,
+        "ovtr:id":"cc7f2036-358a-4f64-b157-8474921d6f4b"
     },
     "wof:country":"PK",
     "wof:geomhash":"cf8df390509946573c242b3661dde166",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327435985,
-    "wof:lastmodified":1566583200,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nau Lakho",
     "wof:parent_id":1108692159,
     "wof:placetype":"locality",

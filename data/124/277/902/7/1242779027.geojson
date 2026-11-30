@@ -26,6 +26,12 @@
     "lbl:bbox":"72.34909,36.24226,72.38909,36.28226",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8157759203265: \"529bd82c-cbfd-4012-b868-039a224dd8bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1170384
+        "gn:id":1170384,
+        "ovtr:id":"529bd82c-cbfd-4012-b868-039a224dd8bc"
     },
     "wof:country":"PK",
     "wof:geomhash":"82e76761f1fcd6c68f62074af473fa06",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1242779027,
-    "wof:lastmodified":1566592678,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mairagram Number One",
     "wof:parent_id":1108692157,
     "wof:placetype":"locality",

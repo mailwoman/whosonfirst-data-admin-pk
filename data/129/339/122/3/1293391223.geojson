@@ -26,6 +26,12 @@
     "lbl:bbox":"71.61411,34.0023,71.65411,34.0423",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8405317145849: \"c4455aad-6789-4fea-bd57-4fd6006945e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1178851
+        "gn:id":1178851,
+        "ovtr:id":"c4455aad-6789-4fea-bd57-4fd6006945e1"
     },
     "wof:country":"PK",
     "wof:geomhash":"11c73fc22ac544e6c26bdb9ee61e5871",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293391223,
-    "wof:lastmodified":1566585229,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sardar Garhi",
     "wof:parent_id":1108692347,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"68.34171,25.09146,68.38171,25.13146",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8144053904359: \"7bc0fe46-7507-4898-945c-f2e9b4538623\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1169842
+        "gn:id":1169842,
+        "ovtr:id":"7bc0fe46-7507-4898-945c-f2e9b4538623"
     },
     "wof:country":"PK",
     "wof:geomhash":"58679d405f2968c182dcd3d844d4619e",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1360278335,
-    "wof:lastmodified":1566591208,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mulla Katiar",
     "wof:parent_id":1108692403,
     "wof:placetype":"locality",

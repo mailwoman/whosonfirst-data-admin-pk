@@ -26,6 +26,12 @@
     "lbl:bbox":"71.0194,30.83562,71.0594,30.87562",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8436693796586: \"5e29d270-ee46-4817-bde8-600cba56515c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1426672
+        "gn:id":1426672,
+        "ovtr:id":"5e29d270-ee46-4817-bde8-600cba56515c"
     },
     "wof:country":"PK",
     "wof:geomhash":"a3de4b7aaf5ca42305767d0e6be7d34b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1309928843,
-    "wof:lastmodified":1566591633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak One Hundred Fifty-seven",
     "wof:parent_id":1108692283,
     "wof:placetype":"locality",

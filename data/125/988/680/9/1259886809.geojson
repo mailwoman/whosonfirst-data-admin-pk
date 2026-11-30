@@ -26,6 +26,12 @@
     "lbl:bbox":"72.72673,34.94119,72.76673,34.98119",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8970373588756: \"6b5020e0-7e97-4112-8e92-e0cd90885934\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1183312
+        "gn:id":1183312,
+        "ovtr:id":"6b5020e0-7e97-4112-8e92-e0cd90885934"
     },
     "wof:country":"PK",
     "wof:geomhash":"161c029d9c2277e5738f11c2afc8c1d3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259886809,
-    "wof:lastmodified":1566593980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bar Kana",
     "wof:parent_id":1108692373,
     "wof:placetype":"locality",

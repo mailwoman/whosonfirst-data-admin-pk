@@ -26,6 +26,12 @@
     "lbl:bbox":"76.13816,34.6622,76.17816,34.7022",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8141637219131: \"88cfd8b3-4cf4-4363-8a63-d5d13067783b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1414480
+        "gn:id":1414480,
+        "ovtr:id":"88cfd8b3-4cf4-4363-8a63-d5d13067783b"
     },
     "wof:country":"PK",
     "wof:geomhash":"dbaaa51cd46437e12a82e86c95085f36",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259769009,
-    "wof:lastmodified":1566593636,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bielargo",
     "wof:parent_id":1108692133,
     "wof:placetype":"locality",

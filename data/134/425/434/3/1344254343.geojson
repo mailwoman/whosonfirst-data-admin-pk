@@ -26,6 +26,12 @@
     "lbl:bbox":"73.69613,33.00989,73.73613,33.04989",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8997104466601: \"51ff3240-dfd8-46c7-b422-1888e71be757\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1165237
+        "gn:id":1165237,
+        "ovtr:id":"51ff3240-dfd8-46c7-b422-1888e71be757"
     },
     "wof:country":"PK",
     "wof:geomhash":"600ca5de580a4ad533f905b0a883290c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1344254343,
-    "wof:lastmodified":1566583549,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sheihk Qureshian",
     "wof:parent_id":1108692227,
     "wof:placetype":"locality",

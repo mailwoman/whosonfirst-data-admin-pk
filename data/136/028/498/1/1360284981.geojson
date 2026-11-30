@@ -26,6 +26,12 @@
     "lbl:bbox":"73.35606,31.98239,73.39606,32.02239",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8248415764109: \"449a67cd-1b1d-4ceb-b374-ad3a6cad995f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1169575
+        "gn:id":1169575,
+        "ovtr:id":"449a67cd-1b1d-4ceb-b374-ad3a6cad995f"
     },
     "wof:country":"PK",
     "wof:geomhash":"962e018c51fa1ff1f8f4806d4508ed74",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360284981,
-    "wof:lastmodified":1566591327,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nabbu Rare",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

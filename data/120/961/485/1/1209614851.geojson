@@ -26,6 +26,12 @@
     "lbl:bbox":"72.8846,29.83402,72.9246,29.87402",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8033565505064: \"0289b227-22dd-4c0b-bb25-6d3ffe26241a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11491258
+        "gn:id":11491258,
+        "ovtr:id":"0289b227-22dd-4c0b-bb25-6d3ffe26241a"
     },
     "wof:country":"PK",
     "wof:geomhash":"43c9a79895f4508e5bcf7f0a5611c017",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209614851,
-    "wof:lastmodified":1566588775,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mari Shauq Shah",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

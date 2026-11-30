@@ -26,6 +26,12 @@
     "lbl:bbox":"73.32239,33.45998,73.36239,33.49998",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8747425505669: \"96fdaf2e-0388-4ab8-9d7b-c59da53aafd0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1106874
+        "gn:id":1106874,
+        "ovtr:id":"96fdaf2e-0388-4ab8-9d7b-c59da53aafd0"
     },
     "wof:country":"PK",
     "wof:geomhash":"5c425fbc11567c92e97eb5dd46505a95",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360107995,
-    "wof:lastmodified":1566591358,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhol Maira",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"67.82032,27.25908,67.86032,27.29908",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8207841152595: \"9355b44d-7257-4199-967a-3e14e6104ad7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11117716
+        "gn:id":11117716,
+        "ovtr:id":"9355b44d-7257-4199-967a-3e14e6104ad7"
     },
     "wof:country":"PK",
     "wof:geomhash":"c3992a09216a5c6ecda27ebde662c097",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293198911,
-    "wof:lastmodified":1566586440,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tharo Dipar",
     "wof:parent_id":1108692159,
     "wof:placetype":"locality",

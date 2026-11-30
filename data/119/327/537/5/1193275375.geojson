@@ -26,6 +26,12 @@
     "lbl:bbox":"73.79642,30.68193,73.83642,30.72193",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8549022789538: \"9f2397eb-7816-4b40-8566-417573f5d36b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1183857
+        "gn:id":1183857,
+        "ovtr:id":"9f2397eb-7816-4b40-8566-417573f5d36b"
     },
     "wof:country":"PK",
     "wof:geomhash":"7ecfbc4ccc13968a20504416ab01d77c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1193275375,
-    "wof:lastmodified":1566589705,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bahlolpur",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

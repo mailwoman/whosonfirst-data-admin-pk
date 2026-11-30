@@ -26,6 +26,12 @@
     "lbl:bbox":"73.88334,31.14527,73.92334,31.18527",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8676321727280: \"49151f7a-9e51-4b15-bbf2-08e87d82159d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1174196
+        "gn:id":1174196,
+        "ovtr:id":"49151f7a-9e51-4b15-bbf2-08e87d82159d"
     },
     "wof:country":"PK",
     "wof:geomhash":"7447b24453405ab76cb6bee095762f89",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327356929,
-    "wof:lastmodified":1566582394,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khanke Mor",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

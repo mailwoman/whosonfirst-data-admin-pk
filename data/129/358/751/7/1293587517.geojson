@@ -26,6 +26,12 @@
     "lbl:bbox":"68.03138,27.6778,68.07138,27.7178",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8838934012143: \"315909f6-bf8e-41bf-a9e4-0eaa47d96f00\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11347825
+        "gn:id":11347825,
+        "ovtr:id":"315909f6-bf8e-41bf-a9e4-0eaa47d96f00"
     },
     "wof:country":"PK",
     "wof:geomhash":"564064936fe42a55fcca6ec07e3e4e36",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293587517,
-    "wof:lastmodified":1566585890,
+    "wof:lastmodified":1796066469,
     "wof:name":"Usman Khokhar",
     "wof:parent_id":1108692355,
     "wof:placetype":"locality",

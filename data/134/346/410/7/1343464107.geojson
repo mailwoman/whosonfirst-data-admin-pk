@@ -26,6 +26,12 @@
     "lbl:bbox":"75.03229,32.2618,75.07229,32.3018",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8341585930877: \"6e30bbe5-26cc-4a18-be9e-adb4ef72b17c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11081384
+        "gn:id":11081384,
+        "ovtr:id":"6e30bbe5-26cc-4a18-be9e-adb4ef72b17c"
     },
     "wof:country":"PK",
     "wof:geomhash":"36e0eede6d960996dcffc5ef0e68869f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343464107,
-    "wof:lastmodified":1566583759,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rindori Dhunda",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

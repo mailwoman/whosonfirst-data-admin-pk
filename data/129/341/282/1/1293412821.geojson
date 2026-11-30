@@ -26,6 +26,12 @@
     "lbl:bbox":"71.53658,32.74558,71.57658,32.78558",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8960610310253: \"ba6a9f93-ddaa-4838-b077-7109eb5cc622\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1405342
+        "gn:id":1405342,
+        "ovtr:id":"ba6a9f93-ddaa-4838-b077-7109eb5cc622"
     },
     "wof:country":"PK",
     "wof:geomhash":"f5008acdbc4a42d6d6849a093ba1ba8a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293412821,
-    "wof:lastmodified":1566585353,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muhammad Yarwala",
     "wof:parent_id":1108692305,
     "wof:placetype":"locality",

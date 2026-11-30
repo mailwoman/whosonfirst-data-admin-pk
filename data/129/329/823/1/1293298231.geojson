@@ -26,6 +26,12 @@
     "lbl:bbox":"73.44688,30.83048,73.48688,30.87048",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8181296526344: \"81adc44a-f62d-4648-83a1-8facf4e2f540\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1172754
+        "gn:id":1172754,
+        "ovtr:id":"81adc44a-f62d-4648-83a1-8facf4e2f540"
     },
     "wof:country":"PK",
     "wof:geomhash":"8727c91debc04647592696fe62fd4db8",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293298231,
-    "wof:lastmodified":1566586248,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Thirty-four -Two Right A",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

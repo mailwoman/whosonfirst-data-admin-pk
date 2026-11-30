@@ -26,6 +26,12 @@
     "lbl:bbox":"73.23888,31.8464,73.27888,31.8864",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8927183107897: \"1767f3df-400c-4de5-8832-9e66f0a5089e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7331344
+        "gn:id":7331344,
+        "ovtr:id":"1767f3df-400c-4de5-8832-9e66f0a5089e"
     },
     "wof:country":"PK",
     "wof:geomhash":"f2363c18c3ca7b0caf59f6916ab54ff8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326962549,
-    "wof:lastmodified":1566582991,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thatta Karim Dad",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

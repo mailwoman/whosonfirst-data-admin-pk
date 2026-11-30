@@ -26,6 +26,12 @@
     "lbl:bbox":"74.56346,32.39623,74.60346,32.43623",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8625129152100: \"ce2e7175-5718-4d21-8c16-3a3b8e0fe60a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1166518
+        "gn:id":1166518,
+        "ovtr:id":"ce2e7175-5718-4d21-8c16-3a3b8e0fe60a"
     },
     "wof:country":"PK",
     "wof:geomhash":"baec0031d6aeb1750eb84697fe204d75",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344079783,
-    "wof:lastmodified":1566583713,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sahuwali",
     "wof:parent_id":1108692381,
     "wof:placetype":"locality",

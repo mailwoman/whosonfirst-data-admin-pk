@@ -26,6 +26,12 @@
     "lbl:bbox":"72.94757,33.52653,72.98757,33.56653",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8931358338543: \"78633782-8cdd-4980-a4b2-a28d32db642a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1339059
+        "gn:id":1339059,
+        "ovtr:id":"78633782-8cdd-4980-a4b2-a28d32db642a"
     },
     "wof:country":"PK",
     "wof:geomhash":"87757db13f320064fd62409c91d2fb8b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310524751,
-    "wof:lastmodified":1566590500,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Kaman Khan",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"68.54033,25.42102,68.58033,25.46102",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8269468631361: \"3f1a47d3-8a85-4a9b-86bc-a0b98294003f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1358968
+        "gn:id":1358968,
+        "ovtr:id":"3f1a47d3-8a85-4a9b-86bc-a0b98294003f"
     },
     "wof:country":"PK",
     "wof:geomhash":"a0b7364a6601cd8ae03c64f5d217fa88",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310505829,
-    "wof:lastmodified":1566590917,
+    "wof:lastmodified":1796066469,
     "wof:name":"Magasi Goth",
     "wof:parent_id":1108692303,
     "wof:placetype":"locality",

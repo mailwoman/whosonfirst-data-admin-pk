@@ -26,6 +26,12 @@
     "lbl:bbox":"74.80777,32.14319,74.84777,32.18319",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8655366767909: \"4d278386-3440-48f7-93d8-e11ec6bf18bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11466242
+        "gn:id":11466242,
+        "ovtr:id":"4d278386-3440-48f7-93d8-e11ec6bf18bc"
     },
     "wof:country":"PK",
     "wof:geomhash":"ed92cbfba99dc934bcdff5f67b858c21",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243263443,
-    "wof:lastmodified":1566593145,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akalgarh",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

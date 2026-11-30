@@ -26,6 +26,12 @@
     "lbl:bbox":"67.88864,29.60136,67.92864,29.64136",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8459637332165: \"a114308b-4e88-497a-bf0a-e458dba47c36\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1394705
+        "gn:id":1394705,
+        "ovtr:id":"a114308b-4e88-497a-bf0a-e458dba47c36"
     },
     "wof:country":"PK",
     "wof:geomhash":"8651e0bf329823e17f88b1ed68e921e0",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259485313,
-    "wof:lastmodified":1566593432,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gulu Shahr Qadeem",
     "wof:parent_id":1108692383,
     "wof:placetype":"locality",

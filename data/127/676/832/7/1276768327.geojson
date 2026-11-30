@@ -26,6 +26,12 @@
     "lbl:bbox":"73.22749,33.27368,73.26749,33.31368",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8930033162542: \"503f9c90-8c1d-47f7-9f6f-581a3880deae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7090699
+        "gn:id":7090699,
+        "ovtr:id":"503f9c90-8c1d-47f7-9f6f-581a3880deae"
     },
     "wof:country":"PK",
     "wof:geomhash":"54e149efab480f271658fed7ec8ccde1",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276768327,
-    "wof:lastmodified":1566587426,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohra Dhamal",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

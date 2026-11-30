@@ -26,6 +26,12 @@
     "lbl:bbox":"74.15347,31.31571,74.19347,31.35571",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8465707286888: \"7c5b9b05-36ca-4a56-b439-e9d612b01a66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1330652
+        "gn:id":1330652,
+        "ovtr:id":"7c5b9b05-36ca-4a56-b439-e9d612b01a66"
     },
     "wof:country":"PK",
     "wof:geomhash":"7067bd5fbf950047bee835b47123b9db",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276768517,
-    "wof:lastmodified":1566587427,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ram Ka Khu",
     "wof:parent_id":1108692273,
     "wof:placetype":"locality",

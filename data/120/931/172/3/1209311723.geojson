@@ -26,6 +26,12 @@
     "lbl:bbox":"73.58979,33.04086,73.62979,33.08086",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8270941201999: \"23ecbb15-2316-45c6-81ba-326a31e42f10\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1181286
+        "gn:id":1181286,
+        "ovtr:id":"23ecbb15-2316-45c6-81ba-326a31e42f10"
     },
     "wof:country":"PK",
     "wof:geomhash":"fb1760df4fe99376fac30710fc87796f",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209311723,
-    "wof:lastmodified":1566588074,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chhani Gujran",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

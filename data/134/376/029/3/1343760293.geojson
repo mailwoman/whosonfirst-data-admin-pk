@@ -26,6 +26,12 @@
     "lbl:bbox":"68.96977,24.53848,69.00977,24.57848",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8940828366775: \"2847b621-4c1a-47c5-9fd9-35c0ad35da6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11375985
+        "gn:id":11375985,
+        "ovtr:id":"2847b621-4c1a-47c5-9fd9-35c0ad35da6f"
     },
     "wof:country":"PK",
     "wof:geomhash":"0240d62c158a1f34def460db78a164ff",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343760293,
-    "wof:lastmodified":1566583944,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haji Muhammad Buhar",
     "wof:parent_id":1108692123,
     "wof:placetype":"locality",

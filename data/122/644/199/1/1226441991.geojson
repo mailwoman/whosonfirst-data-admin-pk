@@ -26,6 +26,12 @@
     "lbl:bbox":"73.50962,30.94329,73.54962,30.98329",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8775697350007: \"ddf4f213-3e85-4d4e-ab23-23fe53c82bfe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11543973
+        "gn:id":11543973,
+        "ovtr:id":"ddf4f213-3e85-4d4e-ab23-23fe53c82bfe"
     },
     "wof:country":"PK",
     "wof:geomhash":"dac1eb836d3b32f344129e0d63c577f6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226441991,
-    "wof:lastmodified":1566594198,
+    "wof:lastmodified":1796066469,
     "wof:name":"Budhewala",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"73.91497,30.63583,73.95497,30.67583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8517384094042: \"05e2b447-43ed-453e-a7ce-e0187d6e7a8e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1167553
+        "gn:id":1167553,
+        "ovtr:id":"05e2b447-43ed-453e-a7ce-e0187d6e7a8e"
     },
     "wof:country":"PK",
     "wof:geomhash":"2e85228a68322015d8c7cc2154fbc4c9",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1292937839,
-    "wof:lastmodified":1566585302,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qila Sadda Singh",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

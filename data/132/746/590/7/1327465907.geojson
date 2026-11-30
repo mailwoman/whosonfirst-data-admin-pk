@@ -26,6 +26,12 @@
     "lbl:bbox":"74.10031,31.1303,74.14031,31.1703",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8878301053142: \"1ad5d90a-8bfe-464f-8c08-454403f583e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1347009
+        "gn:id":1347009,
+        "ovtr:id":"1ad5d90a-8bfe-464f-8c08-454403f583e6"
     },
     "wof:country":"PK",
     "wof:geomhash":"162c8ed9607e34cde75988833094133d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327465907,
-    "wof:lastmodified":1566582144,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kot Pir Muhammad",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

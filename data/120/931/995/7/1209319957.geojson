@@ -26,6 +26,12 @@
     "lbl:bbox":"72.54507,31.45427,72.58507,31.49427",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8488958571090: \"79b72ef3-74cc-456d-a2ae-4532b3c80f9d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1372593
+        "gn:id":1372593,
+        "ovtr:id":"79b72ef3-74cc-456d-a2ae-4532b3c80f9d"
     },
     "wof:country":"PK",
     "wof:geomhash":"3207bfcac96cdbd2168ac27835dae04b",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209319957,
-    "wof:lastmodified":1566588076,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kallarwala",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

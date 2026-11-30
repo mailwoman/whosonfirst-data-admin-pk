@@ -26,6 +26,12 @@
     "lbl:bbox":"71.94229,34.1297,71.98229,34.1697",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8502449774828: \"e8876023-a230-4382-bfd5-0ee8d04c6593\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1173655
+        "gn:id":1173655,
+        "ovtr:id":"e8876023-a230-4382-bfd5-0ee8d04c6593"
     },
     "wof:country":"PK",
     "wof:geomhash":"ad0e113e3e74033369a7fb32cab93cd3",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310406643,
-    "wof:lastmodified":1566590388,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khwaja Kalle",
     "wof:parent_id":1108692299,
     "wof:placetype":"locality",

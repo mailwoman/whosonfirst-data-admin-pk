@@ -26,6 +26,12 @@
     "lbl:bbox":"73.6219,31.16736,73.6619,31.20736",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8644287153379: \"e80d2b90-a5e2-434d-8b57-00c99e70c2b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1419971
+        "gn:id":1419971,
+        "ovtr:id":"e80d2b90-a5e2-434d-8b57-00c99e70c2b0"
     },
     "wof:country":"PK",
     "wof:geomhash":"9e3c36e9bf8adcc3ca92f8140c2bd81d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276552959,
-    "wof:lastmodified":1566587689,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khichianwala",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

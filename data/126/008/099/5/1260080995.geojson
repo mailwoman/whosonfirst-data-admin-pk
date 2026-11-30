@@ -26,6 +26,12 @@
     "lbl:bbox":"72.41995,34.94037,72.45995,34.98037",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8718643894095: \"2e8dc21c-d6f0-4905-804a-dc57675f3839\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1384524
+        "gn:id":1384524,
+        "ovtr:id":"2e8dc21c-d6f0-4905-804a-dc57675f3839"
     },
     "wof:country":"PK",
     "wof:geomhash":"923b48013f9fcd7f769b494d72f16c8d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260080995,
-    "wof:lastmodified":1566589868,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baidarra",
     "wof:parent_id":1108692399,
     "wof:placetype":"locality",

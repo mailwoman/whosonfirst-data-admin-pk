@@ -26,6 +26,12 @@
     "lbl:bbox":"73.37107,33.13475,73.41107,33.17475",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8418679672647: \"f78d9f01-784f-4a6b-8a90-b2b65e582d27\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1379517
+        "gn:id":1379517,
+        "ovtr:id":"f78d9f01-784f-4a6b-8a90-b2b65e582d27"
     },
     "wof:country":"PK",
     "wof:geomhash":"c9b46eae8c148b00e1b24a09df7165b9",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259783245,
-    "wof:lastmodified":1566593560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhak Ghaudhrian",
     "wof:parent_id":1108692227,
     "wof:placetype":"locality",

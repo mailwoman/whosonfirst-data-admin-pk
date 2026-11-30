@@ -26,6 +26,12 @@
     "lbl:bbox":"66.64117,30.70803,66.68117,30.74803",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8703961446047: \"9f66d462-de33-4080-b605-48c65c7737dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1167579
+        "gn:id":1167579,
+        "ovtr:id":"9f66d462-de33-4080-b605-48c65c7737dc"
     },
     "wof:country":"PK",
     "wof:geomhash":"201fb157ae75efdefd63df6969660bb0",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343965877,
-    "wof:lastmodified":1566583390,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qila Abdullah",
     "wof:parent_id":1108692257,
     "wof:placetype":"locality",

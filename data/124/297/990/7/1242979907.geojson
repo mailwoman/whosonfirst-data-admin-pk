@@ -26,6 +26,12 @@
     "lbl:bbox":"70.28634,33.58989,70.32634,33.62989",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8188180623803: \"a2456230-50cc-49e0-bebd-f8d397a4d05c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1344151
+        "gn:id":1344151,
+        "ovtr:id":"a2456230-50cc-49e0-bebd-f8d397a4d05c"
     },
     "wof:country":"PK",
     "wof:geomhash":"3dc61cc94c1b1a074d50bb012b9af4fb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242979907,
-    "wof:lastmodified":1566592793,
+    "wof:lastmodified":1796066469,
     "wof:name":"Makhazai",
     "wof:parent_id":1108692271,
     "wof:placetype":"locality",

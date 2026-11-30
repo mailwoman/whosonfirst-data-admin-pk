@@ -26,6 +26,12 @@
     "lbl:bbox":"72.04129,30.41098,72.08129,30.45098",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8669940138850: \"da6f31b8-19b8-4937-ba71-9e7d30b09b8c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1382674
+        "gn:id":1382674,
+        "ovtr:id":"da6f31b8-19b8-4937-ba71-9e7d30b09b8c"
     },
     "wof:country":"PK",
     "wof:geomhash":"bd56c8e2ff8b1d89c6963587e6d6967d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259415183,
-    "wof:lastmodified":1566593521,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Thirteen- Nine Right",
     "wof:parent_id":1108692247,
     "wof:placetype":"locality",

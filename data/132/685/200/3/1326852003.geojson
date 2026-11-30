@@ -26,6 +26,12 @@
     "lbl:bbox":"73.79177,33.66925,73.83177,33.70925",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8900623047886: \"95e955dd-554a-4787-8825-16b559d352c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10875903
+        "gn:id":10875903,
+        "ovtr:id":"95e955dd-554a-4787-8825-16b559d352c5"
     },
     "wof:country":"PK",
     "wof:geomhash":"c44f277ecafb733c1fc6caf058b17dde",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1326852003,
-    "wof:lastmodified":1566582597,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bathak",
     "wof:parent_id":1108692391,
     "wof:placetype":"locality",

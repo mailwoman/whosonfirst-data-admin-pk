@@ -26,6 +26,12 @@
     "lbl:bbox":"73.42061,33.04287,73.46061,33.08287",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8093018012412: \"f6827bf1-3b0a-43c2-a7b8-1b9aabec864b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1379440
+        "gn:id":1379440,
+        "ovtr:id":"f6827bf1-3b0a-43c2-a7b8-1b9aabec864b"
     },
     "wof:country":"PK",
     "wof:geomhash":"ce937f07dcc3f66e0927f209160bc09d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310011313,
-    "wof:lastmodified":1566590598,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Sawan",
     "wof:parent_id":1108692227,
     "wof:placetype":"locality",

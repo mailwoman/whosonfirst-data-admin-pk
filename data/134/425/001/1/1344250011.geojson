@@ -26,6 +26,12 @@
     "lbl:bbox":"68.50261,27.52401,68.54261,27.56401",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8848105635253: \"2802f974-4429-4f68-afbc-5f96d29ebed2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1402379
+        "gn:id":1402379,
+        "ovtr:id":"2802f974-4429-4f68-afbc-5f96d29ebed2"
     },
     "wof:country":"PK",
     "wof:geomhash":"b170ce17f8b6ad72ad193459ec8f1c1e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1344250011,
-    "wof:lastmodified":1566583524,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Ali Muhammad Chachar",
     "wof:parent_id":1108692245,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"74.12187,30.78208,74.16187,30.82208",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8561916965130: \"1c498a2c-14e6-47be-b1af-8f9321ce3641\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1421223
+        "gn:id":1421223,
+        "ovtr:id":"1c498a2c-14e6-47be-b1af-8f9321ce3641"
     },
     "wof:country":"PK",
     "wof:geomhash":"e69dfd188aa888aa63ef81032e85d315",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276799641,
-    "wof:lastmodified":1566587653,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sham Kot Kuhna",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

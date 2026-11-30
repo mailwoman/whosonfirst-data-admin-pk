@@ -26,6 +26,12 @@
     "lbl:bbox":"74.48187,31.94718,74.52187,31.98718",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8316765317496: \"a490b369-0d18-4950-80bc-040e906c0557\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7467429
+        "gn:id":7467429,
+        "ovtr:id":"a490b369-0d18-4950-80bc-040e906c0557"
     },
     "wof:country":"PK",
     "wof:geomhash":"fe36930c0e97ffc27d77ef47fb8b81ac",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276252143,
-    "wof:lastmodified":1566587337,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhugal Dial",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

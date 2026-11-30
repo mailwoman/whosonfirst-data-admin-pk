@@ -26,6 +26,12 @@
     "lbl:bbox":"74.05414,32.02511,74.09414,32.06511",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8588520532550: \"d9202694-94e1-4b2d-aed0-432ba4924ef8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1413228
+        "gn:id":1413228,
+        "ovtr:id":"d9202694-94e1-4b2d-aed0-432ba4924ef8"
     },
     "wof:country":"PK",
     "wof:geomhash":"cf9bcae8aef2ba870556347f2e3edef6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293807175,
-    "wof:lastmodified":1566586346,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ratta Guraya",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

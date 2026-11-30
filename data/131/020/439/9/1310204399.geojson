@@ -26,6 +26,12 @@
     "lbl:bbox":"73.51812,31.94257,73.55812,31.98257",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8076268630573: \"e96afcb9-c707-4765-af51-f5296c5d0486\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1329815
+        "gn:id":1329815,
+        "ovtr:id":"e96afcb9-c707-4765-af51-f5296c5d0486"
     },
     "wof:country":"PK",
     "wof:geomhash":"e36eeb4d332106e8ff73bc7334e3de32",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310204399,
-    "wof:lastmodified":1566590660,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thatta Asian",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

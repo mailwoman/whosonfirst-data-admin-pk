@@ -26,6 +26,12 @@
     "lbl:bbox":"69.11298,25.55988,69.15298,25.59988",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8499971705332: \"60d54ebb-15f9-46e4-b2b5-09680b835d71\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11601973
+        "gn:id":11601973,
+        "ovtr:id":"60d54ebb-15f9-46e4-b2b5-09680b835d71"
     },
     "wof:country":"PK",
     "wof:geomhash":"c12b33041e6461626ca076837d900fa4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310410063,
-    "wof:lastmodified":1566590201,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Amir Thebo",
     "wof:parent_id":1108692307,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"73.28074,32.62112,73.32074,32.66112",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8095310091338: \"cd85016e-7da1-4541-a0c6-ef85a5f2b079\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1371273
+        "gn:id":1371273,
+        "ovtr:id":"cd85016e-7da1-4541-a0c6-ef85a5f2b079"
     },
     "wof:country":"PK",
     "wof:geomhash":"28c5feb3dd03f1af27ef1c8999c88a27",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293132923,
-    "wof:lastmodified":1566585596,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mirzabad",
     "wof:parent_id":1108692227,
     "wof:placetype":"locality",

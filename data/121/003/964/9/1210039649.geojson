@@ -26,6 +26,12 @@
     "lbl:bbox":"74.4001,31.01363,74.4401,31.05363",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8836727141610: \"9be8ceac-ab69-411e-836e-82185f09ac46\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1331687
+        "gn:id":1331687,
+        "ovtr:id":"9be8ceac-ab69-411e-836e-82185f09ac46"
     },
     "wof:country":"PK",
     "wof:geomhash":"d8cef2430b4ee19f4d708909c2cca074",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1210039649,
-    "wof:lastmodified":1566589410,
+    "wof:lastmodified":1796066469,
     "wof:name":"Naieke Kalan",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

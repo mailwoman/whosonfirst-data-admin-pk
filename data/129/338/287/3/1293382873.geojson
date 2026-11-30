@@ -26,6 +26,12 @@
     "lbl:bbox":"69.18902,27.91917,69.22902,27.95917",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8919748998841: \"f1b001b1-8182-439f-a0ca-16a1bb56b098\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1361329
+        "gn:id":1361329,
+        "ovtr:id":"f1b001b1-8182-439f-a0ca-16a1bb56b098"
     },
     "wof:country":"PK",
     "wof:geomhash":"8c10bbf6ad2648cfae73e56e642c5cc0",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293382873,
-    "wof:lastmodified":1566584934,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Abdul Rahim",
     "wof:parent_id":1108692191,
     "wof:placetype":"locality",

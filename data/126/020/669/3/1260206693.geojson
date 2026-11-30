@@ -26,6 +26,12 @@
     "lbl:bbox":"74.52924,32.16904,74.56924,32.20904",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8224208819467: \"507851c3-16f7-4592-adbd-f3c321016c87\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1381754
+        "gn:id":1381754,
+        "ovtr:id":"507851c3-16f7-4592-adbd-f3c321016c87"
     },
     "wof:country":"PK",
     "wof:geomhash":"8b39f4c4f7253946fb632ab61b93f973",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260206693,
-    "wof:lastmodified":1566589906,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sahan Gil",
     "wof:parent_id":1108692381,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"73.71152,32.72981,73.75152,32.76981",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8078249121274: \"be8b0475-776d-4a97-a295-e66784609138\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1169002
+        "gn:id":1169002,
+        "ovtr:id":"be8b0475-776d-4a97-a295-e66784609138"
     },
     "wof:country":"PK",
     "wof:geomhash":"96cee5855149f0b246e52cf78131fe79",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293493223,
-    "wof:lastmodified":1566585461,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nigarian",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

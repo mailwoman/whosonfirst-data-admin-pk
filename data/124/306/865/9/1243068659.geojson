@@ -26,6 +26,12 @@
     "lbl:bbox":"72.72867,34.92861,72.76867,34.96861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8990116303401: \"f7f9e400-11d5-496c-b9f5-030a9d9aad02\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,6 +45,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7107567,
+        "ovtr:id":"f7f9e400-11d5-496c-b9f5-030a9d9aad02",
         "wk:page":"Shah_Pur"
     },
     "wof:country":"PK",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1243068659,
-    "wof:lastmodified":1566592060,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shah Pur",
     "wof:parent_id":1108692373,
     "wof:placetype":"locality",

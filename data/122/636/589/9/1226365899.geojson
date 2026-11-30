@@ -26,6 +26,12 @@
     "lbl:bbox":"74.36984,32.7309,74.40984,32.7709",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8983707476276: \"8a0b872c-da7f-4cc3-ae49-d1ae6381f852\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1183322
+        "gn:id":1183322,
+        "ovtr:id":"8a0b872c-da7f-4cc3-ae49-d1ae6381f852"
     },
     "wof:country":"PK",
     "wof:geomhash":"212903463032eed774dc1b01f42d9b18",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226365899,
-    "wof:lastmodified":1566595110,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barila Sharif",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

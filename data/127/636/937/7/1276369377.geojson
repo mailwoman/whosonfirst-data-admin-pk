@@ -26,6 +26,12 @@
     "lbl:bbox":"71.55933,30.01734,71.59933,30.05734",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8374045811963: \"124d07a3-a307-4ba7-b57b-0e2f1b030a05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11180930
+        "gn:id":11180930,
+        "ovtr:id":"124d07a3-a307-4ba7-b57b-0e2f1b030a05"
     },
     "wof:country":"PK",
     "wof:geomhash":"6f49feb30c9744a72758f6337bd4de74",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276369377,
-    "wof:lastmodified":1566587982,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chah Ariwala",
     "wof:parent_id":1108692313,
     "wof:placetype":"locality",

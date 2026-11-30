@@ -26,6 +26,12 @@
     "lbl:bbox":"74.57989,32.09672,74.61989,32.13672",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8639835500247: \"2c3d9802-2627-4dc0-801b-5eda420f473c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1381659
+        "gn:id":1381659,
+        "ovtr:id":"2c3d9802-2627-4dc0-801b-5eda420f473c"
     },
     "wof:country":"PK",
     "wof:geomhash":"ffbd1f7d40b12f3672915ccac5521c00",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226545499,
-    "wof:lastmodified":1566595072,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chaubara",
     "wof:parent_id":1108692381,
     "wof:placetype":"locality",

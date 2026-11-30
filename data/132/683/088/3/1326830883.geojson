@@ -26,6 +26,12 @@
     "lbl:bbox":"72.20854,36.37485,72.24854,36.41485",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8578633858306: \"fd6a2cb1-98ca-4881-9f6d-a3d8f5c12c85\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1162041
+        "gn:id":1162041,
+        "ovtr:id":"fd6a2cb1-98ca-4881-9f6d-a3d8f5c12c85"
     },
     "wof:country":"PK",
     "wof:geomhash":"e7daecd0bed7462feb34fec0abbfb30a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326830883,
-    "wof:lastmodified":1566582706,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zundrangram",
     "wof:parent_id":1108692157,
     "wof:placetype":"locality",

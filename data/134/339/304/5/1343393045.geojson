@@ -26,6 +26,12 @@
     "lbl:bbox":"74.0532,30.5717,74.0932,30.6117",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8785507143659: \"c1f8552a-5ec4-4b25-a39c-adcbc88cdc76\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11538420
+        "gn:id":11538420,
+        "ovtr:id":"c1f8552a-5ec4-4b25-a39c-adcbc88cdc76"
     },
     "wof:country":"PK",
     "wof:geomhash":"020b64920e1fbc1f0849028012d30e41",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343393045,
-    "wof:lastmodified":1566583456,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mujahid ke Bhaini",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

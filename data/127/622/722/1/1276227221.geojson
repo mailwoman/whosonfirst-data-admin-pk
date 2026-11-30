@@ -26,6 +26,12 @@
     "lbl:bbox":"74.07607,32.29358,74.11607,32.33358",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8011699488727: \"0ceca004-b1aa-450a-91a8-01cafa200e22\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1184953
+        "gn:id":1184953,
+        "ovtr:id":"0ceca004-b1aa-450a-91a8-01cafa200e22"
     },
     "wof:country":"PK",
     "wof:geomhash":"460519c0507f591b9936997669cf95b3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276227221,
-    "wof:lastmodified":1566587364,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adilgarh",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

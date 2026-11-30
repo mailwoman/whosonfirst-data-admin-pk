@@ -26,6 +26,12 @@
     "lbl:bbox":"73.43288,33.06556,73.47288,33.10556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8888817198942: \"7edfafb6-5aa5-4642-9ebe-9a64edb2a221\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1379438
+        "gn:id":1379438,
+        "ovtr:id":"7edfafb6-5aa5-4642-9ebe-9a64edb2a221"
     },
     "wof:country":"PK",
     "wof:geomhash":"b31e21594dc41061b6fd83bcb0206a04",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1276552901,
-    "wof:lastmodified":1566587704,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Mochian",
     "wof:parent_id":1108692227,
     "wof:placetype":"locality",

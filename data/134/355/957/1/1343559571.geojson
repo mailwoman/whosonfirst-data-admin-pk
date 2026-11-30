@@ -26,6 +26,12 @@
     "lbl:bbox":"68.33396,26.98502,68.37396,27.02502",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8578381466390: \"31de6db9-e100-49a2-bfbf-ee88410ea454\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7370544
+        "gn:id":7370544,
+        "ovtr:id":"31de6db9-e100-49a2-bfbf-ee88410ea454"
     },
     "wof:country":"PK",
     "wof:geomhash":"baae09a8222e4fb6cd98a5af7737877a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343559571,
-    "wof:lastmodified":1566583481,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghulam Hader Khand",
     "wof:parent_id":1108692329,
     "wof:placetype":"locality",

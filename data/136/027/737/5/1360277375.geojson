@@ -26,6 +26,12 @@
     "lbl:bbox":"74.24004,32.87783,74.28004,32.91783",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8150290859269: \"c699dd91-fe79-425b-90fe-07eb9905ecee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1413295
+        "gn:id":1413295,
+        "ovtr:id":"c699dd91-fe79-425b-90fe-07eb9905ecee"
     },
     "wof:country":"PK",
     "wof:geomhash":"f329ba00f0adddcc4ade296c61906ad0",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1360277375,
-    "wof:lastmodified":1566591203,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maukrlala",
     "wof:parent_id":1108692167,
     "wof:placetype":"locality",

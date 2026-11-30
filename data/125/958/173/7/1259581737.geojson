@@ -26,6 +26,12 @@
     "lbl:bbox":"69.42722,28.29944,69.46722,28.33944",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8827003917786: \"b1cfea0c-7022-4c32-a7ba-74cfb3ec76a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1400700
+        "gn:id":1400700,
+        "ovtr:id":"b1cfea0c-7022-4c32-a7ba-74cfb3ec76a8"
     },
     "wof:country":"PK",
     "wof:geomhash":"443ad0f54dae15d07792af07374b968e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259581737,
-    "wof:lastmodified":1566593817,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Budha Chhaijan",
     "wof:parent_id":1108692237,
     "wof:placetype":"locality",

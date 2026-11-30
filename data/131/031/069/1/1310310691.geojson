@@ -26,6 +26,12 @@
     "lbl:bbox":"74.67,32.105,74.71,32.145",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8585079769031: \"98272681-ef84-4247-8b58-677a0955e261\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1381677
+        "gn:id":1381677,
+        "ovtr:id":"98272681-ef84-4247-8b58-677a0955e261"
     },
     "wof:country":"PK",
     "wof:geomhash":"a2379d84e57dc52f4d3d8a82c9e4d0ce",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310310691,
-    "wof:lastmodified":1566590483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhattiwala",
     "wof:parent_id":1108692381,
     "wof:placetype":"locality",

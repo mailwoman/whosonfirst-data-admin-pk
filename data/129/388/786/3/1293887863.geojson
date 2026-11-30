@@ -26,6 +26,12 @@
     "lbl:bbox":"68.38939,25.44086,68.42939,25.48086",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8788786329657: \"d5077399-4a98-4dd1-a37c-d652f188b824\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1414134
+        "gn:id":1414134,
+        "ovtr:id":"d5077399-4a98-4dd1-a37c-d652f188b824"
     },
     "wof:country":"PK",
     "wof:geomhash":"9329f16d87baf6624b3fe3caf0d5ed93",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293887863,
-    "wof:lastmodified":1566586551,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fazal Baghal",
     "wof:parent_id":1108692211,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"68.03068,27.53293,68.07068,27.57293",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8899714105347: \"fb89b007-d056-4e5a-8913-a650461bc417\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1357469
+        "gn:id":1357469,
+        "ovtr:id":"fb89b007-d056-4e5a-8913-a650461bc417"
     },
     "wof:country":"PK",
     "wof:geomhash":"0001df15776a7915e9e322490ce2d09a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326728659,
-    "wof:lastmodified":1566581575,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khair Muhammad Metla",
     "wof:parent_id":1108692355,
     "wof:placetype":"locality",

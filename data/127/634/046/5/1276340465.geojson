@@ -26,6 +26,12 @@
     "lbl:bbox":"71.42249,32.16679,71.46249,32.20679",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8854609458102: \"8bc279cf-acdd-4525-818e-73eaafd0ab8e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1405291
+        "gn:id":1405291,
+        "ovtr:id":"8bc279cf-acdd-4525-818e-73eaafd0ab8e"
     },
     "wof:country":"PK",
     "wof:geomhash":"28335d14086fbcb774537a8b9b3e13bf",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276340465,
-    "wof:lastmodified":1566587132,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yaruwala",
     "wof:parent_id":1108692143,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"72.56781,34.4536,72.60781,34.4936",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8090309488260: \"620aaa00-de80-4ea3-b6d3-689d42917cfe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1420607
+        "gn:id":1420607,
+        "ovtr:id":"620aaa00-de80-4ea3-b6d3-689d42917cfe"
     },
     "wof:country":"PK",
     "wof:geomhash":"e2aec2fc035e39135d5b7d093c4bb997",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1210017761,
-    "wof:lastmodified":1566589387,
+    "wof:lastmodified":1796066469,
     "wof:name":"Diwana Baba",
     "wof:parent_id":1108692145,
     "wof:placetype":"locality",

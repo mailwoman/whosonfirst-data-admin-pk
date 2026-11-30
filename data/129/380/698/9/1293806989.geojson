@@ -26,6 +26,12 @@
     "lbl:bbox":"71.08817,31.90017,71.12817,31.94017",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8251252509470: \"7e0fe5e6-f239-486a-a515-e2bfc837aaa0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1366325
+        "gn:id":1366325,
+        "ovtr:id":"7e0fe5e6-f239-486a-a515-e2bfc837aaa0"
     },
     "wof:country":"PK",
     "wof:geomhash":"4309129cfaeb239adb2c8e8de66dd9a6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293806989,
-    "wof:lastmodified":1566586344,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jhok Mahr Shah",
     "wof:parent_id":1108692143,
     "wof:placetype":"locality",

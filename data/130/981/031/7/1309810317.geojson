@@ -26,6 +26,12 @@
     "lbl:bbox":"71.87665,35.13266,71.91665,35.17266",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8076162243283: \"d5a34891-e298-4673-a20e-219f42573d01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1180903
+        "gn:id":1180903,
+        "ovtr:id":"d5a34891-e298-4673-a20e-219f42573d01"
     },
     "wof:country":"PK",
     "wof:geomhash":"67e2b5e56ca5bafb304d1b2c5fb65347",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309810317,
-    "wof:lastmodified":1566591745,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chukiatan",
     "wof:parent_id":1108692419,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"70.2415,31.81108,70.2815,31.85108",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8483821782211: \"70a3aaac-e414-445a-81b4-cebf7f044947\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1162158
+        "gn:id":1162158,
+        "ovtr:id":"70a3aaac-e414-445a-81b4-cebf7f044947"
     },
     "wof:country":"PK",
     "wof:geomhash":"cbfe390155c048742a43c142cdf752aa",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209816253,
-    "wof:lastmodified":1566589309,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zarkani",
     "wof:parent_id":1108692165,
     "wof:placetype":"locality",

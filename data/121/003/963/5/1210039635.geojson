@@ -26,6 +26,12 @@
     "lbl:bbox":"73.43086,31.75894,73.47086,31.79894",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8691201127713: \"3dec052a-a995-4312-92f8-7040dca520c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7331450
+        "gn:id":7331450,
+        "ovtr:id":"3dec052a-a995-4312-92f8-7040dca520c7"
     },
     "wof:country":"PK",
     "wof:geomhash":"ee00b255ff0099a65f83725bddea6078",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1210039635,
-    "wof:lastmodified":1566589410,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Twenty-one",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

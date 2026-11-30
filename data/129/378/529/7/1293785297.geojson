@@ -26,6 +26,12 @@
     "lbl:bbox":"72.16694,36.24792,72.20694,36.28792",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8634964010770: \"c5b1cc41-137a-47f3-979d-e3cb144b232d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7457604
+        "gn:id":7457604,
+        "ovtr:id":"c5b1cc41-137a-47f3-979d-e3cb144b232d"
     },
     "wof:country":"PK",
     "wof:geomhash":"16673e0bd04cf85fadfe35ab22241319",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293785297,
-    "wof:lastmodified":1566585541,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muzhgol",
     "wof:parent_id":1108692157,
     "wof:placetype":"locality",

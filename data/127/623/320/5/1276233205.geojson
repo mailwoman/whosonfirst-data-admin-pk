@@ -26,6 +26,12 @@
     "lbl:bbox":"74.19473,31.5937,74.23473,31.6337",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8429302822365: \"d060bd7a-0d47-4d7f-88f1-692093219484\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1330556
+        "gn:id":1330556,
+        "ovtr:id":"d060bd7a-0d47-4d7f-88f1-692093219484"
     },
     "wof:country":"PK",
     "wof:geomhash":"3e8d1fce09b6e55a65e6fff58d859dca",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276233205,
-    "wof:lastmodified":1566587561,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thatta Chaudhrian",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"68.4613,27.27376,68.5013,27.31376",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8628738065659: \"7c8ecef4-a310-4f4c-bd09-64a63ec86551\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1411725
+        "gn:id":1411725,
+        "ovtr:id":"7c8ecef4-a310-4f4c-bd09-64a63ec86551"
     },
     "wof:country":"PK",
     "wof:geomhash":"b6e920a3e698203aa5e354eedf2b9ee0",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327235719,
-    "wof:lastmodified":1566582116,
+    "wof:lastmodified":1796066469,
     "wof:name":"Watani Jie Jo Goth",
     "wof:parent_id":1108692245,
     "wof:placetype":"locality",

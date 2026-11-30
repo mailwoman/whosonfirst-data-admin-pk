@@ -26,6 +26,12 @@
     "lbl:bbox":"73.97855,32.62836,74.01855,32.66836",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8516327472452: \"dfc525f4-5001-4440-a1fa-adf9bdc98b0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11449581
+        "gn:id":11449581,
+        "ovtr:id":"dfc525f4-5001-4440-a1fa-adf9bdc98b0a"
     },
     "wof:country":"PK",
     "wof:geomhash":"7b82ad0f6af6fbdb8a98e1909407b44c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259879441,
-    "wof:lastmodified":1566593942,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Murtaza",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

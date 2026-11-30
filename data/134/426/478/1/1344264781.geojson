@@ -26,6 +26,12 @@
     "lbl:bbox":"69.80208,30.83944,69.84208,30.87944",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8661714574566: \"e378d9cc-674d-4cb8-b7d5-32194eeaa282\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1169663
+        "gn:id":1169663,
+        "ovtr:id":"e378d9cc-674d-4cb8-b7d5-32194eeaa282"
     },
     "wof:country":"PK",
     "wof:geomhash":"f288d4456d97cb6907cb2927bd62968e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1344264781,
-    "wof:lastmodified":1566584427,
+    "wof:lastmodified":1796066469,
     "wof:name":"Musa Khel Bazar",
     "wof:parent_id":1108692317,
     "wof:placetype":"locality",

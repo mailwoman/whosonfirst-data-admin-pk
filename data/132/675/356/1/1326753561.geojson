@@ -26,6 +26,12 @@
     "lbl:bbox":"73.9705,32.5769,74.0105,32.6169",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8029689817946: \"1255a5b4-e676-49d0-876c-5333b8102d37\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,6 +50,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1179737,
+        "ovtr:id":"1255a5b4-e676-49d0-876c-5333b8102d37",
         "wk:page":"Dittewal"
     },
     "wof:country":"PK",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326753561,
-    "wof:lastmodified":1566581610,
+    "wof:lastmodified":1796066469,
     "wof:name":"Detowal",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

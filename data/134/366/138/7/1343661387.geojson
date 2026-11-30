@@ -26,6 +26,12 @@
     "lbl:bbox":"73.4153,33.01789,73.4553,33.05789",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8022012538853: \"6eabe187-ca1b-45ff-8109-5733f7259cf0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1379428
+        "gn:id":1379428,
+        "ovtr:id":"6eabe187-ca1b-45ff-8109-5733f7259cf0"
     },
     "wof:country":"PK",
     "wof:geomhash":"ed110569344d95b0fe0e64e622299cd3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343661387,
-    "wof:lastmodified":1566584165,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ram Dial",
     "wof:parent_id":1108692227,
     "wof:placetype":"locality",

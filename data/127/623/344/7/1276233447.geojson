@@ -26,6 +26,12 @@
     "lbl:bbox":"73.8267,31.41902,73.8667,31.45902",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8200232050401: \"ea25bf4d-3549-4ade-893b-0f786c33b562\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1388502
+        "gn:id":1388502,
+        "ovtr:id":"ea25bf4d-3549-4ade-893b-0f786c33b562"
     },
     "wof:country":"PK",
     "wof:geomhash":"0f2e2c4a99e20af3892460b860a164d4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276233447,
-    "wof:lastmodified":1566587570,
+    "wof:lastmodified":1796066469,
     "wof:name":"Takhtuwala",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

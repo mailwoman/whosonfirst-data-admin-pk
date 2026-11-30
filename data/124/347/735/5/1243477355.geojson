@@ -26,6 +26,12 @@
     "lbl:bbox":"74.00711,31.49349,74.04711,31.53349",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8987097901226: \"25fd71c6-f4cf-46a5-b5a6-d2bb6fb95e66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1330485
+        "gn:id":1330485,
+        "ovtr:id":"25fd71c6-f4cf-46a5-b5a6-d2bb6fb95e66"
     },
     "wof:country":"PK",
     "wof:geomhash":"53bfd68e06f9e8888ed903e676252587",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243477355,
-    "wof:lastmodified":1566592544,
+    "wof:lastmodified":1796066469,
     "wof:name":"Masti Dhudi",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"73.92935,31.33001,73.96935,31.37001",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8645014308406: \"5a791a39-90cb-4c29-8187-e73c3f6dbf80\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1388394
+        "gn:id":1388394,
+        "ovtr:id":"5a791a39-90cb-4c29-8187-e73c3f6dbf80"
     },
     "wof:country":"PK",
     "wof:geomhash":"50d7580af8713b003269403b2d2d5577",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293104159,
-    "wof:lastmodified":1566586376,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Three",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

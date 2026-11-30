@@ -26,6 +26,12 @@
     "lbl:bbox":"72.1374,30.38993,72.1774,30.42993",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8574767775584: \"7e8907d5-f16b-4f33-afbc-c9949a761029\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1382680
+        "gn:id":1382680,
+        "ovtr:id":"7e8907d5-f16b-4f33-afbc-c9949a761029"
     },
     "wof:country":"PK",
     "wof:geomhash":"1e7d5d034996b4bc9c6fbde4d169d3e6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1277005133,
-    "wof:lastmodified":1566586713,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Five- Nine Right",
     "wof:parent_id":1108692247,
     "wof:placetype":"locality",

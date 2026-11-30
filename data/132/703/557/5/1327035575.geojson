@@ -26,6 +26,12 @@
     "lbl:bbox":"73.05826,33.38433,73.09826,33.42433",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8711732320362: \"655f868d-c94d-43b9-a92d-8eab8b697b65\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7082775
+        "gn:id":7082775,
+        "ovtr:id":"655f868d-c94d-43b9-a92d-8eab8b697b65"
     },
     "wof:country":"PK",
     "wof:geomhash":"0c8479abff3684e4214ae0dda593ddaf",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327035575,
-    "wof:lastmodified":1566582424,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khingar Khurd",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

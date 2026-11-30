@@ -26,6 +26,12 @@
     "lbl:bbox":"73.09334,33.32612,73.13334,33.36612",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8277633633874: \"3c777fb4-d67e-446d-ac49-4cd1cb45714c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7082989
+        "gn:id":7082989,
+        "ovtr:id":"3c777fb4-d67e-446d-ac49-4cd1cb45714c"
     },
     "wof:country":"PK",
     "wof:geomhash":"5cbf73a2cd93f4e16d8ef4c72702568b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226448003,
-    "wof:lastmodified":1566594211,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Hail",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

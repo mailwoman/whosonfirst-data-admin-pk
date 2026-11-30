@@ -26,6 +26,12 @@
     "lbl:bbox":"67.68419,26.54014,67.72419,26.58014",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8721557450893: \"a9e3c48a-42ea-4f77-beb5-f0a05374ddc9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1364959
+        "gn:id":1364959,
+        "ovtr:id":"a9e3c48a-42ea-4f77-beb5-f0a05374ddc9"
     },
     "wof:country":"PK",
     "wof:geomhash":"1464facba0c626cc5d5827191fdc8608",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309798785,
-    "wof:lastmodified":1566591537,
+    "wof:lastmodified":1796066469,
     "wof:name":"Husain Khan Laghari",
     "wof:parent_id":1108692219,
     "wof:placetype":"locality",

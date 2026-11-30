@@ -26,6 +26,12 @@
     "lbl:bbox":"72.14101,32.35479,72.18101,32.39479",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8274519916731: \"4f8cf3b4-9a40-407f-98b1-eed16f2fae41\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1370730
+        "gn:id":1370730,
+        "ovtr:id":"4f8cf3b4-9a40-407f-98b1-eed16f2fae41"
     },
     "wof:country":"PK",
     "wof:geomhash":"679e7f4fbb196786e89fd03ebe293aaf",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293006299,
-    "wof:lastmodified":1566584989,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hairu",
     "wof:parent_id":1108692251,
     "wof:placetype":"locality",

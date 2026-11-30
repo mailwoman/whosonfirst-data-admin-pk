@@ -26,6 +26,12 @@
     "lbl:bbox":"73.17968,33.72305,73.21968,33.76305",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8085270140232: \"407f482e-0343-4183-9525-7deffa8b377f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1165510
+        "gn:id":1165510,
+        "ovtr:id":"407f482e-0343-4183-9525-7deffa8b377f"
     },
     "wof:country":"PK",
     "wof:geomhash":"818daa499de52fd5d030d15d8027652c",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1276211323,
-    "wof:lastmodified":1660238875,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahpur",
     "wof:parent_id":85675741,
     "wof:placetype":"locality",

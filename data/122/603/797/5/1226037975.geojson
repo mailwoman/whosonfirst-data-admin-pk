@@ -26,6 +26,12 @@
     "lbl:bbox":"68.49385,28.1282,68.53385,28.1682",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8572899416168: \"683b4e1f-1177-49cc-ab20-d364482aaeb3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1396815
+        "gn:id":1396815,
+        "ovtr:id":"683b4e1f-1177-49cc-ab20-d364482aaeb3"
     },
     "wof:country":"PK",
     "wof:geomhash":"12eeecc477a96f1e52adedb413c15e1a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226037975,
-    "wof:lastmodified":1566594508,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baland Yar Khan",
     "wof:parent_id":1108692379,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"68.30625,27.08609,68.34625,27.12609",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8024513440811: \"d670e4a6-e2bb-4c41-a4cb-3544c6da21e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7372206
+        "gn:id":7372206,
+        "ovtr:id":"d670e4a6-e2bb-4c41-a4cb-3544c6da21e9"
     },
     "wof:country":"PK",
     "wof:geomhash":"635b5f10cb01eb6176070427aecd35fc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225849349,
-    "wof:lastmodified":1566595192,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Jan Muhammad Barohi",
     "wof:parent_id":1108692329,
     "wof:placetype":"locality",

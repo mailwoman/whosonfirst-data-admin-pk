@@ -26,6 +26,12 @@
     "lbl:bbox":"70.09587,32.79908,70.13587,32.83908",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8748273104173: \"f71ef9a8-13e1-4b22-b661-f69d4b36ae3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1340564
+        "gn:id":1340564,
+        "ovtr:id":"f71ef9a8-13e1-4b22-b661-f69d4b36ae3b"
     },
     "wof:country":"PK",
     "wof:geomhash":"e59c4589b0ee9d7e0006ab71a6bfa2a0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326933817,
-    "wof:lastmodified":1566581797,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gurgurai Jai",
     "wof:parent_id":890422345,
     "wof:placetype":"locality",

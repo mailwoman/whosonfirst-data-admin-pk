@@ -26,6 +26,12 @@
     "lbl:bbox":"73.39208,32.32083,73.43208,32.36083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8264775355028: \"b4a83679-c189-48c2-a663-84214a55bb46\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1379974
+        "gn:id":1379974,
+        "ovtr:id":"b4a83679-c189-48c2-a663-84214a55bb46"
     },
     "wof:country":"PK",
     "wof:geomhash":"db47637c2f55ad38595e73311c4ab9c7",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310701449,
-    "wof:lastmodified":1566590267,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chhani Gahna",
     "wof:parent_id":1108692293,
     "wof:placetype":"locality",

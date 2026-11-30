@@ -26,6 +26,12 @@
     "lbl:bbox":"71.6286,34.85671,71.6686,34.89671",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8876788393109: \"251dbcf5-c544-4efb-b9e6-244035571509\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9269274
+        "gn:id":9269274,
+        "ovtr:id":"251dbcf5-c544-4efb-b9e6-244035571509"
     },
     "wof:country":"PK",
     "wof:geomhash":"e40ff808b6418720e2f9fac5894a0415",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243270821,
-    "wof:lastmodified":1566592868,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shaikhabad",
     "wof:parent_id":1108692289,
     "wof:placetype":"locality",

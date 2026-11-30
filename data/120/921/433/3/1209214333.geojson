@@ -26,6 +26,12 @@
     "lbl:bbox":"73.38245,30.90978,73.42245,30.94978",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8159400362810: \"9b6e4803-2e1e-40be-9366-89fff133f650\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1332008
+        "gn:id":1332008,
+        "ovtr:id":"9b6e4803-2e1e-40be-9366-89fff133f650"
     },
     "wof:country":"PK",
     "wof:geomhash":"0df7455a41baaecd02d69e7916b7408e",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209214333,
-    "wof:lastmodified":1566589201,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Thirty-six -Thirty-seven -Gogera Distributary",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

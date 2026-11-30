@@ -26,6 +26,12 @@
     "lbl:bbox":"73.46687,31.89035,73.50687,31.93035",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8953568188066: \"83dbf49e-35a2-4a3d-ba0f-26ee4c196ef6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7331310
+        "gn:id":7331310,
+        "ovtr:id":"83dbf49e-35a2-4a3d-ba0f-26ee4c196ef6"
     },
     "wof:country":"PK",
     "wof:geomhash":"9526e4b40dd31bbd11f3120f467e3f8a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360207959,
-    "wof:lastmodified":1566591195,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kharrani",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

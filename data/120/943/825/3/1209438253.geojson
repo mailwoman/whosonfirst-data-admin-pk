@@ -26,6 +26,12 @@
     "lbl:bbox":"71.42583,32.25917,71.46583,32.29917",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8609208840551: \"bbf111a7-d355-424a-94ee-29296c64b469\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1405056
+        "gn:id":1405056,
+        "ovtr:id":"bbf111a7-d355-424a-94ee-29296c64b469"
     },
     "wof:country":"PK",
     "wof:geomhash":"52c51b4267ec7707f8f1d23ba6af652e",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209438253,
-    "wof:lastmodified":1566589267,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hafizwala",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

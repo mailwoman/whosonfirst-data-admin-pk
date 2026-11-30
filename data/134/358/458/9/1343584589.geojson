@@ -26,6 +26,12 @@
     "lbl:bbox":"73.98182,30.58084,74.02182,30.62084",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8901940370486: \"23a548a6-8b81-4ba3-83f3-69ded4f32f59\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1164422
+        "gn:id":1164422,
+        "ovtr:id":"23a548a6-8b81-4ba3-83f3-69ded4f32f59"
     },
     "wof:country":"PK",
     "wof:geomhash":"84005c8ab9c5812e8720c7b3e1611e38",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343584589,
-    "wof:lastmodified":1566584402,
+    "wof:lastmodified":1796066469,
     "wof:name":"Umar Sukha Ladhuka",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

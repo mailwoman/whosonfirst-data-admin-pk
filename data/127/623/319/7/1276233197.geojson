@@ -26,6 +26,12 @@
     "lbl:bbox":"74.55725,31.53911,74.59725,31.57911",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8653372747954: \"0066b1b8-0301-43e3-89e2-4486fbb981f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11535119
+        "gn:id":11535119,
+        "ovtr:id":"0066b1b8-0301-43e3-89e2-4486fbb981f3"
     },
     "wof:country":"PK",
     "wof:geomhash":"338d1f5c6283f3cf7b5a06af59c22413",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276233197,
-    "wof:lastmodified":1566587568,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baradari",
     "wof:parent_id":1108692273,
     "wof:placetype":"locality",

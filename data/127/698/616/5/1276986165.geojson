@@ -26,6 +26,12 @@
     "lbl:bbox":"73.9228,31.41308,73.9628,31.45308",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8572275377648: \"cad52437-680a-426d-898e-5f2e52ae2ecc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1388490
+        "gn:id":1388490,
+        "ovtr:id":"cad52437-680a-426d-898e-5f2e52ae2ecc"
     },
     "wof:country":"PK",
     "wof:geomhash":"3a21434f21f18a1a3dbd6a0f81d76249",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276986165,
-    "wof:lastmodified":1566587856,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maliwala",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

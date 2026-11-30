@@ -26,6 +26,12 @@
     "lbl:bbox":"73.51096,33.35693,73.55096,33.39693",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8664045101712: \"3bf66cee-2808-4609-be9d-4eb461126026\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7100909
+        "gn:id":7100909,
+        "ovtr:id":"3bf66cee-2808-4609-be9d-4eb461126026"
     },
     "wof:country":"PK",
     "wof:geomhash":"feeec9a34b2b4150fde31b3f4dda3f00",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1277068703,
-    "wof:lastmodified":1566586576,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pindora Hadora",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

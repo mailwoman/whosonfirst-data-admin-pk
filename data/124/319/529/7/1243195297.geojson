@@ -26,6 +26,12 @@
     "lbl:bbox":"74.07865,32.52967,74.11865,32.56967",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8068128721839: \"32efa5b0-a46d-430d-939e-3c44f0632388\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1412909
+        "gn:id":1412909,
+        "ovtr:id":"32efa5b0-a46d-430d-939e-3c44f0632388"
     },
     "wof:country":"PK",
     "wof:geomhash":"a292022be58b846f64a645f56a9ed61c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243195297,
-    "wof:lastmodified":1566593062,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalla Punwan",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

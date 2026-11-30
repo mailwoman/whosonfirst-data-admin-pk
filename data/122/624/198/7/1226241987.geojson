@@ -26,6 +26,12 @@
     "lbl:bbox":"73.84932,32.59399,73.88932,32.63399",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8191903041092: \"6f4a4248-59e2-4e81-8f2a-9e39410117a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1180206
+        "gn:id":1180206,
+        "ovtr:id":"6f4a4248-59e2-4e81-8f2a-9e39410117a7"
     },
     "wof:country":"PK",
     "wof:geomhash":"fbded22e9190044cee0e2bc4d0bc5de6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226241987,
-    "wof:lastmodified":1566594806,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dal Bangas",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

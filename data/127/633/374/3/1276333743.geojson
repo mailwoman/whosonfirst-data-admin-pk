@@ -26,6 +26,12 @@
     "lbl:bbox":"73.45985,32.05167,73.49985,32.09167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8750578146717: \"6e195aaa-a6ee-4b01-9576-15d4eef3a13a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1169161
+        "gn:id":1169161,
+        "ovtr:id":"6e195aaa-a6ee-4b01-9576-15d4eef3a13a"
     },
     "wof:country":"PK",
     "wof:geomhash":"893d9b6cecec7b4a6758bc6c380d9819",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276333743,
-    "wof:lastmodified":1566587120,
+    "wof:lastmodified":1796066469,
     "wof:name":"Naurozpur",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

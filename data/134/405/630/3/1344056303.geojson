@@ -26,6 +26,12 @@
     "lbl:bbox":"73.71388,32.51499,73.75388,32.55499",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8304588681838: \"4a90afa3-2963-47de-b63f-8bcb158b7da1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1181187
+        "gn:id":1181187,
+        "ovtr:id":"4a90afa3-2963-47de-b63f-8bcb158b7da1"
     },
     "wof:country":"PK",
     "wof:geomhash":"6697f9c2df4a2cf23e4bfbe13ddf3ba4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344056303,
-    "wof:lastmodified":1566584614,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chhoranwala",
     "wof:parent_id":1108692293,
     "wof:placetype":"locality",

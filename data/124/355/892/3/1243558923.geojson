@@ -26,6 +26,12 @@
     "lbl:bbox":"69.37804,25.37752,69.41804,25.41752",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8834170197095: \"ba66f467-dbe4-435f-8771-18abbc57242f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1362341
+        "gn:id":1362341,
+        "ovtr:id":"ba66f467-dbe4-435f-8771-18abbc57242f"
     },
     "wof:country":"PK",
     "wof:geomhash":"db6e7ad41521662b251fed3c20cbbe73",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243558923,
-    "wof:lastmodified":1566592094,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Muhammad Saleh Bhambro",
     "wof:parent_id":1108692417,
     "wof:placetype":"locality",

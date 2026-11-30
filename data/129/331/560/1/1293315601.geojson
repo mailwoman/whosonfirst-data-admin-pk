@@ -26,6 +26,12 @@
     "lbl:bbox":"73.99338,30.6619,74.03338,30.7019",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8560637954291: \"a5197b64-0d9d-4940-9ef9-7dc82ddac995\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1172341
+        "gn:id":1172341,
+        "ovtr:id":"a5197b64-0d9d-4940-9ef9-7dc82ddac995"
     },
     "wof:country":"PK",
     "wof:geomhash":"4ff81f6e17059af3fe6520e4d8773a65",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293315601,
-    "wof:lastmodified":1566585116,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lakhu Malkan",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

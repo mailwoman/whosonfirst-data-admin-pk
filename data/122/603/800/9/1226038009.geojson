@@ -26,6 +26,12 @@
     "lbl:bbox":"67.80586,26.53215,67.84586,26.57215",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8994962777463: \"b33a02de-41e3-4d3a-a59c-7607fc3596c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1183678
+        "gn:id":1183678,
+        "ovtr:id":"b33a02de-41e3-4d3a-a59c-7607fc3596c1"
     },
     "wof:country":"PK",
     "wof:geomhash":"fa1e0f505bc84542c52d9b81388c7c4a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226038009,
-    "wof:lastmodified":1566594516,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bilawalpur",
     "wof:parent_id":1108692219,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"70.58321,32.90978,70.62321,32.94978",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8950323158531: \"97779c30-8775-465c-b815-090ffc653c6c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1332726
+        "gn:id":1332726,
+        "ovtr:id":"97779c30-8775-465c-b815-090ffc653c6c"
     },
     "wof:country":"PK",
     "wof:geomhash":"87e03e877e3d83912c7d51f773ae30df",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209522307,
-    "wof:lastmodified":1566588409,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shah Dev",
     "wof:parent_id":1108692137,
     "wof:placetype":"locality",

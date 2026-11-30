@@ -26,6 +26,12 @@
     "lbl:bbox":"66.64078,24.83355,66.68078,24.87355",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8145519294687: \"303bdcff-822e-4297-96f5-dc19b89470ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1173805
+        "gn:id":1173805,
+        "ovtr:id":"303bdcff-822e-4297-96f5-dc19b89470ff"
     },
     "wof:country":"PK",
     "wof:geomhash":"30a3aa38140cc191270a1f883bef7278",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327337799,
-    "wof:lastmodified":1566582309,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Mubarik Dadu",
     "wof:parent_id":1108692233,
     "wof:placetype":"locality",

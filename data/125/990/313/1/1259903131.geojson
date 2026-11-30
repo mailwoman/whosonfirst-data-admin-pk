@@ -26,6 +26,12 @@
     "lbl:bbox":"73.38127,31.929,73.42127,31.969",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8161195339012: \"2a691afc-023b-4e21-b8a2-ef4da6c9a245\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7331007
+        "gn:id":7331007,
+        "ovtr:id":"2a691afc-023b-4e21-b8a2-ef4da6c9a245"
     },
     "wof:country":"PK",
     "wof:geomhash":"75eb3009cc3d3632f5171b1a54eda413",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259903131,
-    "wof:lastmodified":1566593366,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wijhoan",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

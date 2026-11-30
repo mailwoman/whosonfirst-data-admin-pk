@@ -26,6 +26,12 @@
     "lbl:bbox":"73.3342,33.23199,73.3742,33.27199",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8116886008742: \"d0121a6a-da47-4df6-91b0-cdfefae1d8e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1106904
+        "gn:id":1106904,
+        "ovtr:id":"d0121a6a-da47-4df6-91b0-cdfefae1d8e2"
     },
     "wof:country":"PK",
     "wof:geomhash":"4aba4447d6c84661b3404c0ad5f359b8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343863771,
-    "wof:lastmodified":1566584870,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuri Sarfaraz",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

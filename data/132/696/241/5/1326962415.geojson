@@ -26,6 +26,12 @@
     "lbl:bbox":"74.17872,32.21807,74.21872,32.25807",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8478378807612: \"453b19e5-5296-4c2e-b7b7-720476a8cc98\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1172241
+        "gn:id":1172241,
+        "ovtr:id":"453b19e5-5296-4c2e-b7b7-720476a8cc98"
     },
     "wof:country":"PK",
     "wof:geomhash":"8552cd8c70f930896def4d8890f2b573",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326962415,
-    "wof:lastmodified":1566582986,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lambanwali",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

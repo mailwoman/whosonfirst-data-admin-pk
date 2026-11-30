@@ -26,6 +26,12 @@
     "lbl:bbox":"74.5878,32.18832,74.6278,32.22832",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8225276242816: \"c467d1b6-59e0-460c-9491-e7659b9f3076\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11464179
+        "gn:id":11464179,
+        "ovtr:id":"c467d1b6-59e0-460c-9491-e7659b9f3076"
     },
     "wof:country":"PK",
     "wof:geomhash":"374e229926fa3629485306510e2a76a8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293298233,
-    "wof:lastmodified":1566586248,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kotli Bhutta",
     "wof:parent_id":1108692381,
     "wof:placetype":"locality",

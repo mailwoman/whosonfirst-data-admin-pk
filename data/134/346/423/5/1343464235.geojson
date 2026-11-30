@@ -26,6 +26,12 @@
     "lbl:bbox":"73.36853,33.24566,73.40853,33.28566",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8875071952371: \"9147596e-31cb-41fc-87b5-556eb3ee1fb2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11457314
+        "gn:id":11457314,
+        "ovtr:id":"9147596e-31cb-41fc-87b5-556eb3ee1fb2"
     },
     "wof:country":"PK",
     "wof:geomhash":"dc3e9ba480ae93a5ea51025f5aea147a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343464235,
-    "wof:lastmodified":1566583741,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Hashu",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

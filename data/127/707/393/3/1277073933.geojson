@@ -26,6 +26,12 @@
     "lbl:bbox":"74.55848,32.14245,74.59848,32.18245",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8359138152816: \"38a90bc1-d65b-4681-bfc3-e846c67bfb82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1167036
+        "gn:id":1167036,
+        "ovtr:id":"38a90bc1-d65b-4681-bfc3-e846c67bfb82"
     },
     "wof:country":"PK",
     "wof:geomhash":"50df394a0097139269bfe6f639775b1e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1277073933,
-    "wof:lastmodified":1566586663,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ratta Jattal",
     "wof:parent_id":1108692381,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"67.86448,27.95869,67.90448,27.99869",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8553124243255: \"22243a7d-b716-4f12-86f7-23ec138cb0b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1352425
+        "gn:id":1352425,
+        "ovtr:id":"22243a7d-b716-4f12-86f7-23ec138cb0b0"
     },
     "wof:country":"PK",
     "wof:geomhash":"2c71044994a364108818d13a113d1fbb",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1310110141,
-    "wof:lastmodified":1566590702,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amani",
     "wof:parent_id":1108692355,
     "wof:placetype":"locality",

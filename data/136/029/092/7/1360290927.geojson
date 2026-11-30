@@ -26,6 +26,12 @@
     "lbl:bbox":"73.96743,32.29011,74.00743,32.33011",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8969951634060: \"45c1a312-5149-4213-aacc-cca72b27a19f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1184855
+        "gn:id":1184855,
+        "ovtr:id":"45c1a312-5149-4213-aacc-cca72b27a19f"
     },
     "wof:country":"PK",
     "wof:geomhash":"88cfe89dff2fcb2faa5ee32de537c817",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360290927,
-    "wof:lastmodified":1566591297,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahmadnagar",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

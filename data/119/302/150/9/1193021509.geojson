@@ -26,6 +26,12 @@
     "lbl:bbox":"74.84585,32.3277,74.88585,32.3677",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8188293208817: \"ccc160b0-3e19-40ea-915c-e13b2839c327\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7465482
+        "gn:id":7465482,
+        "ovtr:id":"ccc160b0-3e19-40ea-915c-e13b2839c327"
     },
     "wof:country":"PK",
     "wof:geomhash":"28c61fc7a81c65ec4582aeee8c702839",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1193021509,
-    "wof:lastmodified":1566589636,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khokhar",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

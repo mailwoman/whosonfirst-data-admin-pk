@@ -26,6 +26,12 @@
     "lbl:bbox":"71.89508,33.865,71.93508,33.905",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8915899798831: \"23810d4f-c779-46e3-be49-a666ce58bca3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1165236
+        "gn:id":1165236,
+        "ovtr:id":"23810d4f-c779-46e3-be49-a666ce58bca3"
     },
     "wof:country":"PK",
     "wof:geomhash":"7bf28978236939dafa95c9f0dbb5abea",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343359957,
-    "wof:lastmodified":1566584269,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sheikhi",
     "wof:parent_id":1108692335,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"70.2015,32.78912,70.2415,32.82912",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8306707378782: \"7ffec290-1718-4411-9162-32685b97ae93\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1340549
+        "gn:id":1340549,
+        "ovtr:id":"7ffec290-1718-4411-9162-32685b97ae93"
     },
     "wof:country":"PK",
     "wof:geomhash":"7713ce917b4ad4046c1e138ea1270bae",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276445577,
-    "wof:lastmodified":1566586793,
+    "wof:lastmodified":1796066469,
     "wof:name":"Richi Kashkai",
     "wof:parent_id":890422345,
     "wof:placetype":"locality",

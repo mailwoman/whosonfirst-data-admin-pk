@@ -26,6 +26,12 @@
     "lbl:bbox":"73.64111,31.23833,73.68111,31.27833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8137034080864: \"e2c6822a-8345-451d-9d02-8f98d4ed6ec4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1419896
+        "gn:id":1419896,
+        "ovtr:id":"e2c6822a-8345-451d-9d02-8f98d4ed6ec4"
     },
     "wof:country":"PK",
     "wof:geomhash":"14e28a3888db4fab45087a3f0f754378",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259606559,
-    "wof:lastmodified":1566593870,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chah Khushhalwala",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

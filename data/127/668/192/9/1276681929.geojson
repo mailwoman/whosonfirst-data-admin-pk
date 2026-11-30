@@ -26,6 +26,12 @@
     "lbl:bbox":"74.02949,32.59049,74.06949,32.63049",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8775279569449: \"f863199a-d7f4-458b-9452-7ddda8c20e2f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1412838
+        "gn:id":1412838,
+        "ovtr:id":"f863199a-d7f4-458b-9452-7ddda8c20e2f"
     },
     "wof:country":"PK",
     "wof:geomhash":"f2a5ed4a738056aa74e800a54a2c192f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276681929,
-    "wof:lastmodified":1566587284,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khipranwala",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"68.12503,28.067,68.16503,28.107",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8796732508940: \"073512f1-6c62-48fe-8a02-9bc5239a32a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1184539
+        "gn:id":1184539,
+        "ovtr:id":"073512f1-6c62-48fe-8a02-9bc5239a32a8"
     },
     "wof:country":"PK",
     "wof:geomhash":"4101acc5ffc7222d1cd865646973e9b7",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242872473,
-    "wof:lastmodified":1566592206,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amirabad Bhutto",
     "wof:parent_id":1108692215,
     "wof:placetype":"locality",

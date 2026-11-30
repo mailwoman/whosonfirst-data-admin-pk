@@ -26,6 +26,12 @@
     "lbl:bbox":"73.62109,32.4725,73.66109,32.5125",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8462117056241: \"03e49c24-ac22-4260-8c38-fd2d06478767\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1380143
+        "gn:id":1380143,
+        "ovtr:id":"03e49c24-ac22-4260-8c38-fd2d06478767"
     },
     "wof:country":"PK",
     "wof:geomhash":"4056c56edcf245261b3082bfac5f870f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293692397,
-    "wof:lastmodified":1566585845,
+    "wof:lastmodified":1796066469,
     "wof:name":"Doburji",
     "wof:parent_id":1108692293,
     "wof:placetype":"locality",

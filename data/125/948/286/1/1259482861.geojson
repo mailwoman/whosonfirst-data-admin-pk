@@ -26,6 +26,12 @@
     "lbl:bbox":"73.89104,32.09333,73.93104,32.13333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8285433730595: \"26c9d453-70ff-459a-86c4-41c276eebd4e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1167568
+        "gn:id":1167568,
+        "ovtr:id":"26c9d453-70ff-459a-86c4-41c276eebd4e"
     },
     "wof:country":"PK",
     "wof:geomhash":"91fc4e36904f09b4f7f4690b31d4fa08",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259482861,
-    "wof:lastmodified":1566593407,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qila Diwan Singh",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

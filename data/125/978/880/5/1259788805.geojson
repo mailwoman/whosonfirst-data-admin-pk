@@ -26,6 +26,12 @@
     "lbl:bbox":"73.73579,30.11833,73.77579,30.15833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8576678196485: \"98f794f8-4716-41d8-bf54-df35b303d4b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1182583
+        "gn:id":1182583,
+        "ovtr:id":"98f794f8-4716-41d8-bf54-df35b303d4b0"
     },
     "wof:country":"PK",
     "wof:geomhash":"2d09d559438153e083034408ad0c6981",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259788805,
-    "wof:lastmodified":1566593546,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bholewala",
     "wof:parent_id":1108692127,
     "wof:placetype":"locality",

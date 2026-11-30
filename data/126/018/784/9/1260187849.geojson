@@ -26,6 +26,12 @@
     "lbl:bbox":"73.63709,30.16097,73.67709,30.20097",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8858094190439: \"d6928584-30b2-4675-9610-a529875ca83c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11540650
+        "gn:id":11540650,
+        "ovtr:id":"d6928584-30b2-4675-9610-a529875ca83c"
     },
     "wof:country":"PK",
     "wof:geomhash":"ede542e85934d0088dbc59ebf8b61f32",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260187849,
-    "wof:lastmodified":1566589971,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jhok Nasrana",
     "wof:parent_id":1108692127,
     "wof:placetype":"locality",

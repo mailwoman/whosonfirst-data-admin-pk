@@ -26,6 +26,12 @@
     "lbl:bbox":"73.9457,31.37584,73.9857,31.41584",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8756306389250: \"02a09bbc-dc96-4bd7-8aed-9ca229bc6795\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1171670
+        "gn:id":1171670,
+        "ovtr:id":"02a09bbc-dc96-4bd7-8aed-9ca229bc6795"
     },
     "wof:country":"PK",
     "wof:geomhash":"296be0bbcc67da61397e3bb0530feb1e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276979839,
-    "wof:lastmodified":1566587752,
+    "wof:lastmodified":1796066469,
     "wof:name":"Madho Das",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

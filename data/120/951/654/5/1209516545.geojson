@@ -26,6 +26,12 @@
     "lbl:bbox":"71.93797,34.43272,71.97797,34.47272",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8157689119542: \"571d4233-e94f-476a-9dc0-d09a2041c9fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1449513
+        "gn:id":1449513,
+        "ovtr:id":"571d4233-e94f-476a-9dc0-d09a2041c9fc"
     },
     "wof:country":"PK",
     "wof:geomhash":"faa2292c60be158761d5c408e175a472",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209516545,
-    "wof:lastmodified":1566588984,
+    "wof:lastmodified":1796066469,
     "wof:name":"Latifai Kalle",
     "wof:parent_id":1108692291,
     "wof:placetype":"locality",

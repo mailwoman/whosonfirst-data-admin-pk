@@ -26,6 +26,12 @@
     "lbl:bbox":"67.8151,25.34174,67.8551,25.38174",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8183781665500: \"bd99a5d2-894e-4982-bb5f-66558192c91a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1163621
+        "gn:id":1163621,
+        "ovtr:id":"bd99a5d2-894e-4982-bb5f-66558192c91a"
     },
     "wof:country":"PK",
     "wof:geomhash":"56969a4efb8c56d67480e1ca47197dda",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293388287,
-    "wof:lastmodified":1566584934,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thano Bula",
     "wof:parent_id":1108692219,
     "wof:placetype":"locality",

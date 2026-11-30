@@ -26,6 +26,12 @@
     "lbl:bbox":"73.75278,30.78848,73.79278,30.82848",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319707331166: \"9b74f979-79e3-47a8-bdb8-d462eebb207e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11544416
+        "gn:id":11544416,
+        "ovtr:id":"9b74f979-79e3-47a8-bdb8-d462eebb207e"
     },
     "wof:country":"PK",
     "wof:geomhash":"c1ffafa332d2d1b30dce00071b5b0b9e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259382415,
-    "wof:lastmodified":1566593204,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Twenty Disributary",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

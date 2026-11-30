@@ -26,6 +26,12 @@
     "lbl:bbox":"74.85097,35.3445,74.89097,35.3845",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8714631165832: \"274b0072-93af-42e3-a23b-b360247b06b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11079080
+        "gn:id":11079080,
+        "ovtr:id":"274b0072-93af-42e3-a23b-b360247b06b1"
     },
     "wof:country":"PK",
     "wof:geomhash":"458292d9824f00a85c5b465704b3a11e",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259368685,
-    "wof:lastmodified":1566593158,
+    "wof:lastmodified":1796066469,
     "wof:name":"Los Bala",
     "wof:parent_id":1108692167,
     "wof:placetype":"locality",

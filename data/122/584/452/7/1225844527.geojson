@@ -26,6 +26,12 @@
     "lbl:bbox":"74.00572,32.57163,74.04572,32.61163",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8312034609123: \"62757c32-155d-486d-b771-c56efb000957\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1412870
+        "gn:id":1412870,
+        "ovtr:id":"62757c32-155d-486d-b771-c56efb000957"
     },
     "wof:country":"PK",
     "wof:geomhash":"0f1de5c01fa116dd164eb614505aa223",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1225844527,
-    "wof:lastmodified":1566595176,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chhangwali",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

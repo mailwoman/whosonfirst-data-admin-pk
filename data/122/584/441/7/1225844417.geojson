@@ -26,6 +26,12 @@
     "lbl:bbox":"73.65055,31.97685,73.69055,32.01685",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8065102372097: \"8e4e93ac-2a17-4420-a4ff-5f55f87e6102\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1388936
+        "gn:id":1388936,
+        "ovtr:id":"8e4e93ac-2a17-4420-a4ff-5f55f87e6102"
     },
     "wof:country":"PK",
     "wof:geomhash":"a6c6e7982460ceb5ed30ca971755c345",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1225844417,
-    "wof:lastmodified":1566595172,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wachhoke Khurd",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

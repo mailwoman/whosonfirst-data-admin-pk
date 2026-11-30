@@ -26,6 +26,12 @@
     "lbl:bbox":"70.19134,28.41849,70.23134,28.45849",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8220477683527: \"ed5e0b66-1727-454f-a5a6-33e37821e274\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1355077
+        "gn:id":1355077,
+        "ovtr:id":"ed5e0b66-1727-454f-a5a6-33e37821e274"
     },
     "wof:country":"PK",
     "wof:geomhash":"d0cb02475ef07d84d6aacbc6e2702813",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242783265,
-    "wof:lastmodified":1566592751,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bahadurpur",
     "wof:parent_id":1108692357,
     "wof:placetype":"locality",

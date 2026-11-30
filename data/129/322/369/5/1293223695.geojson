@@ -26,6 +26,12 @@
     "lbl:bbox":"73.31933,31.87128,73.35933,31.91128",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8999853527034: \"29f6cd3d-ab1a-43c9-9457-55d49157976d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7331333
+        "gn:id":7331333,
+        "ovtr:id":"29f6cd3d-ab1a-43c9-9457-55d49157976d"
     },
     "wof:country":"PK",
     "wof:geomhash":"c4699445aa0a6ad7837981e3acd6dda2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293223695,
-    "wof:lastmodified":1566585624,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thatta Khairo Matmul",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

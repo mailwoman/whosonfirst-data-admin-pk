@@ -26,6 +26,12 @@
     "lbl:bbox":"70.73384,32.78243,70.77384,32.82243",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8283342984813: \"4f179363-3b6f-42db-94ca-121c9e22d9e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1436367
+        "gn:id":1436367,
+        "ovtr:id":"4f179363-3b6f-42db-94ca-121c9e22d9e6"
     },
     "wof:country":"PK",
     "wof:geomhash":"c7e1318934c0fee4689ca781f547a177",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360292349,
-    "wof:lastmodified":1566591284,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nar Quli Khan",
     "wof:parent_id":1108692275,
     "wof:placetype":"locality",

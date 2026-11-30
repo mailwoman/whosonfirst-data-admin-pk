@@ -26,6 +26,12 @@
     "lbl:bbox":"75.09224,32.35496,75.13224,32.39496",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8887897260434: \"874cb1b1-f6af-45a8-a622-f5af61574723\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11081478
+        "gn:id":11081478,
+        "ovtr:id":"874cb1b1-f6af-45a8-a622-f5af61574723"
     },
     "wof:country":"PK",
     "wof:geomhash":"a53bcea25e59b4e4398774e3a34357fa",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293486953,
-    "wof:lastmodified":1566585389,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kohliyan Khurd",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

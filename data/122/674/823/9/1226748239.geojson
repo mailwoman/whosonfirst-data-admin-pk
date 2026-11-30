@@ -26,6 +26,12 @@
     "lbl:bbox":"71.4232,33.87671,71.4632,33.91671",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8541896675129: \"18256561-4dd8-489f-98e1-32d28d90a81e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10251558
+        "gn:id":10251558,
+        "ovtr:id":"18256561-4dd8-489f-98e1-32d28d90a81e"
     },
     "wof:country":"PK",
     "wof:geomhash":"008968206a08c774cec397c0d58eaeb9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226748239,
-    "wof:lastmodified":1566594283,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malak Garhi",
     "wof:parent_id":1108692347,
     "wof:placetype":"locality",

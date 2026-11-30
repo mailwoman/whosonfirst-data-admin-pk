@@ -26,6 +26,12 @@
     "lbl:bbox":"72.96942,34.4366,73.00942,34.4766",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8058725264340: \"00cd7c0a-e5b0-4348-9541-417ae5b1576e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1482190
+        "gn:id":1482190,
+        "ovtr:id":"00cd7c0a-e5b0-4348-9541-417ae5b1576e"
     },
     "wof:country":"PK",
     "wof:geomhash":"421e7f3c35a1f2d271f0798d012f13eb",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276449461,
-    "wof:lastmodified":1566586823,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shergarh",
     "wof:parent_id":1108692295,
     "wof:placetype":"locality",

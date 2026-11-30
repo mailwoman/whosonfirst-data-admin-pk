@@ -26,6 +26,12 @@
     "lbl:bbox":"73.35224,32.70206,73.39224,32.74206",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8987870018446: \"f1350a64-b558-43b9-92c1-2369fc84f631\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1371228
+        "gn:id":1371228,
+        "ovtr:id":"f1350a64-b558-43b9-92c1-2369fc84f631"
     },
     "wof:country":"PK",
     "wof:geomhash":"a3501b0b71751c57d91b013323b23f00",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1344256441,
-    "wof:lastmodified":1566583513,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Hatar",
     "wof:parent_id":1108692227,
     "wof:placetype":"locality",

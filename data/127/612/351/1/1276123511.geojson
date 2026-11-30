@@ -26,6 +26,12 @@
     "lbl:bbox":"74.45253,31.73841,74.49253,31.77841",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8112977255311: \"03f04143-4ce8-41a7-83de-0b28994df3fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1331326
+        "gn:id":1331326,
+        "ovtr:id":"03f04143-4ce8-41a7-83de-0b28994df3fc"
     },
     "wof:country":"PK",
     "wof:geomhash":"fad58d2fec2c684334b1af52510542e5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276123511,
-    "wof:lastmodified":1566587610,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sharifpur Khurd",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

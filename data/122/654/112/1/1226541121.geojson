@@ -26,6 +26,12 @@
     "lbl:bbox":"70.58688,32.50564,70.62688,32.54564",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8919327132481: \"e2a5bc52-59bd-459e-a318-839fa4cfb31a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1174338
+        "gn:id":1174338,
+        "ovtr:id":"e2a5bc52-59bd-459e-a318-839fa4cfb31a"
     },
     "wof:country":"PK",
     "wof:geomhash":"8f970348613b6e826a30fe754f703cee",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226541121,
-    "wof:lastmodified":1566595072,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khairu Khel",
     "wof:parent_id":1108692275,
     "wof:placetype":"locality",

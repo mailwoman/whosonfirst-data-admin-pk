@@ -26,6 +26,12 @@
     "lbl:bbox":"74.7635,32.06744,74.8035,32.10744",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8707614756220: \"e0d1fd55-7e6b-42e4-8ee0-0ca160be8e10\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1178461
+        "gn:id":1178461,
+        "ovtr:id":"e0d1fd55-7e6b-42e4-8ee0-0ca160be8e10"
     },
     "wof:country":"PK",
     "wof:geomhash":"e306c6e580077f700feafe3e2ac6c1e0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276340567,
-    "wof:lastmodified":1566587165,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghota Fatehgarh",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"73.93479,30.22249,73.97479,30.26249",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8129843000082: \"20303401-7d03-455d-813f-edf0c3af6272\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11545100
+        "gn:id":11545100,
+        "ovtr:id":"20303401-7d03-455d-813f-edf0c3af6272"
     },
     "wof:country":"PK",
     "wof:geomhash":"d79af31992d066d97f83610cad41a438",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242677281,
-    "wof:lastmodified":1566592448,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhari Muhammad Hussain",
     "wof:parent_id":1108692127,
     "wof:placetype":"locality",

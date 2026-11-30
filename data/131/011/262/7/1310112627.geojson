@@ -26,6 +26,12 @@
     "lbl:bbox":"70.91677,32.94228,70.95677,32.98228",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8439852590333: \"e1a048ce-2450-47c7-b094-f86be19e45d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1334614
+        "gn:id":1334614,
+        "ovtr:id":"e1a048ce-2450-47c7-b094-f86be19e45d0"
     },
     "wof:country":"PK",
     "wof:geomhash":"187e3f6493a11c7b88438dfe0d696631",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310112627,
-    "wof:lastmodified":1566590725,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bagar Khel",
     "wof:parent_id":1108692235,
     "wof:placetype":"locality",

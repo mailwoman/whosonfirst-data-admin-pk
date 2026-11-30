@@ -26,6 +26,12 @@
     "lbl:bbox":"73.14055,33.69302,73.18055,33.73302",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8008252445266: \"61ce9970-b58a-4dc9-82a6-ce4d8fb887f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11449824
+        "gn:id":11449824,
+        "ovtr:id":"61ce9970-b58a-4dc9-82a6-ce4d8fb887f7"
     },
     "wof:country":"PK",
     "wof:geomhash":"21a32240042828e80c5e7887d748d8d4",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1343646373,
-    "wof:lastmodified":1566583506,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banni Gala",
     "wof:parent_id":85675741,
     "wof:placetype":"locality",

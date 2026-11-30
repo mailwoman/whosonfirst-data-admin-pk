@@ -26,6 +26,12 @@
     "lbl:bbox":"74.4574,32.35556,74.4974,32.39556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8221157702592: \"b922c836-8195-4ace-80a4-6283b1fc00b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1380522
+        "gn:id":1380522,
+        "ovtr:id":"b922c836-8195-4ace-80a4-6283b1fc00b9"
     },
     "wof:country":"PK",
     "wof:geomhash":"414fb65408d62299113a97b97392e24f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243459843,
-    "wof:lastmodified":1566592935,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhallowali",
     "wof:parent_id":1108692381,
     "wof:placetype":"locality",

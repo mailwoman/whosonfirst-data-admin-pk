@@ -26,6 +26,12 @@
     "lbl:bbox":"67.81693,26.46692,67.85693,26.50692",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8815616759549: \"50526b2a-3b34-4d46-8d43-05404ba95124\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11120816
+        "gn:id":11120816,
+        "ovtr:id":"50526b2a-3b34-4d46-8d43-05404ba95124"
     },
     "wof:country":"PK",
     "wof:geomhash":"a0c9cec2b5face0d11b0e0240e49d00e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260072995,
-    "wof:lastmodified":1566589801,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Rahim Ali",
     "wof:parent_id":1108692219,
     "wof:placetype":"locality",

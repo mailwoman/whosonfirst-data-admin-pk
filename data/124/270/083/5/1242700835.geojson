@@ -26,6 +26,12 @@
     "lbl:bbox":"72.32846,33.46903,72.36846,33.50903",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8523757822007: \"1bd26107-6e03-484e-b399-cbe64f34bea3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1340754
+        "gn:id":1340754,
+        "ovtr:id":"1bd26107-6e03-484e-b399-cbe64f34bea3"
     },
     "wof:country":"PK",
     "wof:geomhash":"8e791e225a67f0756d4f84ed26a95f16",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242700835,
-    "wof:lastmodified":1566592632,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Fazal Eilahi",
     "wof:parent_id":1108692119,
     "wof:placetype":"locality",

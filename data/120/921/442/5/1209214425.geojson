@@ -26,6 +26,12 @@
     "lbl:bbox":"73.61377,31.71298,73.65377,31.75298",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8376482877928: \"d82cf71b-cdee-4a58-856d-6ec18c594768\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1169083
+        "gn:id":1169083,
+        "ovtr:id":"d82cf71b-cdee-4a58-856d-6ec18c594768"
     },
     "wof:country":"PK",
     "wof:geomhash":"2af509b9d6eb74745b14bed476ecfe7b",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209214425,
-    "wof:lastmodified":1566589197,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Fourteen Rakh Branch",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

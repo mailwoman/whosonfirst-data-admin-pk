@@ -26,6 +26,12 @@
     "lbl:bbox":"68.5411,25.67958,68.5811,25.71958",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8145816523374: \"9269276e-72b1-4c9b-b8ed-0e8482cdf872\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1162998
+        "gn:id":1162998,
+        "ovtr:id":"9269276e-72b1-4c9b-b8ed-0e8482cdf872"
     },
     "wof:country":"PK",
     "wof:geomhash":"034779509315e9debce8ed768ab7f4a5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310694321,
-    "wof:lastmodified":1566590981,
+    "wof:lastmodified":1796066469,
     "wof:name":"Udero Lal",
     "wof:parent_id":1108692303,
     "wof:placetype":"locality",

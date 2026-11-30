@@ -26,6 +26,12 @@
     "lbl:bbox":"68.01697,28.43403,68.05697,28.47403",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8733756634584: \"71d0237a-25a0-4b23-ab06-e0f83e25eeb6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11279123
+        "gn:id":11279123,
+        "ovtr:id":"71d0237a-25a0-4b23-ab06-e0f83e25eeb6"
     },
     "wof:country":"PK",
     "wof:geomhash":"a8633d03a81ee18620507ad1f5d36e8e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310113495,
-    "wof:lastmodified":1566590711,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manjo Shori",
     "wof:parent_id":1108692327,
     "wof:placetype":"locality",

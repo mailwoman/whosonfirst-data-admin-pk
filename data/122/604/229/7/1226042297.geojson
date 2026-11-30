@@ -26,6 +26,12 @@
     "lbl:bbox":"73.49334,30.68716,73.53334,30.72716",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8718558178716: \"b8791592-1bbd-45a4-af04-c303ef2ca5c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11544298
+        "gn:id":11544298,
+        "ovtr:id":"b8791592-1bbd-45a4-af04-c303ef2ca5c8"
     },
     "wof:country":"PK",
     "wof:geomhash":"384f9ef33e9eea38db909e0986ec699a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226042297,
-    "wof:lastmodified":1566594446,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Thirty-three Two Left",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

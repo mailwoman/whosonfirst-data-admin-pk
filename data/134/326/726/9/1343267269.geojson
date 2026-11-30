@@ -26,6 +26,12 @@
     "lbl:bbox":"74.12815,32.4185,74.16815,32.4585",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8543373400760: \"0db439b5-4901-4086-a698-3b57c87321c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1412972
+        "gn:id":1412972,
+        "ovtr:id":"0db439b5-4901-4086-a698-3b57c87321c9"
     },
     "wof:country":"PK",
     "wof:geomhash":"f3acf07f7f8834e4058a35d58b8e2b35",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343267269,
-    "wof:lastmodified":1566584816,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khagha Mittar",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

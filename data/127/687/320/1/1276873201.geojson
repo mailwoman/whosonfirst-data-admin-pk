@@ -26,6 +26,12 @@
     "lbl:bbox":"71.82423,34.80659,71.86423,34.84659",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8695391931740: \"d5938789-a3e7-4907-9da9-a87ae39afbcc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1111188
+        "gn:id":1111188,
+        "ovtr:id":"d5938789-a3e7-4907-9da9-a87ae39afbcc"
     },
     "wof:country":"PK",
     "wof:geomhash":"b4a212911ed052e42aa889e212b7dc6c",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276873201,
-    "wof:lastmodified":1566587010,
+    "wof:lastmodified":1796066469,
     "wof:name":"Timargara",
     "wof:parent_id":1108692289,
     "wof:placetype":"locality",

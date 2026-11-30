@@ -26,6 +26,12 @@
     "lbl:bbox":"67.84264,27.43381,67.88264,27.47381",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8544687077779: \"e4e27032-ad4e-42fc-a911-316ca6a679aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11117588
+        "gn:id":11117588,
+        "ovtr:id":"e4e27032-ad4e-42fc-a911-316ca6a679aa"
     },
     "wof:country":"PK",
     "wof:geomhash":"69c84d8ae20b9b0eacb0148b189e2ec3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242872375,
-    "wof:lastmodified":1566592215,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khawand Dino Gugani",
     "wof:parent_id":1108692355,
     "wof:placetype":"locality",

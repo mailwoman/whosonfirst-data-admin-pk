@@ -26,6 +26,12 @@
     "lbl:bbox":"73.40905,33.44467,73.44905,33.48467",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8696267442054: \"14f27d4a-4c77-4813-b9a0-6977cc1d4a19\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,6 +50,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1168547,
+        "ovtr:id":"14f27d4a-4c77-4813-b9a0-6977cc1d4a19",
         "wk:page":"Bhala_Khar"
     },
     "wof:country":"PK",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259979425,
-    "wof:lastmodified":1566593356,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palakhar",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

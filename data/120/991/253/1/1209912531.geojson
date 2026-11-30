@@ -26,6 +26,12 @@
     "lbl:bbox":"68.40853,27.47134,68.44853,27.51134",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8885447398688: \"f0880fef-fae4-43ce-b770-de873b3d7a2f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1411824
+        "gn:id":1411824,
+        "ovtr:id":"f0880fef-fae4-43ce-b770-de873b3d7a2f"
     },
     "wof:country":"PK",
     "wof:geomhash":"120e025076660b91676ffb0207096526",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209912531,
-    "wof:lastmodified":1566588234,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Ali Muhammad Gad",
     "wof:parent_id":1108692245,
     "wof:placetype":"locality",

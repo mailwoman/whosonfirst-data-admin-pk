@@ -26,6 +26,12 @@
     "lbl:bbox":"73.17664,34.5139,73.21664,34.5539",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8704653481947: \"8af5d2d8-0d3c-49d0-8f59-f4a38c95eb96\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1174741
+        "gn:id":1174741,
+        "ovtr:id":"8af5d2d8-0d3c-49d0-8f59-f4a38c95eb96"
     },
     "wof:country":"PK",
     "wof:geomhash":"a3b8f626fde344caa3a89b8c908780e5",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1225944957,
-    "wof:lastmodified":1566594081,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karmang Pain",
     "wof:parent_id":1108692295,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"73.91872,32.57869,73.95872,32.61869",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8262470097121: \"a7dbabbe-30c6-4d4e-849c-16c4fe5f60cd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1166656
+        "gn:id":1166656,
+        "ovtr:id":"a7dbabbe-30c6-4d4e-849c-16c4fe5f60cd"
     },
     "wof:country":"PK",
     "wof:geomhash":"c31afee40c8d3ec88d10a472bb71d5de",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226575103,
-    "wof:lastmodified":1566594557,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saduki",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

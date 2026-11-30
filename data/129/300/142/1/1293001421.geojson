@@ -26,6 +26,12 @@
     "lbl:bbox":"71.59272,33.50956,71.63272,33.54956",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8580320936265: \"5ce4f8c7-2b11-4e27-9747-75441e8efac0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,6 +45,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7075554,
+        "ovtr:id":"5ce4f8c7-2b11-4e27-9747-75441e8efac0",
         "wk:page":"Gandiali_Bala"
     },
     "wof:country":"PK",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293001421,
-    "wof:lastmodified":1566585007,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gandiali Bala",
     "wof:parent_id":1108692263,
     "wof:placetype":"locality",

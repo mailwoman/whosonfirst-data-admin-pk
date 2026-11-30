@@ -26,6 +26,12 @@
     "lbl:bbox":"73.76858,32.1043,73.80858,32.1443",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8628033982896: \"edf62891-14cf-4764-951e-1ef77f6fd1e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1173008
+        "gn:id":1173008,
+        "ovtr:id":"edf62891-14cf-4764-951e-1ef77f6fd1e4"
     },
     "wof:country":"PK",
     "wof:geomhash":"202144a727b658e93e8173a66c467b5e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310304637,
-    "wof:lastmodified":1566590539,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kotli Sujana",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

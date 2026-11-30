@@ -26,6 +26,12 @@
     "lbl:bbox":"74.46363,31.23486,74.50363,31.27486",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8550215117859: \"b48b42f7-2ed0-4c7f-be2e-60f4b1041acb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1176725
+        "gn:id":1176725,
+        "ovtr:id":"b48b42f7-2ed0-4c7f-be2e-60f4b1041acb"
     },
     "wof:country":"PK",
     "wof:geomhash":"3b9a29ce799ea1484145d8fafef7f9bf",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276979857,
-    "wof:lastmodified":1566587756,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ibrahimabad",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

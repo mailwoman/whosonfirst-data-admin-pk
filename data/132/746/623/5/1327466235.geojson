@@ -26,6 +26,12 @@
     "lbl:bbox":"75.04607,32.13779,75.08607,32.17779",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8768819719255: \"f430921c-afef-48c7-b07f-525047901acc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1182027
+        "gn:id":1182027,
+        "ovtr:id":"f430921c-afef-48c7-b07f-525047901acc"
     },
     "wof:country":"PK",
     "wof:geomhash":"3570d609c788f37cbd5f7e6f461e41e1",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327466235,
-    "wof:lastmodified":1566582149,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bustan",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

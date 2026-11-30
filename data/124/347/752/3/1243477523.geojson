@@ -26,6 +26,12 @@
     "lbl:bbox":"73.74301,31.81172,73.78301,31.85172",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8680744999574: \"00cb6ad0-3e2c-4fca-a1a0-d50c68c3f79e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1331059
+        "gn:id":1331059,
+        "ovtr:id":"00cb6ad0-3e2c-4fca-a1a0-d50c68c3f79e"
     },
     "wof:country":"PK",
     "wof:geomhash":"295e2da326624157b1d5206fc5b77899",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243477523,
-    "wof:lastmodified":1566592530,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thatta Ali",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

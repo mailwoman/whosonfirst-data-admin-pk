@@ -26,6 +26,12 @@
     "lbl:bbox":"74.51834,32.60964,74.55834,32.64964",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8360972989450: \"31f9fbb8-f47d-4834-a2c2-af9b57151ef7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1167155
+        "gn:id":1167155,
+        "ovtr:id":"31f9fbb8-f47d-4834-a2c2-af9b57151ef7"
     },
     "wof:country":"PK",
     "wof:geomhash":"233d38c4cb7b8ad4d7328204745f9689",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226669443,
-    "wof:lastmodified":1566594554,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rangpur Sarochan",
     "wof:parent_id":1108692381,
     "wof:placetype":"locality",

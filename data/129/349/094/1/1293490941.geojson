@@ -26,6 +26,12 @@
     "lbl:bbox":"71.22914,33.87484,71.26914,33.91484",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8220064043561: \"e2bd21cd-ca20-4838-b18e-5e83a43f153d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10202363
+        "gn:id":10202363,
+        "ovtr:id":"e2bd21cd-ca20-4838-b18e-5e83a43f153d"
     },
     "wof:country":"PK",
     "wof:geomhash":"907fe8de404ab011a0a16e42839fe721",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293490941,
-    "wof:lastmodified":1566585478,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qamar Khel",
     "wof:parent_id":1108692255,
     "wof:placetype":"locality",

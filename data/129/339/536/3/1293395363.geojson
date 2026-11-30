@@ -26,6 +26,12 @@
     "lbl:bbox":"73.91073,32.42768,73.95073,32.46768",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8176612803066: \"e48880f7-fc71-4dd1-919d-3597a1512dfe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1173854
+        "gn:id":1173854,
+        "ovtr:id":"e48880f7-fc71-4dd1-919d-3597a1512dfe"
     },
     "wof:country":"PK",
     "wof:geomhash":"219cfb42c9ffb06ef06e126b6913f28d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293395363,
-    "wof:lastmodified":1566585205,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khojianwali",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

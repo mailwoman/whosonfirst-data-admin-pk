@@ -26,6 +26,12 @@
     "lbl:bbox":"68.41216,25.38702,68.45216,25.42702",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8100769940280: \"26421cc7-4ebe-449d-b476-13137e941ff8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1414202
+        "gn:id":1414202,
+        "ovtr:id":"26421cc7-4ebe-449d-b476-13137e941ff8"
     },
     "wof:country":"PK",
     "wof:geomhash":"b7db6a6379853e6f518de4ebf0e7153e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276440189,
-    "wof:lastmodified":1566586844,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghulam Haider Balouch",
     "wof:parent_id":1108692211,
     "wof:placetype":"locality",

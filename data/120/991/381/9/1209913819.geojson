@@ -26,6 +26,12 @@
     "lbl:bbox":"73.22649,33.28109,73.26649,33.32109",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8330289537066: \"6df9f208-da10-4257-adc1-ae80147f4788\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1178391,
+        "ovtr:id":"6df9f208-da10-4257-adc1-ae80147f4788",
         "wk:page":"Ghungrila"
     },
     "wof:country":"PK",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1209913819,
-    "wof:lastmodified":1566588247,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghungrila",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

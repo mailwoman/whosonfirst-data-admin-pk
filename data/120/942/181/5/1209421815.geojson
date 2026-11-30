@@ -26,6 +26,12 @@
     "lbl:bbox":"72.6123,35.09332,72.6523,35.13332",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8307830223984: \"0db31cb6-dfb3-46e7-84aa-544018fd8f39\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1478878
+        "gn:id":1478878,
+        "ovtr:id":"0db31cb6-dfb3-46e7-84aa-544018fd8f39"
     },
     "wof:country":"PK",
     "wof:geomhash":"a0385424e1aef78543aa9267d3798ef1",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209421815,
-    "wof:lastmodified":1566589134,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gul Banda",
     "wof:parent_id":1108692399,
     "wof:placetype":"locality",

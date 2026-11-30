@@ -26,6 +26,12 @@
     "lbl:bbox":"74.62441,36.30429,74.66441,36.34429",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8222175509840: \"7caa9066-81a7-445b-96af-d740c053adc8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7427911
+        "gn:id":7427911,
+        "ovtr:id":"7caa9066-81a7-445b-96af-d740c053adc8"
     },
     "wof:country":"PK",
     "wof:geomhash":"0b33fbf8f0e45ddad115822f022efd6d",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1293409889,
-    "wof:lastmodified":1566585497,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hidarabad",
     "wof:parent_id":1108692193,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"72.79194,31.62032,72.83194,31.66032",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8954731140546: \"4b50bc6d-bb4b-4f75-9b70-acabddb5c85a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7320986
+        "gn:id":7320986,
+        "ovtr:id":"4b50bc6d-bb4b-4f75-9b70-acabddb5c85a"
     },
     "wof:country":"PK",
     "wof:geomhash":"6661f45e0b6d97c6cbd0fba493ab825e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343393201,
-    "wof:lastmodified":1566583461,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jandwala",
     "wof:parent_id":1108692155,
     "wof:placetype":"locality",

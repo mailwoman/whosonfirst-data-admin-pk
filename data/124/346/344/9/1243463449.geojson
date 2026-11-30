@@ -26,6 +26,12 @@
     "lbl:bbox":"70.1771,33.87896,70.2171,33.91896",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8412110755200: \"bd960f1d-4d48-4026-8212-8d1dec8fecfd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1182210
+        "gn:id":1182210,
+        "ovtr:id":"bd960f1d-4d48-4026-8212-8d1dec8fecfd"
     },
     "wof:country":"PK",
     "wof:geomhash":"c25892dcbdd7f7f3823e9dbd45b408e1",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243463449,
-    "wof:lastmodified":1566592527,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bughakai",
     "wof:parent_id":1108692271,
     "wof:placetype":"locality",

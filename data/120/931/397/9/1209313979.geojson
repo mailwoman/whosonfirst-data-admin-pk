@@ -26,6 +26,12 @@
     "lbl:bbox":"74.17513,31.55245,74.21513,31.59245",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8561921134292: \"0ffbc1d7-b043-47c0-b882-c1eaf5b29715\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1182068
+        "gn:id":1182068,
+        "ovtr:id":"0ffbc1d7-b043-47c0-b882-c1eaf5b29715"
     },
     "wof:country":"PK",
     "wof:geomhash":"be8a19e975fb906c65f8f6c831fe54ab",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209313979,
-    "wof:lastmodified":1566588046,
+    "wof:lastmodified":1796066469,
     "wof:name":"Burj Atari",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

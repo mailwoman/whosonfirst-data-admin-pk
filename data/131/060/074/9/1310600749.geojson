@@ -26,6 +26,12 @@
     "lbl:bbox":"73.09813,31.7544,73.13813,31.7944",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8601774768916: \"2ff8eb10-4dd3-4f48-a8e1-a75cc8757598\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1389032
+        "gn:id":1389032,
+        "ovtr:id":"2ff8eb10-4dd3-4f48-a8e1-a75cc8757598"
     },
     "wof:country":"PK",
     "wof:geomhash":"899fcb1bdc8acc4c477c25c98a544d72",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310600749,
-    "wof:lastmodified":1566591030,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thatta Kambohke",
     "wof:parent_id":1108692155,
     "wof:placetype":"locality",

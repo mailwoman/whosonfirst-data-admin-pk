@@ -26,6 +26,12 @@
     "lbl:bbox":"74.44322,31.57434,74.48322,31.61434",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8417014883876: \"4c20f95e-a3dd-4dab-a371-878897596078\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1331539
+        "gn:id":1331539,
+        "ovtr:id":"4c20f95e-a3dd-4dab-a371-878897596078"
     },
     "wof:country":"PK",
     "wof:geomhash":"62d30430bc985871934bf68600214857",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276799431,
-    "wof:lastmodified":1566587665,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gopalpura",
     "wof:parent_id":1108692273,
     "wof:placetype":"locality",

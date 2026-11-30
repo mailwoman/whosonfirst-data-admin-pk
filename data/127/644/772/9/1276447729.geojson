@@ -26,6 +26,12 @@
     "lbl:bbox":"73.20929,32.12854,73.24929,32.16854",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8686290582903: \"f42059cd-ea85-425c-9c13-e1e619010ca9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1177272
+        "gn:id":1177272,
+        "ovtr:id":"f42059cd-ea85-425c-9c13-e1e619010ca9"
     },
     "wof:country":"PK",
     "wof:geomhash":"d325eb39eb533beee8afc4a9c6d4219d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276447729,
-    "wof:lastmodified":1566586867,
+    "wof:lastmodified":1796066469,
     "wof:name":"Halalpur",
     "wof:parent_id":1108692367,
     "wof:placetype":"locality",

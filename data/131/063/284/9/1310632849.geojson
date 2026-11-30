@@ -26,6 +26,12 @@
     "lbl:bbox":"73.04608,33.29051,73.08608,33.33051",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8173124074217: \"2d52018f-9c1e-4b3e-9460-8c4ab1f569e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7082561
+        "gn:id":7082561,
+        "ovtr:id":"2d52018f-9c1e-4b3e-9460-8c4ab1f569e7"
     },
     "wof:country":"PK",
     "wof:geomhash":"02da66f322bd492c43615ecfd2e9fbfe",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310632849,
-    "wof:lastmodified":1566590518,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Sardar",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

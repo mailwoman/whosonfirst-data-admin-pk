@@ -26,6 +26,12 @@
     "lbl:bbox":"71.86183,34.21193,71.90183,34.25193",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8870926317254: \"392fad76-8e0f-4d48-b198-76b07e235f0f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11124252
+        "gn:id":11124252,
+        "ovtr:id":"392fad76-8e0f-4d48-b198-76b07e235f0f"
     },
     "wof:country":"PK",
     "wof:geomhash":"58c89fbfdcc9b9b336339b11c8f59d07",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276234661,
-    "wof:lastmodified":1566587560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zahidabad",
     "wof:parent_id":1108692151,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"74.76474,32.11734,74.80474,32.15734",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8354783319257: \"7eed8eee-8b9f-432d-8a54-b9bd65328e48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11466134
+        "gn:id":11466134,
+        "ovtr:id":"7eed8eee-8b9f-432d-8a54-b9bd65328e48"
     },
     "wof:country":"PK",
     "wof:geomhash":"4d9d9db4584e560398ae35fc385bf64d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310707349,
-    "wof:lastmodified":1566590273,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khan Khasa",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

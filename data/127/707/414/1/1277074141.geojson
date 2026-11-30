@@ -26,6 +26,12 @@
     "lbl:bbox":"73.37581,33.9377,73.41581,33.9777",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8750176021646: \"e7bfee0f-0309-48ae-b308-211e5839b2fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7082283
+        "gn:id":7082283,
+        "ovtr:id":"e7bfee0f-0309-48ae-b308-211e5839b2fd"
     },
     "wof:country":"PK",
     "wof:geomhash":"161202da8d3ad99efd7be3032befbd7f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1277074141,
-    "wof:lastmodified":1566586626,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kali Mitti",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

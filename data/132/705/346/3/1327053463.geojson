@@ -26,6 +26,12 @@
     "lbl:bbox":"74.29586,30.91665,74.33586,30.95665",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8911419808044: \"74fd5a7b-1725-48a8-afda-139a88e4e868\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1183762
+        "gn:id":1183762,
+        "ovtr:id":"74fd5a7b-1725-48a8-afda-139a88e4e868"
     },
     "wof:country":"PK",
     "wof:geomhash":"3630e813bc4f9634b96783f539a9621c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327053463,
-    "wof:lastmodified":1566582162,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baqirke",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

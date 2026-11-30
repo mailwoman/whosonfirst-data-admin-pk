@@ -26,6 +26,12 @@
     "lbl:bbox":"71.56344,34.26585,71.60344,34.30585",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8714618629091: \"dba6d370-6e6e-4730-93d6-69210bd365d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1176614
+        "gn:id":1176614,
+        "ovtr:id":"dba6d370-6e6e-4730-93d6-69210bd365d4"
     },
     "wof:country":"PK",
     "wof:geomhash":"06c9b92a76037edcd4719d36159dcf07",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327340217,
-    "wof:lastmodified":1566582254,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malikabad",
     "wof:parent_id":1108692151,
     "wof:placetype":"locality",

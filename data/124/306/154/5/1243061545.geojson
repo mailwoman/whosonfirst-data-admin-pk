@@ -26,6 +26,12 @@
     "lbl:bbox":"75.97645,35.07081,76.01645,35.11081",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8760342406425: \"ccd6b921-0f10-47d9-8a6c-a231c81a7e87\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7419887
+        "gn:id":7419887,
+        "ovtr:id":"ccd6b921-0f10-47d9-8a6c-a231c81a7e87"
     },
     "wof:country":"PK",
     "wof:geomhash":"5bbc9fe8e712b1798fff90ebd14bce67",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1243061545,
-    "wof:lastmodified":1566592045,
+    "wof:lastmodified":1796066469,
     "wof:name":"Monthokha",
     "wof:parent_id":1108692133,
     "wof:placetype":"locality",

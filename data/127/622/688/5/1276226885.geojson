@@ -26,6 +26,12 @@
     "lbl:bbox":"71.05634,29.96271,71.09634,30.00271",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8247226561751: \"5bcd37cc-34e4-4ad1-bd26-f3808b5bc506\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -71,7 +77,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1165623
+        "gn:id":1165623,
+        "ovtr:id":"5bcd37cc-34e4-4ad1-bd26-f3808b5bc506"
     },
     "wof:country":"PK",
     "wof:geomhash":"a3d8a7fc9336b0b66c6ef28ad28a6fe2",
@@ -85,7 +92,7 @@
         }
     ],
     "wof:id":1276226885,
-    "wof:lastmodified":1566587353,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahgarh",
     "wof:parent_id":1108692321,
     "wof:placetype":"locality",

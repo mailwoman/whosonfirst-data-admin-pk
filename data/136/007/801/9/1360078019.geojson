@@ -26,6 +26,12 @@
     "lbl:bbox":"69.18292,24.33127,69.22292,24.37127",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8743182108319: \"aea348b7-fa73-4e05-aac2-81935e3c22d9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11409287
+        "gn:id":11409287,
+        "ovtr:id":"aea348b7-fa73-4e05-aac2-81935e3c22d9"
     },
     "wof:country":"PK",
     "wof:geomhash":"a277fb8e0160ff6d1b638d03f406d33b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360078019,
-    "wof:lastmodified":1566591069,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shingalo",
     "wof:parent_id":1108692409,
     "wof:placetype":"locality",

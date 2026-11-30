@@ -26,6 +26,12 @@
     "lbl:bbox":"73.0621,34.84013,73.1021,34.88013",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8321421549874: \"7322439f-68c6-4267-91ba-751e4513545b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1370296
+        "gn:id":1370296,
+        "ovtr:id":"7322439f-68c6-4267-91ba-751e4513545b"
     },
     "wof:country":"PK",
     "wof:geomhash":"f551853351792615bb726508f2383645",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326731155,
-    "wof:lastmodified":1566581694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kanshgran",
     "wof:parent_id":1108692141,
     "wof:placetype":"locality",

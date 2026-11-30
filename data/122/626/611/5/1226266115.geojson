@@ -26,6 +26,12 @@
     "lbl:bbox":"73.2944,33.24705,73.3344,33.28705",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8421193804307: \"7bcd0c4e-b730-4b2c-b852-45e2a5d23596\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1177409
+        "gn:id":1177409,
+        "ovtr:id":"7bcd0c4e-b730-4b2c-b852-45e2a5d23596"
     },
     "wof:country":"PK",
     "wof:geomhash":"de60d845688c17f49cf154c2809c5fc8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226266115,
-    "wof:lastmodified":1566594228,
+    "wof:lastmodified":1796066469,
     "wof:name":"Habib Kanial",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"71.78887,34.16703,71.82887,34.20703",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8074114882112: \"59419766-ec94-472f-b015-135c88dbe746\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1333100
+        "gn:id":1333100,
+        "ovtr:id":"59419766-ec94-472f-b015-135c88dbe746"
     },
     "wof:country":"PK",
     "wof:geomhash":"af512505b0382c4f132f3dc029224c83",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209106851,
-    "wof:lastmodified":1566589238,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muftiabad",
     "wof:parent_id":1108692151,
     "wof:placetype":"locality",

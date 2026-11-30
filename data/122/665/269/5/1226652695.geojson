@@ -26,6 +26,12 @@
     "lbl:bbox":"72.58309,33.97189,72.62309,34.01189",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8076642118447: \"11d5a6dd-61b2-4023-a90c-7c9c73f91183\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,6 +49,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1167584,
+        "ovtr:id":"11d5a6dd-61b2-4023-a90c-7c9c73f91183",
         "wk:page":"Qazipur"
     },
     "wof:country":"PK",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226652695,
-    "wof:lastmodified":1566594958,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qazipur",
     "wof:parent_id":1108692205,
     "wof:placetype":"locality",

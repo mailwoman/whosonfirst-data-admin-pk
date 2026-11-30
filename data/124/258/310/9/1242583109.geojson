@@ -26,6 +26,12 @@
     "lbl:bbox":"74.33,30.98,74.37,31.02",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8675562878441: \"e9cb5d75-84fc-47e6-bf31-d1591debbdc7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1163865
+        "gn:id":1163865,
+        "ovtr:id":"e9cb5d75-84fc-47e6-bf31-d1591debbdc7"
     },
     "wof:country":"PK",
     "wof:geomhash":"483744539514ee895f1f495568967050",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242583109,
-    "wof:lastmodified":1566592489,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taragarh",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

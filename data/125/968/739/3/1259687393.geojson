@@ -26,6 +26,12 @@
     "lbl:bbox":"71.07201,33.88298,71.11201,33.92298",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8864087275832: \"d86066c2-cb76-4c15-9bdc-4c3aafefa25c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1167751
+        "gn:id":1167751,
+        "ovtr:id":"d86066c2-cb76-4c15-9bdc-4c3aafefa25c"
     },
     "wof:country":"PK",
     "wof:geomhash":"bc1eb7f8756474f3c4377ab70f7369be",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259687393,
-    "wof:lastmodified":1566593671,
+    "wof:lastmodified":1796066469,
     "wof:name":"Prekareh",
     "wof:parent_id":1108692255,
     "wof:placetype":"locality",

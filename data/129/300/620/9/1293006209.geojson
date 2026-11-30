@@ -26,6 +26,12 @@
     "lbl:bbox":"70.84912,31.37335,70.88912,31.41335",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8463360389097: \"7ff089c7-8ef0-4bb3-97a7-60630fab9cc1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1419667
+        "gn:id":1419667,
+        "ovtr:id":"7ff089c7-8ef0-4bb3-97a7-60630fab9cc1"
     },
     "wof:country":"PK",
     "wof:geomhash":"9909b5c28e93c5bd956dedd24b28031c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293006209,
-    "wof:lastmodified":1566584989,
+    "wof:lastmodified":1796066469,
     "wof:name":"Basti Muhammad Ali Shah",
     "wof:parent_id":1108692143,
     "wof:placetype":"locality",

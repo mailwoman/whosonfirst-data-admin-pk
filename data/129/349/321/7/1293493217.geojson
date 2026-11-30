@@ -26,6 +26,12 @@
     "lbl:bbox":"73.29455,31.93162,73.33455,31.97162",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8423578073919: \"3e65a6f0-0a10-4db7-8b86-3393b1a66e05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7330867
+        "gn:id":7330867,
+        "ovtr:id":"3e65a6f0-0a10-4db7-8b86-3393b1a66e05"
     },
     "wof:country":"PK",
     "wof:geomhash":"4e3fedec1ebacb00ba44d430f5cef6d9",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293493217,
-    "wof:lastmodified":1566585487,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chahdho Ahmad Yar",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

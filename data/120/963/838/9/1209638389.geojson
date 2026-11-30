@@ -26,6 +26,12 @@
     "lbl:bbox":"75.12833,32.27481,75.16833,32.31481",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8439505348404: \"d4aa97a5-5707-4e0b-9517-ef6b0b77ed98\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11081374
+        "gn:id":11081374,
+        "ovtr:id":"d4aa97a5-5707-4e0b-9517-ef6b0b77ed98"
     },
     "wof:country":"PK",
     "wof:geomhash":"24eed8359937075d95083d4d5d63780a",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209638389,
-    "wof:lastmodified":1566588349,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jhajhwana",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

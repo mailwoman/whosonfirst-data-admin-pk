@@ -26,6 +26,12 @@
     "lbl:bbox":"71.57805,32.90447,71.61805,32.94447",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8643304983416: \"489b7a65-e02f-4c1e-b895-09f867ac4fdc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11140561
+        "gn:id":11140561,
+        "ovtr:id":"489b7a65-e02f-4c1e-b895-09f867ac4fdc"
     },
     "wof:country":"PK",
     "wof:geomhash":"b02360776a47e068951ba5a983c596eb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343493425,
-    "wof:lastmodified":1566583995,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khattakabad",
     "wof:parent_id":1108692305,
     "wof:placetype":"locality",

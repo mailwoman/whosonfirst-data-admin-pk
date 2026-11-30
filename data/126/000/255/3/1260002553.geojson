@@ -26,6 +26,12 @@
     "lbl:bbox":"73.56151,31.83194,73.60151,31.87194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8158591930054: \"238c460a-2790-43b6-a81f-e6af625d0c48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1329806
+        "gn:id":1329806,
+        "ovtr:id":"238c460a-2790-43b6-a81f-e6af625d0c48"
     },
     "wof:country":"PK",
     "wof:geomhash":"4d93e7265c7b67c18ec88467975fc3dc",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260002553,
-    "wof:lastmodified":1566589823,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Two Rakh Branch Chhapanwali",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"75.10389,32.38584,75.14389,32.42584",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8190981578171: \"d6d278e1-d096-4e6a-ae8e-1e6ccc84ff8c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11081305
+        "gn:id":11081305,
+        "ovtr:id":"d6d278e1-d096-4e6a-ae8e-1e6ccc84ff8c"
     },
     "wof:country":"PK",
     "wof:geomhash":"415d2117a234355b42adcc50d1b5f334",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209514867,
-    "wof:lastmodified":1566588972,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tughlalpur",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

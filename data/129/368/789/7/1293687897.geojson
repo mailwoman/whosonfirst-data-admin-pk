@@ -26,6 +26,12 @@
     "lbl:bbox":"71.88003,35.08213,71.92003,35.12213",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8612691103592: \"c85a4f43-14ae-46a8-bd0e-cc8f0ec14837\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1373868
+        "gn:id":1373868,
+        "ovtr:id":"c85a4f43-14ae-46a8-bd0e-cc8f0ec14837"
     },
     "wof:country":"PK",
     "wof:geomhash":"7c3863535026aaf27bce8392880888aa",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293687897,
-    "wof:lastmodified":1566585793,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amluknar",
     "wof:parent_id":1108692419,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"72.73657,34.89764,72.77657,34.93764",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8301715874967: \"da6a4bd9-5a77-478b-b80c-fc1ae960df6e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1172529
+        "gn:id":1172529,
+        "ovtr:id":"da6a4bd9-5a77-478b-b80c-fc1ae960df6e"
     },
     "wof:country":"PK",
     "wof:geomhash":"5f792787c44a7afec3ad3d55190b4407",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276228757,
-    "wof:lastmodified":1566587359,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuz Kana",
     "wof:parent_id":1108692373,
     "wof:placetype":"locality",

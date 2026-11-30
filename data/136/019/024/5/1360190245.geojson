@@ -26,6 +26,12 @@
     "lbl:bbox":"72.789,33.81339,72.829,33.85339",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8139070297382: \"51c4f748-3a8a-4880-996f-9184f91aa8e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1182555
+        "gn:id":1182555,
+        "ovtr:id":"51c4f748-3a8a-4880-996f-9184f91aa8e7"
     },
     "wof:country":"PK",
     "wof:geomhash":"87101d8483c89042fb5d7badb6f21c84",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360190245,
-    "wof:lastmodified":1566591375,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhui",
     "wof:parent_id":1108692119,
     "wof:placetype":"locality",

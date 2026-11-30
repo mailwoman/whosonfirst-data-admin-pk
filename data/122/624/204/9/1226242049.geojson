@@ -26,6 +26,12 @@
     "lbl:bbox":"74.39966,32.24129,74.43966,32.28129",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8602378665628: \"8ac4d88d-fd66-4478-baaa-d1dd071cddcd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1182726
+        "gn:id":1182726,
+        "ovtr:id":"8ac4d88d-fd66-4478-baaa-d1dd071cddcd"
     },
     "wof:country":"PK",
     "wof:geomhash":"a2e7d7822059b8b7903cb3e75cd87bbd",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226242049,
-    "wof:lastmodified":1566594792,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhorthanwala",
     "wof:parent_id":1108692381,
     "wof:placetype":"locality",

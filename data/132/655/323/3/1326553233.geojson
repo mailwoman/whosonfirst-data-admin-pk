@@ -26,6 +26,12 @@
     "lbl:bbox":"73.27689,31.82984,73.31689,31.86984",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8244213059233: \"47c60fa6-ca80-43f6-82a0-30f20acf49ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7331349
+        "gn:id":7331349,
+        "ovtr:id":"47c60fa6-ca80-43f6-82a0-30f20acf49ae"
     },
     "wof:country":"PK",
     "wof:geomhash":"fa989b8629309c8aa3bd252ac12cc8fa",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326553233,
-    "wof:lastmodified":1566582743,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haveli Midhyani",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

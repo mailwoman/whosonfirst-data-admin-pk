@@ -26,6 +26,12 @@
     "lbl:bbox":"67.70591,26.57423,67.74591,26.61423",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8720409544198: \"2abbfb6c-bfe8-4ec2-aba0-1a16fe4a58b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1364942
+        "gn:id":1364942,
+        "ovtr:id":"2abbfb6c-bfe8-4ec2-aba0-1a16fe4a58b5"
     },
     "wof:country":"PK",
     "wof:geomhash":"e9beef9ea3d06eb245e8323f82922d6f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276122479,
-    "wof:lastmodified":1566587616,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khair Muhammad Panhawar",
     "wof:parent_id":1108692159,
     "wof:placetype":"locality",

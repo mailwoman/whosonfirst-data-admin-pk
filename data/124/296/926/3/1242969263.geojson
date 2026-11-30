@@ -26,6 +26,12 @@
     "lbl:bbox":"68.01118,26.81498,68.05118,26.85498",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8108090933487: \"d24a2837-45ec-459e-b233-55b4019567dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11370733
+        "gn:id":11370733,
+        "ovtr:id":"d24a2837-45ec-459e-b233-55b4019567dd"
     },
     "wof:country":"PK",
     "wof:geomhash":"67bf5e9407362c073d641c1ab6554e27",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242969263,
-    "wof:lastmodified":1566592783,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zawar Muhammad Saleh Khaskheli",
     "wof:parent_id":1108692329,
     "wof:placetype":"locality",

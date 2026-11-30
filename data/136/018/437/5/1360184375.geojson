@@ -26,6 +26,12 @@
     "lbl:bbox":"74.11209,31.82831,74.15209,31.86831",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8575934685368: \"4ef24152-1fa0-4204-aff9-6350fc80eea1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1330383
+        "gn:id":1330383,
+        "ovtr:id":"4ef24152-1fa0-4204-aff9-6350fc80eea1"
     },
     "wof:country":"PK",
     "wof:geomhash":"2cfc4aa2b0543765e42cb53a29cd3885",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360184375,
-    "wof:lastmodified":1566591231,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kingriali",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

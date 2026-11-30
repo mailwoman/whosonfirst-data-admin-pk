@@ -26,6 +26,12 @@
     "lbl:bbox":"68.66922,27.89147,68.70922,27.93147",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8592844345170: \"b8c1e401-c3b8-4793-8317-aae9d81dc343\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1402258
+        "gn:id":1402258,
+        "ovtr:id":"b8c1e401-c3b8-4793-8317-aae9d81dc343"
     },
     "wof:country":"PK",
     "wof:geomhash":"e817130e5eef3a76bbbebceb2e987dd8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293486067,
-    "wof:lastmodified":1566585415,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boja Napar",
     "wof:parent_id":1108692379,
     "wof:placetype":"locality",

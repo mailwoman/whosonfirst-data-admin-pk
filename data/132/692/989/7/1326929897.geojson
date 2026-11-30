@@ -26,6 +26,12 @@
     "lbl:bbox":"70.50226,31.18235,70.54226,31.22235",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8992456263218: \"80be8677-e590-410b-80b2-dc6c6ceffa5f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1170187
+        "gn:id":1170187,
+        "ovtr:id":"80be8677-e590-410b-80b2-dc6c6ceffa5f"
     },
     "wof:country":"PK",
     "wof:geomhash":"5ef8de5cdcfb7e61b8683f4c7cae4c76",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326929897,
-    "wof:lastmodified":1566581832,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mithewali",
     "wof:parent_id":1108692163,
     "wof:placetype":"locality",

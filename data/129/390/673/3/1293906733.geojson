@@ -26,6 +26,12 @@
     "lbl:bbox":"74.37807,32.39916,74.41807,32.43916",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8837242413361: \"0e1f8cac-2859-49ce-97d0-c687bca700f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1184077
+        "gn:id":1184077,
+        "ovtr:id":"0e1f8cac-2859-49ce-97d0-c687bca700f3"
     },
     "wof:country":"PK",
     "wof:geomhash":"8114dd49a2649a069c394eaa355afae5",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293906733,
-    "wof:lastmodified":1566585261,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baddoke",
     "wof:parent_id":1108692381,
     "wof:placetype":"locality",

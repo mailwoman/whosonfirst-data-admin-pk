@@ -26,6 +26,12 @@
     "lbl:bbox":"73.76266,30.38134,73.80266,30.42134",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8049109401045: \"cdda64b5-2c0c-4784-9e77-c9135007f73e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11544997
+        "gn:id":11544997,
+        "ovtr:id":"cdda64b5-2c0c-4784-9e77-c9135007f73e"
     },
     "wof:country":"PK",
     "wof:geomhash":"a98f50a57faeb7e822c546736417b333",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309911599,
-    "wof:lastmodified":1566591402,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muhammadnagar",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

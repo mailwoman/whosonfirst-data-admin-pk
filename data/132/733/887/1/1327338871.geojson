@@ -26,6 +26,12 @@
     "lbl:bbox":"73.39068,31.84156,73.43068,31.88156",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8200095750671: \"f3e10a2e-4764-4616-a042-23ba102256ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7331653
+        "gn:id":7331653,
+        "ovtr:id":"f3e10a2e-4764-4616-a042-23ba102256ad"
     },
     "wof:country":"PK",
     "wof:geomhash":"a05ddaca02f646ce0aee7243f6817085",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327338871,
-    "wof:lastmodified":1566582275,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thatta Bhattian",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

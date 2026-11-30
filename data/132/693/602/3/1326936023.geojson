@@ -26,6 +26,12 @@
     "lbl:bbox":"72.35306,33.84316,72.39306,33.88316",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8285219855462: \"77878525-16f2-49d3-8f84-71e7e304bfa8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1163446
+        "gn:id":1163446,
+        "ovtr:id":"77878525-16f2-49d3-8f84-71e7e304bfa8"
     },
     "wof:country":"PK",
     "wof:geomhash":"8d404beb7a6dd5f0b6b4f1a850110f78",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326936023,
-    "wof:lastmodified":1566581734,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thikarian",
     "wof:parent_id":1108692119,
     "wof:placetype":"locality",

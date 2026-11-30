@@ -26,6 +26,12 @@
     "lbl:bbox":"72.70867,31.5843,72.74867,31.6243",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8855554197064: \"9b220330-0e1e-4058-8406-040dcc8c75dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1372521
+        "gn:id":1372521,
+        "ovtr:id":"9b220330-0e1e-4058-8406-040dcc8c75dc"
     },
     "wof:country":"PK",
     "wof:geomhash":"77ff3937873ac7cace2b3414778b2988",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226266043,
-    "wof:lastmodified":1566594229,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jamiaabad",
     "wof:parent_id":1108692155,
     "wof:placetype":"locality",

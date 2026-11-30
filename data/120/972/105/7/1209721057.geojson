@@ -26,6 +26,12 @@
     "lbl:bbox":"74.83331,32.29156,74.87331,32.33156",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8932790392110: \"320c4116-9835-49c6-8e22-6eae9baec78b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11465146
+        "gn:id":11465146,
+        "ovtr:id":"320c4116-9835-49c6-8e22-6eae9baec78b"
     },
     "wof:country":"PK",
     "wof:geomhash":"2078a093a5193eaf9b6a03fd16abe2ec",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209721057,
-    "wof:lastmodified":1566589328,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kartarpur",
     "wof:parent_id":1108692381,
     "wof:placetype":"locality",

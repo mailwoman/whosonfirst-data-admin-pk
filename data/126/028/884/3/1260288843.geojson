@@ -26,6 +26,12 @@
     "lbl:bbox":"67.77794,26.79157,67.81794,26.83157",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8834194230209: \"12402ea3-634b-43e2-a090-23961460aff9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1404490
+        "gn:id":1404490,
+        "ovtr:id":"12402ea3-634b-43e2-a090-23961460aff9"
     },
     "wof:country":"PK",
     "wof:geomhash":"b6b97f7c53df63d7d116f33fce2aae69",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260288843,
-    "wof:lastmodified":1566590092,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Khasa Chandio",
     "wof:parent_id":1108692159,
     "wof:placetype":"locality",

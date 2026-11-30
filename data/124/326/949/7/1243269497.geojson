@@ -26,6 +26,12 @@
     "lbl:bbox":"74.14019,30.97041,74.18019,31.01041",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8877810463007: \"7877ec5b-dd14-479d-9ba7-52c461144399\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1421160
+        "gn:id":1421160,
+        "ovtr:id":"7877ec5b-dd14-479d-9ba7-52c461144399"
     },
     "wof:country":"PK",
     "wof:geomhash":"4da62a7f9afc7b0b80038d595f6bac6c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243269497,
-    "wof:lastmodified":1566593108,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kot Gonga Singh",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

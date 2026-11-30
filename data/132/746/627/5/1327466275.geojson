@@ -26,6 +26,12 @@
     "lbl:bbox":"74.30111,31.6625,74.34111,31.7025",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8744472991153: \"d1995bea-9af5-47ce-b04e-70940ca83d33\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1172965
+        "gn:id":1172965,
+        "ovtr:id":"d1995bea-9af5-47ce-b04e-70940ca83d33"
     },
     "wof:country":"PK",
     "wof:geomhash":"68736280a4a3bc249d60b0308e9d025c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327466275,
-    "wof:lastmodified":1566582138,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kot Mulchand",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

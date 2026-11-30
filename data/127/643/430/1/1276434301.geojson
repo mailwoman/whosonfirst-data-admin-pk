@@ -26,6 +26,12 @@
     "lbl:bbox":"67.97265,27.2319,68.01265,27.2719",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8485571138273: \"1902933e-81ea-4d93-bf6b-00fd9ace84cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11117651
+        "gn:id":11117651,
+        "ovtr:id":"1902933e-81ea-4d93-bf6b-00fd9ace84cb"
     },
     "wof:country":"PK",
     "wof:geomhash":"0a189217a3fbbc6d48436a46a00dd803",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276434301,
-    "wof:lastmodified":1566586754,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ya Ali Chandia",
     "wof:parent_id":1108692277,
     "wof:placetype":"locality",

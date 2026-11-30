@@ -26,6 +26,12 @@
     "lbl:bbox":"69.94502,33.84352,69.98502,33.88352",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8479233575471: \"ff6919d0-1ad7-41ac-9d78-e8cefb9c9bc8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1473543
+        "gn:id":1473543,
+        "ovtr:id":"ff6919d0-1ad7-41ac-9d78-e8cefb9c9bc8"
     },
     "wof:country":"PK",
     "wof:geomhash":"14b8e59ad9565d45a8286dccfba25ac5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293490955,
-    "wof:lastmodified":1566585471,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lalmai Kili",
     "wof:parent_id":1108692271,
     "wof:placetype":"locality",

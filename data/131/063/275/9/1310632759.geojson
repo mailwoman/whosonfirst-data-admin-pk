@@ -26,6 +26,12 @@
     "lbl:bbox":"75.19834,32.29889,75.23834,32.33889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8354058665734: \"becc9c5c-61a6-4c5b-8e07-455cc5423089\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11081337
+        "gn:id":11081337,
+        "ovtr:id":"becc9c5c-61a6-4c5b-8e07-455cc5423089"
     },
     "wof:country":"PK",
     "wof:geomhash":"ca115c5d01d7cc68d3ae9cf6400fe399",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310632759,
-    "wof:lastmodified":1566590513,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahpur Bhangu",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

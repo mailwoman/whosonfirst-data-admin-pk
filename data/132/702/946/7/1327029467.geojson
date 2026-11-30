@@ -26,6 +26,12 @@
     "lbl:bbox":"72.48086,33.87337,72.52086,33.91337",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8005987830127: \"fc2b9e52-59c5-4c53-9c9a-4589b4e7b98a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1165627
+        "gn:id":1165627,
+        "ovtr:id":"fc2b9e52-59c5-4c53-9c9a-4589b4e7b98a"
     },
     "wof:country":"PK",
     "wof:geomhash":"aed3580aabac4d86e75b80706a1044be",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327029467,
-    "wof:lastmodified":1566582205,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shah Dher",
     "wof:parent_id":1108692119,
     "wof:placetype":"locality",

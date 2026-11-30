@@ -26,6 +26,12 @@
     "lbl:bbox":"74.73669,31.97702,74.77669,32.01702",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8220194602712: \"deb02231-11b9-4757-a75c-5e0fb635234a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11523271
+        "gn:id":11523271,
+        "ovtr:id":"deb02231-11b9-4757-a75c-5e0fb635234a"
     },
     "wof:country":"PK",
     "wof:geomhash":"c9f106db11faa10b4f937a766255288e",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209620479,
-    "wof:lastmodified":1566588261,
+    "wof:lastmodified":1796066469,
     "wof:name":"Narang Chana",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

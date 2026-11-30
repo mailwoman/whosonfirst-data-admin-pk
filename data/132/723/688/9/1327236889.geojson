@@ -26,6 +26,12 @@
     "lbl:bbox":"73.19436,30.31405,73.23436,30.35405",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8802215503572: \"d43652c8-bc43-48f6-86de-25aa4134a92e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1173233
+        "gn:id":1173233,
+        "ovtr:id":"d43652c8-bc43-48f6-86de-25aa4134a92e"
     },
     "wof:country":"PK",
     "wof:geomhash":"571e3fab903c90dabf9e0964dc4caa81",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327236889,
-    "wof:lastmodified":1566582048,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kot Hira Singh",
     "wof:parent_id":1108692343,
     "wof:placetype":"locality",

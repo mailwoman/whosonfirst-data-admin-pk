@@ -26,6 +26,12 @@
     "lbl:bbox":"72.95788,32.52787,72.99788,32.56787",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8104098718045: \"f1dc6615-dfcc-47a8-8e50-57bec15b7190\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11416912
+        "gn:id":11416912,
+        "ovtr:id":"f1dc6615-dfcc-47a8-8e50-57bec15b7190"
     },
     "wof:country":"PK",
     "wof:geomhash":"dc80731dd25c5764bb5f885452b7f008",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292937875,
-    "wof:lastmodified":1566585313,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pithar Nadi",
     "wof:parent_id":1108692227,
     "wof:placetype":"locality",

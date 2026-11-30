@@ -26,6 +26,12 @@
     "lbl:bbox":"74.09771,32.72177,74.13771,32.76177",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8384686193759: \"e84dda4c-6f4e-4c05-acac-a454afa6daff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1412693
+        "gn:id":1412693,
+        "ovtr:id":"e84dda4c-6f4e-4c05-acac-a454afa6daff"
     },
     "wof:country":"PK",
     "wof:geomhash":"8b74a287c1bdc3d30990511934cd176f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327139619,
-    "wof:lastmodified":1566581921,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nano Handa",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

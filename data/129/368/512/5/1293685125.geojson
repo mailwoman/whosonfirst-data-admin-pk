@@ -26,6 +26,12 @@
     "lbl:bbox":"68.22182,28.03961,68.26182,28.07961",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8649211684728: \"dc3b09a7-13a5-48c2-9373-1e08dd7ce2d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1397569
+        "gn:id":1397569,
+        "ovtr:id":"dc3b09a7-13a5-48c2-9373-1e08dd7ce2d5"
     },
     "wof:country":"PK",
     "wof:geomhash":"7fe9760fc8c789ef016952412d4d2a64",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293685125,
-    "wof:lastmodified":1566585796,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rais Ghulam Rasul",
     "wof:parent_id":1108692215,
     "wof:placetype":"locality",

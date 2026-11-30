@@ -26,6 +26,12 @@
     "lbl:bbox":"73.82173,32.95829,73.86173,32.99829",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8503274606666: \"5f46f311-d151-4337-9f8c-39a54baefee4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1166712
+        "gn:id":1166712,
+        "ovtr:id":"5f46f311-d151-4337-9f8c-39a54baefee4"
     },
     "wof:country":"PK",
     "wof:geomhash":"1a911b558f48fe3d1b8751c0cd49593d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1344262645,
-    "wof:lastmodified":1566584469,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sadatpur",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

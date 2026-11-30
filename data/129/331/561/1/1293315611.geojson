@@ -26,6 +26,12 @@
     "lbl:bbox":"73.05829,29.85729,73.09829,29.89729",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8294589489845: \"2ab0160a-223d-4e16-8fc6-3007829316a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11086225
+        "gn:id":11086225,
+        "ovtr:id":"2ab0160a-223d-4e16-8fc6-3007829316a1"
     },
     "wof:country":"PK",
     "wof:geomhash":"fea8c3743fe4384132afe2ef7b198d61",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293315611,
-    "wof:lastmodified":1566585119,
+    "wof:lastmodified":1796066469,
     "wof:name":"Basti Qasimke",
     "wof:parent_id":1108692127,
     "wof:placetype":"locality",

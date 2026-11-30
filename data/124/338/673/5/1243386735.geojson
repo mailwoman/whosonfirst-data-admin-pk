@@ -26,6 +26,12 @@
     "lbl:bbox":"73.54625,32.96357,73.58625,33.00357",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8185777856236: \"da17ceaf-f9b3-41c9-8c8c-4b54cc444e59\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1167340
+        "gn:id":1167340,
+        "ovtr:id":"da17ceaf-f9b3-41c9-8c8c-4b54cc444e59"
     },
     "wof:country":"PK",
     "wof:geomhash":"519835d6ba24d75cdf454dde3f557dbe",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243386735,
-    "wof:lastmodified":1566591851,
+    "wof:lastmodified":1796066469,
     "wof:name":"Raju Pindi",
     "wof:parent_id":1108692227,
     "wof:placetype":"locality",

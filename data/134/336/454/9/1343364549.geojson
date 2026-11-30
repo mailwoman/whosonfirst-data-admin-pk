@@ -26,6 +26,12 @@
     "lbl:bbox":"73.67415,32.94003,73.71415,32.98003",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8836144678990: \"c0e0d45b-f7f9-41b5-bdf8-cb42e3125a90\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1172650
+        "gn:id":1172650,
+        "ovtr:id":"c0e0d45b-f7f9-41b5-bdf8-cb42e3125a90"
     },
     "wof:country":"PK",
     "wof:geomhash":"9babf7eb9a82c60111114bf625be937f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343364549,
-    "wof:lastmodified":1566583305,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuntrilla",
     "wof:parent_id":1108692227,
     "wof:placetype":"locality",

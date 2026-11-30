@@ -26,6 +26,12 @@
     "lbl:bbox":"73.17715,34.36464,73.21715,34.40464",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8409711169068: \"b0242ee2-36d2-49e1-8808-85704b0ddf09\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1390223
+        "gn:id":1390223,
+        "ovtr:id":"b0242ee2-36d2-49e1-8808-85704b0ddf09"
     },
     "wof:country":"PK",
     "wof:geomhash":"7bc66a9821d0974d8f97e040c66bb935",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276234653,
-    "wof:lastmodified":1566587536,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maira Jia",
     "wof:parent_id":1108692295,
     "wof:placetype":"locality",

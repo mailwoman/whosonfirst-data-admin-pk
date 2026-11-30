@@ -26,6 +26,12 @@
     "lbl:bbox":"74.02556,31.39197,74.06556,31.43197",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8458835820143: \"fb51a81e-45e6-49ac-823e-14f21a998446\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1330669
+        "gn:id":1330669,
+        "ovtr:id":"fb51a81e-45e6-49ac-823e-14f21a998446"
     },
     "wof:country":"PK",
     "wof:geomhash":"32fb78607601b0b78161ddc456622d0b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1344262359,
-    "wof:lastmodified":1566584436,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thatta Bamian",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

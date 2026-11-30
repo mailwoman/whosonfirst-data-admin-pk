@@ -26,6 +26,12 @@
     "lbl:bbox":"72.20533,33.87127,72.24533,33.91127",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8378113070225: \"54cd5e53-4927-4960-8240-2903c43674a4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1174380
+        "gn:id":1174380,
+        "ovtr:id":"54cd5e53-4927-4960-8240-2903c43674a4"
     },
     "wof:country":"PK",
     "wof:geomhash":"634019712654c042f7418469f22d1fa7",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1242678593,
-    "wof:lastmodified":1566592409,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khairabad",
     "wof:parent_id":1108692119,
     "wof:placetype":"locality",

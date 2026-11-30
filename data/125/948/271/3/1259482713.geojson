@@ -26,6 +26,12 @@
     "lbl:bbox":"74.10165,31.77342,74.14165,31.81342",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8104344202061: \"d82cb678-6d45-4f95-b875-a41151a00fdc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1175671
+        "gn:id":1175671,
+        "ovtr:id":"d82cb678-6d45-4f95-b875-a41151a00fdc"
     },
     "wof:country":"PK",
     "wof:geomhash":"c81af1dea55601d1918b418edb609f63",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259482713,
-    "wof:lastmodified":1566593448,
+    "wof:lastmodified":1796066469,
     "wof:name":"Joianwala",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

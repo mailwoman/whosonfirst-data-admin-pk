@@ -26,6 +26,12 @@
     "lbl:bbox":"74.02445,30.61958,74.06445,30.65958",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8666631099210: \"c2d2d66c-bc58-4f24-ad1e-4380f84036ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11538457
+        "gn:id":11538457,
+        "ovtr:id":"c2d2d66c-bc58-4f24-ad1e-4380f84036ae"
     },
     "wof:country":"PK",
     "wof:geomhash":"09c261819b90cc804a61a4b0f36d492b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343863681,
-    "wof:lastmodified":1566584877,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gharibpura",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"74.31138,32.72641,74.35138,32.76641",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8281498114667: \"d276d002-cbc6-4d74-bb6b-fc75eb97f7dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1181348
+        "gn:id":1181348,
+        "ovtr:id":"d276d002-cbc6-4d74-bb6b-fc75eb97f7dd"
     },
     "wof:country":"PK",
     "wof:geomhash":"4696c8345aadacb4d4c86ce971c39e47",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243460047,
-    "wof:lastmodified":1566592520,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chechi",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

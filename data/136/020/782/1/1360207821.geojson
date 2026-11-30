@@ -26,6 +26,12 @@
     "lbl:bbox":"72.2564,31.85453,72.2964,31.89453",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8998628970471: \"6ec60eda-0924-458f-bda8-a6e22dc79039\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1330038
+        "gn:id":1330038,
+        "ovtr:id":"6ec60eda-0924-458f-bda8-a6e22dc79039"
     },
     "wof:country":"PK",
     "wof:geomhash":"3dcad1b0243f4abe7296ec41a8b54976",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360207821,
-    "wof:lastmodified":1566591192,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haveli Nathuka",
     "wof:parent_id":1108692251,
     "wof:placetype":"locality",

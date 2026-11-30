@@ -26,6 +26,12 @@
     "lbl:bbox":"73.67444,31.58556,73.71444,31.62556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8861396450078: \"d537a4a2-3164-4c79-b653-578c4992ecec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1419772
+        "gn:id":1419772,
+        "ovtr:id":"d537a4a2-3164-4c79-b653-578c4992ecec"
     },
     "wof:country":"PK",
     "wof:geomhash":"b433b0512ceacede197db86faf46d020",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360084601,
-    "wof:lastmodified":1566591171,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mangu ka Wara",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

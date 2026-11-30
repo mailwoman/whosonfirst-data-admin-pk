@@ -26,6 +26,12 @@
     "lbl:bbox":"74.18826,32.27617,74.22826,32.31617",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8929315056555: \"6c010ba5-0cac-4a8a-af8c-22f92a3cbe86\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1413080
+        "gn:id":1413080,
+        "ovtr:id":"6c010ba5-0cac-4a8a-af8c-22f92a3cbe86"
     },
     "wof:country":"PK",
     "wof:geomhash":"024a6308272d1b3b524034a493093980",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310310561,
-    "wof:lastmodified":1566590482,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Bahu",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

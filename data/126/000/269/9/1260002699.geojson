@@ -26,6 +26,12 @@
     "lbl:bbox":"74.16883,31.72706,74.20883,31.76706",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8114416050927: \"b81ccaed-a255-4335-b4e8-275a7576062a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1330596
+        "gn:id":1330596,
+        "ovtr:id":"b81ccaed-a255-4335-b4e8-275a7576062a"
     },
     "wof:country":"PK",
     "wof:geomhash":"c6161aab1ae34c246c9eec06652c65ea",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260002699,
-    "wof:lastmodified":1566589815,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chuhewali Kalan",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

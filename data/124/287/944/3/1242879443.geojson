@@ -26,6 +26,12 @@
     "lbl:bbox":"75.12172,32.28973,75.16172,32.32973",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8115860510644: \"570dea02-4f7c-4be8-8b22-35b3a87e10ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11081437
+        "gn:id":11081437,
+        "ovtr:id":"570dea02-4f7c-4be8-8b22-35b3a87e10ed"
     },
     "wof:country":"PK",
     "wof:geomhash":"28294c39d46f3af8077b389c1733e07e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242879443,
-    "wof:lastmodified":1566592220,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chhanni Brahmanan",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

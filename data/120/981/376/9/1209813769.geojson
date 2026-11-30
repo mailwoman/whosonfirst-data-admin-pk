@@ -26,6 +26,12 @@
     "lbl:bbox":"68.44358,25.58928,68.48358,25.62928",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8546318693697: \"13ab9b33-dd79-4f5b-ac23-41b21576a8f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1361147
+        "gn:id":1361147,
+        "ovtr:id":"13ab9b33-dd79-4f5b-ac23-41b21576a8f4"
     },
     "wof:country":"PK",
     "wof:geomhash":"5a21e661ee45dd921e0d19a6f0f2206d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209813769,
-    "wof:lastmodified":1566589297,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Anwar Shah",
     "wof:parent_id":1108692303,
     "wof:placetype":"locality",

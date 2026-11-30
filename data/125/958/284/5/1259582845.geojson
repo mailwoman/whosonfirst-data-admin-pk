@@ -26,6 +26,12 @@
     "lbl:bbox":"71.93168,30.18372,71.97168,30.22372",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8214786508429: \"3a200d37-88ac-4c69-af02-32142fe2213f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1410564
+        "gn:id":1410564,
+        "ovtr:id":"3a200d37-88ac-4c69-af02-32142fe2213f"
     },
     "wof:country":"PK",
     "wof:geomhash":"d1e2b02fcfa2489382642eb82bcd50b9",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259582845,
-    "wof:lastmodified":1566593832,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Seventy-three",
     "wof:parent_id":1108692247,
     "wof:placetype":"locality",

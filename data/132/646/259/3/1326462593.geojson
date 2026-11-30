@@ -26,6 +26,12 @@
     "lbl:bbox":"74.89786,32.30968,74.93786,32.34968",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8534534119387: \"e12e727e-497d-4c34-b2a0-b5bd4d5fee38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7465497
+        "gn:id":7465497,
+        "ovtr:id":"e12e727e-497d-4c34-b2a0-b5bd4d5fee38"
     },
     "wof:country":"PK",
     "wof:geomhash":"5c0c1062d8030d9f6ef15841e3c31e01",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326462593,
-    "wof:lastmodified":1566582612,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Mirda",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"71.50856,33.87982,71.54856,33.91982",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8402643371021: \"803f768e-6634-4ac9-82a9-bb14bddd392a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7070953
+        "gn:id":7070953,
+        "ovtr:id":"803f768e-6634-4ac9-82a9-bb14bddd392a"
     },
     "wof:country":"PK",
     "wof:geomhash":"932468c27e6f5dd8c545ef552b18c51c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1193022789,
-    "wof:lastmodified":1566589664,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhalolzai",
     "wof:parent_id":1108692347,
     "wof:placetype":"locality",

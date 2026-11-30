@@ -26,6 +26,12 @@
     "lbl:bbox":"68.61071,25.17204,68.65071,25.21204",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8708391803651: \"09201220-168a-420c-994d-1a3f7e5d77e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1359363
+        "gn:id":1359363,
+        "ovtr:id":"09201220-168a-420c-994d-1a3f7e5d77e1"
     },
     "wof:country":"PK",
     "wof:geomhash":"c18e0e9fdeaf00cabeda389fcc8d81cf",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260180411,
-    "wof:lastmodified":1566589948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Saindad Wasan",
     "wof:parent_id":1108692403,
     "wof:placetype":"locality",

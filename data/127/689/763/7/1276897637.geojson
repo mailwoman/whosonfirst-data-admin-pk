@@ -26,6 +26,12 @@
     "lbl:bbox":"73.88895,32.94566,73.92895,32.98566",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8258411507783: \"46d0f6cc-e0ac-4427-b650-a5a36231bf70\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11069087
+        "gn:id":11069087,
+        "ovtr:id":"46d0f6cc-e0ac-4427-b650-a5a36231bf70"
     },
     "wof:country":"PK",
     "wof:geomhash":"8ae2aafb7e3a7cb5a03bc9eb28e60ae9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276897637,
-    "wof:lastmodified":1566586912,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bakahal Jattan",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

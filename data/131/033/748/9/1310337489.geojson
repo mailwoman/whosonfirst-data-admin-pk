@@ -26,6 +26,12 @@
     "lbl:bbox":"72.46864,32.05209,72.50864,32.09209",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8978769772917: \"4242a5e3-bb1a-4609-9f4a-caafcd440012\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7109578
+        "gn:id":7109578,
+        "ovtr:id":"4242a5e3-bb1a-4609-9f4a-caafcd440012"
     },
     "wof:country":"PK",
     "wof:geomhash":"2a2f5a774c31da1afe2d6bb70a3794dd",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310337489,
-    "wof:lastmodified":1566590935,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Ninety-three North Branch",
     "wof:parent_id":1108692367,
     "wof:placetype":"locality",

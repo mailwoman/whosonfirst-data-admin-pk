@@ -26,6 +26,12 @@
     "lbl:bbox":"74.79503,35.05351,74.83503,35.09351",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8298090792317: \"cc886ff8-bb70-4d80-891e-c81b821499fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7423866
+        "gn:id":7423866,
+        "ovtr:id":"cc886ff8-bb70-4d80-891e-c81b821499fb"
     },
     "wof:country":"PK",
     "wof:geomhash":"4bba50cbab362a9d3f2fcc92643adc92",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276571575,
-    "wof:lastmodified":1566587307,
+    "wof:lastmodified":1796066469,
     "wof:name":"Faqir Kot",
     "wof:parent_id":1108692167,
     "wof:placetype":"locality",

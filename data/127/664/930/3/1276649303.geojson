@@ -26,6 +26,12 @@
     "lbl:bbox":"68.32811,27.0079,68.36811,27.0479",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8682840292178: \"c95804df-fc4f-4ffa-b0d1-6f182bcdb266\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1176819
+        "gn:id":1176819,
+        "ovtr:id":"c95804df-fc4f-4ffa-b0d1-6f182bcdb266"
     },
     "wof:country":"PK",
     "wof:geomhash":"4b1d42a3b2912c722b4bd40320733ce7",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276649303,
-    "wof:lastmodified":1566587725,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hot Khan Jalbani",
     "wof:parent_id":1108692329,
     "wof:placetype":"locality",

@@ -9,11 +9,19 @@
     "geom:bbox":"71.559566,34.003243,71.566605,34.007421",
     "geom:latitude":34.004965,
     "geom:longitude":71.563229,
+    "gn:population":4758762,
     "iso:country":"PK",
     "lbl:latitude":34.004986,
     "lbl:longitude":71.563282,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1168197: \"4758762\"",
+            "property":"wof:population",
+            "url":"https://www.geonames.org/1168197"
+        }
+    ],
     "mps:latitude":34.026086,
     "mps:longitude":71.503214,
     "mz:hierarchy_label":1,
@@ -454,6 +462,7 @@
         "whosonfirst"
     ],
     "src:lbl_centroid":"whosonfirst",
+    "src:population":"geonames",
     "wd:latitude":34.0,
     "wd:longitude":71.5,
     "wd:wordcount":5225,
@@ -490,11 +499,13 @@
         }
     ],
     "wof:id":421191105,
-    "wof:lastmodified":1690854248,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Peshawar",
     "wof:parent_id":1108692347,
     "wof:placetype":"locality",
+    "wof:population":4758762,
+    "wof:population_rank":12,
     "wof:repo":"whosonfirst-data-admin-pk",
     "wof:superseded_by":[],
     "wof:supersedes":[

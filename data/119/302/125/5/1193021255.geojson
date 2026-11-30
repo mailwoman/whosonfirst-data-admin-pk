@@ -26,6 +26,12 @@
     "lbl:bbox":"72.58462,33.48701,72.62462,33.52701",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8531996811075: \"4370d1db-6084-4450-ad11-450f59989977\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1339630
+        "gn:id":1339630,
+        "ovtr:id":"4370d1db-6084-4450-ad11-450f59989977"
     },
     "wof:country":"PK",
     "wof:geomhash":"3e79d9862b4873d595e6c19209db2f31",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193021255,
-    "wof:lastmodified":1566589672,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Rai Neka",
     "wof:parent_id":1108692119,
     "wof:placetype":"locality",

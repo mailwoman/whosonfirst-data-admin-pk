@@ -26,6 +26,12 @@
     "lbl:bbox":"74.22465,32.20571,74.26465,32.24571",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8915550568942: \"09df4c0b-137a-42e8-992b-1e2aa3c13352\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1413122
+        "gn:id":1413122,
+        "ovtr:id":"09df4c0b-137a-42e8-992b-1e2aa3c13352"
     },
     "wof:country":"PK",
     "wof:geomhash":"ec1085206a1a35aaa105bb46daaaf08b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327035433,
-    "wof:lastmodified":1566582450,
+    "wof:lastmodified":1796066469,
     "wof:name":"Butranwali",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

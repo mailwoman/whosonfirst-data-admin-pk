@@ -26,6 +26,12 @@
     "lbl:bbox":"69.35049,27.7607,69.39049,27.8007",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8162127068515: \"75ada912-8330-48b9-bccf-ab95bbea7bff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1168271
+        "gn:id":1168271,
+        "ovtr:id":"75ada912-8330-48b9-bccf-ab95bbea7bff"
     },
     "wof:country":"PK",
     "wof:geomhash":"ec6cd384bcfd2641df7268971ab7c7d6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260174563,
-    "wof:lastmodified":1566590048,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Pathan Mahar",
     "wof:parent_id":1108692191,
     "wof:placetype":"locality",

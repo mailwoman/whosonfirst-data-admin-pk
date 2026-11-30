@@ -26,6 +26,12 @@
     "lbl:bbox":"68.47939,27.87499,68.51939,27.91499",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8347694676892: \"fb2250af-246d-4d2f-a459-b6fdbdcb325b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1411417
+        "gn:id":1411417,
+        "ovtr:id":"fb2250af-246d-4d2f-a459-b6fdbdcb325b"
     },
     "wof:country":"PK",
     "wof:geomhash":"c3bec51aa1edf09709c5d3b2ef89701f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1210014845,
-    "wof:lastmodified":1566589378,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Baqar Shah",
     "wof:parent_id":1108692379,
     "wof:placetype":"locality",

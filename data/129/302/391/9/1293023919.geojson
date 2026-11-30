@@ -26,6 +26,12 @@
     "lbl:bbox":"73.87023,31.28357,73.91023,31.32357",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8646346582742: \"b6925c3a-abc4-430f-83e3-2c27bca7ad67\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1388368
+        "gn:id":1388368,
+        "ovtr:id":"b6925c3a-abc4-430f-83e3-2c27bca7ad67"
     },
     "wof:country":"PK",
     "wof:geomhash":"9301231c55295058403f00082019caf4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293023919,
-    "wof:lastmodified":1566585925,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jiwanpura",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

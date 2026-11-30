@@ -26,6 +26,12 @@
     "lbl:bbox":"74.55246,32.54439,74.59246,32.58439",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8590695625943: \"910c2fa9-416a-4b23-a3da-7e47ccd75b9d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1371948
+        "gn:id":1371948,
+        "ovtr:id":"910c2fa9-416a-4b23-a3da-7e47ccd75b9d"
     },
     "wof:country":"PK",
     "wof:geomhash":"c78580a2605021165d409c8cea623166",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209538727,
-    "wof:lastmodified":1566588145,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nika Marakiwal",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

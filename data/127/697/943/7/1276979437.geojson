@@ -26,6 +26,12 @@
     "lbl:bbox":"75.03548,32.39292,75.07548,32.43292",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8046128881855: \"cd33b8e4-10cd-4828-8327-e696abe06d6c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11081278
+        "gn:id":11081278,
+        "ovtr:id":"cd33b8e4-10cd-4828-8327-e696abe06d6c"
     },
     "wof:country":"PK",
     "wof:geomhash":"a6eb36379b82eefd429b4c05ee097a30",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276979437,
-    "wof:lastmodified":1566587782,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jhumbiyan Gujran",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

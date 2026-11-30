@@ -26,6 +26,12 @@
     "lbl:bbox":"72.51208,35.16119,72.55208,35.20119",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8296677863427: \"4093c4e8-5f15-41dd-bd13-7b09b003cde6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1377578
+        "gn:id":1377578,
+        "ovtr:id":"4093c4e8-5f15-41dd-bd13-7b09b003cde6"
     },
     "wof:country":"PK",
     "wof:geomhash":"8b21c7ec9532a0f085e65d8c3a7f34df",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310502247,
-    "wof:lastmodified":1566590905,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bara Garhai",
     "wof:parent_id":1108692399,
     "wof:placetype":"locality",

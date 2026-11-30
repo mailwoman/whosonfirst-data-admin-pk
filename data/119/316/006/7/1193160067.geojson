@@ -26,6 +26,12 @@
     "lbl:bbox":"73.82132,31.94951,73.86132,31.98951",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8522144804415: \"b4c42c85-8b23-4d76-aa8d-edf1be85e735\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1179866
+        "gn:id":1179866,
+        "ovtr:id":"b4c42c85-8b23-4d76-aa8d-edf1be85e735"
     },
     "wof:country":"PK",
     "wof:geomhash":"085e918c24153893d9a8e7481a426c58",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193160067,
-    "wof:lastmodified":1566589740,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhondianwala",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

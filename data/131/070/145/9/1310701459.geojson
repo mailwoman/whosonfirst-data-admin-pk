@@ -26,6 +26,12 @@
     "lbl:bbox":"73.64707,30.09363,73.68707,30.13363",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8738289094640: \"433c6c35-391c-4ecd-80f7-5e86be81d094\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11540688
+        "gn:id":11540688,
+        "ovtr:id":"433c6c35-391c-4ecd-80f7-5e86be81d094"
     },
     "wof:country":"PK",
     "wof:geomhash":"84a3fe39fef30974b02a1439e9f7a8f1",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310701459,
-    "wof:lastmodified":1566590262,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rude Singhwala",
     "wof:parent_id":1108692127,
     "wof:placetype":"locality",

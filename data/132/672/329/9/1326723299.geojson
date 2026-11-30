@@ -26,6 +26,12 @@
     "lbl:bbox":"68.13392,27.64266,68.17392,27.68266",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8830422307150: \"ad65dc4c-8f29-46a7-9cad-4b5627a820ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1162245
+        "gn:id":1162245,
+        "ovtr:id":"ad65dc4c-8f29-46a7-9cad-4b5627a820ea"
     },
     "wof:country":"PK",
     "wof:geomhash":"848a274fe82057fe7b7f836103139b0a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326723299,
-    "wof:lastmodified":1566581578,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zakaria Mahesar",
     "wof:parent_id":1108692277,
     "wof:placetype":"locality",

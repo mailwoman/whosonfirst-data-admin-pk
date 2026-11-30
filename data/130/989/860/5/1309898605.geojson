@@ -26,6 +26,12 @@
     "lbl:bbox":"68.5943,27.04891,68.6343,27.08891",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8516017587646: \"a61ced24-cd3e-41a4-8c53-0ed1c61e0497\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1163610
+        "gn:id":1163610,
+        "ovtr:id":"a61ced24-cd3e-41a4-8c53-0ed1c61e0497"
     },
     "wof:country":"PK",
     "wof:geomhash":"d6bcc4453224840f76099e0df604ce30",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309898605,
-    "wof:lastmodified":1566591735,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thari Mir Wah",
     "wof:parent_id":1108692245,
     "wof:placetype":"locality",

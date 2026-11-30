@@ -26,6 +26,12 @@
     "lbl:bbox":"69.17692,27.92776,69.21692,27.96776",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8417868646174: \"3abba6a3-396a-45a1-ae12-2fab7aa38f9a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1169926
+        "gn:id":1169926,
+        "ovtr:id":"3abba6a3-396a-45a1-ae12-2fab7aa38f9a"
     },
     "wof:country":"PK",
     "wof:geomhash":"94c3c7767037f2d0113903887c4ceb67",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293193589,
-    "wof:lastmodified":1566586438,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muhammadpur",
     "wof:parent_id":1108692191,
     "wof:placetype":"locality",

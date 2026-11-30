@@ -26,6 +26,12 @@
     "lbl:bbox":"72.9006,35.00426,72.9406,35.04426",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8746922292406: \"5d45fc82-9c96-443f-b11e-84a9b8d986a4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1481551
+        "gn:id":1481551,
+        "ovtr:id":"5d45fc82-9c96-443f-b11e-84a9b8d986a4"
     },
     "wof:country":"PK",
     "wof:geomhash":"457b51c0feb5a72931415b5ecaaa4b5f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276228833,
-    "wof:lastmodified":1566587379,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shamalguli",
     "wof:parent_id":1108692265,
     "wof:placetype":"locality",

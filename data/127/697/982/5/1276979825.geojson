@@ -26,6 +26,12 @@
     "lbl:bbox":"72.13406,32.55,72.17406,32.59",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8891374600123: \"ad99685d-8c43-41f4-b50a-a37b53302cc5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1169150
+        "gn:id":1169150,
+        "ovtr:id":"ad99685d-8c43-41f4-b50a-a37b53302cc5"
     },
     "wof:country":"PK",
     "wof:geomhash":"91aca4c3959a6a9b74f2b6ef4d443f32",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276979825,
-    "wof:lastmodified":1566587757,
+    "wof:lastmodified":1796066469,
     "wof:name":"Naushahra",
     "wof:parent_id":1108692251,
     "wof:placetype":"locality",

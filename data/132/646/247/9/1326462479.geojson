@@ -26,6 +26,12 @@
     "lbl:bbox":"74.40476,31.04174,74.44476,31.08174",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8218472434854: \"a03bdc36-34e6-4949-8686-f66131ba680f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1331708
+        "gn:id":1331708,
+        "ovtr:id":"a03bdc36-34e6-4949-8686-f66131ba680f"
     },
     "wof:country":"PK",
     "wof:geomhash":"2131312c2423cc49eb9e9937904cc67f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326462479,
-    "wof:lastmodified":1566582621,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shaikh Amad Kohna",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

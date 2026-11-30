@@ -26,6 +26,12 @@
     "lbl:bbox":"72.03699,31.82476,72.07699,31.86476",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8485183381251: \"95feb624-e558-49b3-ac19-a356e1fe3440\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1176292
+        "gn:id":1176292,
+        "ovtr:id":"95feb624-e558-49b3-ac19-a356e1fe3440"
     },
     "wof:country":"PK",
     "wof:geomhash":"40264560321c80b8ade26bb4ebb40bd1",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209438229,
-    "wof:lastmodified":1566589267,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jamali Baluchan",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

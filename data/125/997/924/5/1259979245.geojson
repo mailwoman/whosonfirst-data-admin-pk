@@ -26,6 +26,12 @@
     "lbl:bbox":"73.55445,30.71728,73.59445,30.75728",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8219492412542: \"850e29bf-6f46-428d-b316-07894c2f75e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11544316
+        "gn:id":11544316,
+        "ovtr:id":"850e29bf-6f46-428d-b316-07894c2f75e9"
     },
     "wof:country":"PK",
     "wof:geomhash":"69142d51f970b318767394c2ca4a03af",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259979245,
-    "wof:lastmodified":1566593335,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Forty D",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

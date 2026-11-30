@@ -26,6 +26,12 @@
     "lbl:bbox":"72.58853,31.10444,72.62853,31.14444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8320217767588: \"7f67d889-1560-4f73-bac4-87be95c4d76c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1164293
+        "gn:id":1164293,
+        "ovtr:id":"7f67d889-1560-4f73-bac4-87be95c4d76c"
     },
     "wof:country":"PK",
     "wof:geomhash":"774a5fa5a750296be3b5988165d2babd",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276252359,
-    "wof:lastmodified":1566587328,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Three Hundred Eight Jhang Branch",
     "wof:parent_id":1108692413,
     "wof:placetype":"locality",

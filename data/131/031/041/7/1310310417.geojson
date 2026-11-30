@@ -26,6 +26,12 @@
     "lbl:bbox":"73.94956,31.10505,73.98956,31.14505",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8197780762252: \"fe5f5370-86a9-43d3-9e16-fd9e28d938f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1388220
+        "gn:id":1388220,
+        "ovtr:id":"fe5f5370-86a9-43d3-9e16-fd9e28d938f0"
     },
     "wof:country":"PK",
     "wof:geomhash":"a50d36d7ec80558bfa1c2c045ce096dd",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310310417,
-    "wof:lastmodified":1566590455,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phulani",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

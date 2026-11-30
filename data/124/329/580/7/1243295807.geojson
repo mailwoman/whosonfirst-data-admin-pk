@@ -26,6 +26,12 @@
     "lbl:bbox":"74.13907,32.70476,74.17907,32.74476",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8565395464103: \"1035dec9-d196-4dbf-addd-29a28768246e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1412703
+        "gn:id":1412703,
+        "ovtr:id":"1035dec9-d196-4dbf-addd-29a28768246e"
     },
     "wof:country":"PK",
     "wof:geomhash":"86c4cb6c9194c02bd0f4ed5e534af78a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243295807,
-    "wof:lastmodified":1566592887,
+    "wof:lastmodified":1796066469,
     "wof:name":"Piro Shah",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

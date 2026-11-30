@@ -26,6 +26,12 @@
     "lbl:bbox":"72.62854,33.1121,72.66854,33.1521",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8174662227999: \"21a399a6-6f7a-4811-9fa2-4d018811cecb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1341470
+        "gn:id":1341470,
+        "ovtr:id":"21a399a6-6f7a-4811-9fa2-4d018811cecb"
     },
     "wof:country":"PK",
     "wof:geomhash":"9f915ec55afdd6244a46582197e0518f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226148357,
-    "wof:lastmodified":1566594629,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Parwana",
     "wof:parent_id":1108692149,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"73.38949,31.82218,73.42949,31.86218",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8567819304319: \"7b16b906-586e-488e-9673-add2d0f91223\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7331638
+        "gn:id":7331638,
+        "ovtr:id":"7b16b906-586e-488e-9673-add2d0f91223"
     },
     "wof:country":"PK",
     "wof:geomhash":"3e83402fb7aae1f72ad062b92ce701b2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243369253,
-    "wof:lastmodified":1566591920,
+    "wof:lastmodified":1796066469,
     "wof:name":"Par Lakhan Kalan",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

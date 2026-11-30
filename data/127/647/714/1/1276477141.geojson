@@ -26,6 +26,12 @@
     "lbl:bbox":"73.12339,33.21644,73.16339,33.25644",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8990856370159: \"9d3d6a3c-ee6f-49ff-b7c3-ef8e8a79daa0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1170042
+        "gn:id":1170042,
+        "ovtr:id":"9d3d6a3c-ee6f-49ff-b7c3-ef8e8a79daa0"
     },
     "wof:country":"PK",
     "wof:geomhash":"aa23f6986e4f57b01d25d36c835d85ac",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276477141,
-    "wof:lastmodified":1566587506,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muradi Janjil",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

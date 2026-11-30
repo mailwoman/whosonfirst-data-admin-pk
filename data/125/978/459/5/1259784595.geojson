@@ -26,6 +26,12 @@
     "lbl:bbox":"72.41102,34.04973,72.45102,34.08973",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8891722079162: \"ad19ba02-877c-4dbf-87ee-a72c3ef11751\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1176162
+        "gn:id":1176162,
+        "ovtr:id":"ad19ba02-877c-4dbf-87ee-a72c3ef11751"
     },
     "wof:country":"PK",
     "wof:geomhash":"12e5ee26ad0c21de4fc8eff4d4cb0136",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259784595,
-    "wof:lastmodified":1566593589,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jangi Dher",
     "wof:parent_id":1108692397,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"71.97373,33.82542,72.01373,33.86542",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8408253003946: \"5cd79ac7-16b8-410b-a554-962d5e456ec7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1166640
+        "gn:id":1166640,
+        "ovtr:id":"5cd79ac7-16b8-410b-a554-962d5e456ec7"
     },
     "wof:country":"PK",
     "wof:geomhash":"9223399a36c72fe93036a63cce22a4ce",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242971625,
-    "wof:lastmodified":1566592822,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sadu Khel",
     "wof:parent_id":1108692335,
     "wof:placetype":"locality",

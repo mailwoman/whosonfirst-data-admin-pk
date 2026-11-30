@@ -26,6 +26,12 @@
     "lbl:bbox":"71.54907,34.126,71.58907,34.166",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8633782401312: \"758701cc-c9a8-41b3-9fd0-7513a3ca48ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1165113
+        "gn:id":1165113,
+        "ovtr:id":"758701cc-c9a8-41b3-9fd0-7513a3ca48ea"
     },
     "wof:country":"PK",
     "wof:geomhash":"813cc3017e393ab30fc302b505270cb4",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1360185805,
-    "wof:lastmodified":1566591240,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shagai Payan",
     "wof:parent_id":1108692347,
     "wof:placetype":"locality",

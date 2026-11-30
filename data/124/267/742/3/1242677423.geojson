@@ -26,6 +26,12 @@
     "lbl:bbox":"73.04803,31.96787,73.08803,32.00787",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8307109526307: \"b7e0f31d-62ed-4e22-8261-27a9ca9447e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1389148
+        "gn:id":1389148,
+        "ovtr:id":"b7e0f31d-62ed-4e22-8261-27a9ca9447e5"
     },
     "wof:country":"PK",
     "wof:geomhash":"74696728e4adf1cfa9f3756ee205a78e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242677423,
-    "wof:lastmodified":1566592449,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chhann Muhammad Qazi",
     "wof:parent_id":1108692367,
     "wof:placetype":"locality",

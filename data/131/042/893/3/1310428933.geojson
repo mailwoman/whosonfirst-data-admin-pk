@@ -26,6 +26,12 @@
     "lbl:bbox":"72.53376,32.99082,72.57376,33.03082",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8768910440146: \"3474475d-9a22-4e24-80c5-36712d097686\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11415145
+        "gn:id":11415145,
+        "ovtr:id":"3474475d-9a22-4e24-80c5-36712d097686"
     },
     "wof:country":"PK",
     "wof:geomhash":"ddd16aa4e96e97a974cef7885000cc2f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310428933,
-    "wof:lastmodified":1566590642,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Sultanpur",
     "wof:parent_id":1108692149,
     "wof:placetype":"locality",

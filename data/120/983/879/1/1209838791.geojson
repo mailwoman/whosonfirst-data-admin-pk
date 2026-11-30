@@ -26,6 +26,12 @@
     "lbl:bbox":"71.22087,32.63739,71.26087,32.67739",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8826866393695: \"2c7ed747-25fa-43ba-b800-f16a6b37132f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1365557
+        "gn:id":1365557,
+        "ovtr:id":"2c7ed747-25fa-43ba-b800-f16a6b37132f"
     },
     "wof:country":"PK",
     "wof:geomhash":"6c92b9cd1c82b0139e073bbe06da196c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209838791,
-    "wof:lastmodified":1566588435,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhutanwala",
     "wof:parent_id":1108692305,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"73.07526,31.75556,73.11526,31.79556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8216420717642: \"83efb622-fbf9-4fea-a0f0-e55863e18536\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1389030
+        "gn:id":1389030,
+        "ovtr:id":"83efb622-fbf9-4fea-a0f0-e55863e18536"
     },
     "wof:country":"PK",
     "wof:geomhash":"2ab08ec827c3d29829b507372fd4184d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327035605,
-    "wof:lastmodified":1566582416,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chichar Saiyidan",
     "wof:parent_id":1108692155,
     "wof:placetype":"locality",

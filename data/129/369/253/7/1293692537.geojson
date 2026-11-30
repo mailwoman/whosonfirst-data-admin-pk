@@ -26,6 +26,12 @@
     "lbl:bbox":"73.73142,31.17356,73.77142,31.21356",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8583826935199: \"35463175-bfde-4491-8e77-6ef1093b19b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1388257
+        "gn:id":1388257,
+        "ovtr:id":"35463175-bfde-4491-8e77-6ef1093b19b3"
     },
     "wof:country":"PK",
     "wof:geomhash":"73e52335ded335d0dc7f8ada1187bd24",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293692537,
-    "wof:lastmodified":1566585844,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dolu Guruke",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

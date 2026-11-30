@@ -26,6 +26,12 @@
     "lbl:bbox":"74.01693,32.36736,74.05693,32.40736",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8781270109942: \"697fffd7-178c-4382-adf7-fecc96d0e16f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1173212
+        "gn:id":1173212,
+        "ovtr:id":"697fffd7-178c-4382-adf7-fecc96d0e16f"
     },
     "wof:country":"PK",
     "wof:geomhash":"b54ba672b7d5cf8de8b29f8118287ac2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327029319,
-    "wof:lastmodified":1566582181,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kot Jafer",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"73.66169,30.73085,73.70169,30.77085",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8105050814766: \"63bf0aac-980b-4de2-b460-1b88031937f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11544047
+        "gn:id":11544047,
+        "ovtr:id":"63bf0aac-980b-4de2-b460-1b88031937f8"
     },
     "wof:country":"PK",
     "wof:geomhash":"af50960bde3f962d83edcbbc9a2cccad",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293521637,
-    "wof:lastmodified":1566585248,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Thirty-D",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

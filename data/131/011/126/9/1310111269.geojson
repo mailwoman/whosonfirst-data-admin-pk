@@ -26,6 +26,12 @@
     "lbl:bbox":"74.661,31.97648,74.701,32.01648",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8141387725967: \"11e1cc54-a285-4ba5-9537-8c1d8b8107e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8355679
+        "gn:id":8355679,
+        "ovtr:id":"11e1cc54-a285-4ba5-9537-8c1d8b8107e9"
     },
     "wof:country":"PK",
     "wof:geomhash":"715572a8efbe2a32a0bff41841302759",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310111269,
-    "wof:lastmodified":1566590712,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalaswali",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

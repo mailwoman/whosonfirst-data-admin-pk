@@ -26,6 +26,12 @@
     "lbl:bbox":"71.64061,34.07836,71.68061,34.11836",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8967964628773: \"c1a2aac3-5540-4c10-b8b0-a2549acfb0dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1174025
+        "gn:id":1174025,
+        "ovtr:id":"c1a2aac3-5540-4c10-b8b0-a2549acfb0dc"
     },
     "wof:country":"PK",
     "wof:geomhash":"985f113a3d7576448a2433dded3cc0e3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260182937,
-    "wof:lastmodified":1566589960,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kharka Daudzai",
     "wof:parent_id":1108692347,
     "wof:placetype":"locality",

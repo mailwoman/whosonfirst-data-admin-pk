@@ -26,6 +26,12 @@
     "lbl:bbox":"71.55093,32.70224,71.59093,32.74224",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8023173751699: \"48324d44-e2ed-473a-ab3c-f8560776f388\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1333625
+        "gn:id":1333625,
+        "ovtr:id":"48324d44-e2ed-473a-ab3c-f8560776f388"
     },
     "wof:country":"PK",
     "wof:geomhash":"da117ec9b50a370fc23b5e2fc793db8e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310337463,
-    "wof:lastmodified":1566590936,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wattwanwala",
     "wof:parent_id":1108692305,
     "wof:placetype":"locality",

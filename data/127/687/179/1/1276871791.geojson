@@ -26,6 +26,12 @@
     "lbl:bbox":"73.11607,33.1908,73.15607,33.2308",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8059072911170: \"be02d286-11ff-4fa0-9624-cfc83df7f3e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1179457
+        "gn:id":1179457,
+        "ovtr:id":"be02d286-11ff-4fa0-9624-cfc83df7f3e7"
     },
     "wof:country":"PK",
     "wof:geomhash":"ff6eb84b461c21771282758e6ab8c863",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276871791,
-    "wof:lastmodified":1566587018,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dungi Kalan",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

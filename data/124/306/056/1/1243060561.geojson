@@ -26,6 +26,12 @@
     "lbl:bbox":"68.14236,27.4522,68.18236,27.4922",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8923337804077: \"8b9eb12d-55af-46a7-b2b0-cae9302482d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1357583
+        "gn:id":1357583,
+        "ovtr:id":"8b9eb12d-55af-46a7-b2b0-cae9302482d3"
     },
     "wof:country":"PK",
     "wof:geomhash":"fc0d149ab31e72d40821272b41441fe5",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243060561,
-    "wof:lastmodified":1566592063,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Wahan",
     "wof:parent_id":1108692277,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"72.71171,32.35928,72.75171,32.39928",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8601976938951: \"6b1bccb6-b645-4065-a199-978e830e99a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1169138
+        "gn:id":1169138,
+        "ovtr:id":"6b1bccb6-b645-4065-a199-978e830e99a8"
     },
     "wof:country":"PK",
     "wof:geomhash":"742ee20e682c028de7b19a226ee002e4",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276799491,
-    "wof:lastmodified":1566587656,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nathia",
     "wof:parent_id":1108692367,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"72.82704,34.39778,72.86704,34.43778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8593435514904: \"df6f34eb-1d9c-4fb4-b052-7dae3f1eaf68\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1378681
+        "gn:id":1378681,
+        "ovtr:id":"df6f34eb-1d9c-4fb4-b052-7dae3f1eaf68"
     },
     "wof:country":"PK",
     "wof:geomhash":"b57d589df669ebac93d76d450d11a0e3",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1225945335,
-    "wof:lastmodified":1566594026,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mat Khaui",
     "wof:parent_id":1108692295,
     "wof:placetype":"locality",

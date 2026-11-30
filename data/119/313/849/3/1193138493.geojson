@@ -26,6 +26,12 @@
     "lbl:bbox":"73.13305,33.79666,73.17305,33.83666",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8608894414135: \"49f79777-0d12-4061-8354-dc15e76ac9ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -76,7 +82,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7077227
+        "gn:id":7077227,
+        "ovtr:id":"49f79777-0d12-4061-8354-dc15e76ac9ae"
     },
     "wof:country":"PK",
     "wof:geomhash":"63694dcd8436558caae3a6dbf868df01",
@@ -89,7 +96,7 @@
         }
     ],
     "wof:id":1193138493,
-    "wof:lastmodified":1566589560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kharian",
     "wof:parent_id":1360701001,
     "wof:placetype":"locality",

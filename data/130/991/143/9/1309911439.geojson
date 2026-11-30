@@ -26,6 +26,12 @@
     "lbl:bbox":"73.21791,31.57676,73.25791,31.61676",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8427896537428: \"bc603fcf-a1df-4fd3-b2c1-ddb124260bb5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1389186
+        "gn:id":1389186,
+        "ovtr:id":"bc603fcf-a1df-4fd3-b2c1-ddb124260bb5"
     },
     "wof:country":"PK",
     "wof:geomhash":"4dc3f8bec8cb779bd851d962e31741f9",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309911439,
-    "wof:lastmodified":1566591416,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Two Hundred Ninety-three Rakh Branch",
     "wof:parent_id":1108692169,
     "wof:placetype":"locality",

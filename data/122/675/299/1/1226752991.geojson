@@ -26,6 +26,12 @@
     "lbl:bbox":"74.19524,30.83644,74.23524,30.87644",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8655430182631: \"c4ee37bf-7a80-4187-a8ad-4c549d989718\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1421215
+        "gn:id":1421215,
+        "ovtr:id":"c4ee37bf-7a80-4187-a8ad-4c549d989718"
     },
     "wof:country":"PK",
     "wof:geomhash":"ba61cbcb40d3810d36dfb2af1b697710",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226752991,
-    "wof:lastmodified":1566594146,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lohle Rajputan",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

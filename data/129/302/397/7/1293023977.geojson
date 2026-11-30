@@ -26,6 +26,12 @@
     "lbl:bbox":"73.97756,31.02569,74.01756,31.06569",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8165096437765: \"db9a58c7-99f4-431a-86dc-a39935025eca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1388167
+        "gn:id":1388167,
+        "ovtr:id":"db9a58c7-99f4-431a-86dc-a39935025eca"
     },
     "wof:country":"PK",
     "wof:geomhash":"a32516111879bb28e160ca3cdafbf9bc",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293023977,
-    "wof:lastmodified":1566585927,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhagoki",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"71.32528,30.27445,71.36528,30.31445",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8257178015009: \"2352a0ff-8279-4146-923d-0c1b90ba8b58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7390914
+        "gn:id":7390914,
+        "ovtr:id":"2352a0ff-8279-4146-923d-0c1b90ba8b58"
     },
     "wof:country":"PK",
     "wof:geomhash":"30d8822028e94c9d28cbb8a4b95dc701",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310228013,
-    "wof:lastmodified":1566590327,
+    "wof:lastmodified":1796066469,
     "wof:name":"Head Muhammadwala",
     "wof:parent_id":1108692321,
     "wof:placetype":"locality",

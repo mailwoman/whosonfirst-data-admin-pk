@@ -26,6 +26,12 @@
     "lbl:bbox":"74.3569,32.44971,74.3969,32.48971",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8372804705318: \"398e5441-2d73-4a23-9dee-9a484bd5a4de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1380629
+        "gn:id":1380629,
+        "ovtr:id":"398e5441-2d73-4a23-9dee-9a484bd5a4de"
     },
     "wof:country":"PK",
     "wof:geomhash":"b4afb3732283a1cf2b9005a84d7ca5e9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293412953,
-    "wof:lastmodified":1566585344,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mulowali",
     "wof:parent_id":1108692381,
     "wof:placetype":"locality",

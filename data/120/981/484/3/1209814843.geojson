@@ -26,6 +26,12 @@
     "lbl:bbox":"75.00518,32.26623,75.04518,32.30623",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8734685025586: \"255382be-327b-4bac-a5d1-8586260b3e10\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11081400
+        "gn:id":11081400,
+        "ovtr:id":"255382be-327b-4bac-a5d1-8586260b3e10"
     },
     "wof:country":"PK",
     "wof:geomhash":"06b4e2edbe829db37a2e7d621c50b17e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209814843,
-    "wof:lastmodified":1566589281,
+    "wof:lastmodified":1796066469,
     "wof:name":"Salehpur",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

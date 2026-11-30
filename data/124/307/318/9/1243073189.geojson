@@ -26,6 +26,12 @@
     "lbl:bbox":"73.86062,32.89537,73.90062,32.93537",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8992190325375: \"e0a5de27-f109-4e6c-852d-a92cf19926c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1168108
+        "gn:id":1168108,
+        "ovtr:id":"e0a5de27-f109-4e6c-852d-a92cf19926c8"
     },
     "wof:country":"PK",
     "wof:geomhash":"756dae56fec5adc638c84637bf02817b",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1243073189,
-    "wof:lastmodified":1566591842,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phularwan",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

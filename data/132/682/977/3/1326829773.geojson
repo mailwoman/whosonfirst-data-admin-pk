@@ -26,6 +26,12 @@
     "lbl:bbox":"73.36675,33.46773,73.40675,33.50773",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8783390079887: \"549de760-e480-4978-8b8b-f5da5dfd271d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1106869
+        "gn:id":1106869,
+        "ovtr:id":"549de760-e480-4978-8b8b-f5da5dfd271d"
     },
     "wof:country":"PK",
     "wof:geomhash":"21becef54275b3c9658c955b54ad49de",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326829773,
-    "wof:lastmodified":1566582533,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Patialian",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

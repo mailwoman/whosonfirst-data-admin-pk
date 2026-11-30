@@ -26,6 +26,12 @@
     "lbl:bbox":"73.82323,33.08448,73.86323,33.12448",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8371675288798: \"f32b0b86-4627-4445-8590-0701ca9ad1d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11467675
+        "gn:id":11467675,
+        "ovtr:id":"f32b0b86-4627-4445-8590-0701ca9ad1d1"
     },
     "wof:country":"PK",
     "wof:geomhash":"13fac429625a8fef42cb0fcab5dff1a7",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1310302191,
-    "wof:lastmodified":1566590536,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jarikass",
     "wof:parent_id":1108692309,
     "wof:placetype":"locality",

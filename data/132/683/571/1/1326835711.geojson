@@ -26,6 +26,12 @@
     "lbl:bbox":"72.96173,32.95048,73.00173,32.99048",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8450696864368: \"e05a2f81-96c3-448e-944b-ca680dd19975\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7108660
+        "gn:id":7108660,
+        "ovtr:id":"e05a2f81-96c3-448e-944b-ca680dd19975"
     },
     "wof:country":"PK",
     "wof:geomhash":"0c0a4ad96098af718dae2d09a018e088",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326835711,
-    "wof:lastmodified":1566582725,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Dhokrian",
     "wof:parent_id":1108692149,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"67.7683,26.84292,67.8083,26.88292",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8951612892562: \"cc75acfe-3e9c-40ea-93a7-f33ae443c520\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1168100
+        "gn:id":1168100,
+        "ovtr:id":"cc75acfe-3e9c-40ea-93a7-f33ae443c520"
     },
     "wof:country":"PK",
     "wof:geomhash":"2f36ad8a8de6b796bbb1898f92c301e0",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276219853,
-    "wof:lastmodified":1566586884,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phulji",
     "wof:parent_id":1108692159,
     "wof:placetype":"locality",

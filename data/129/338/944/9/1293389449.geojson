@@ -26,6 +26,12 @@
     "lbl:bbox":"73.15109,33.12159,73.19109,33.16159",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8756167576821: \"98b2b8e5-529f-45af-b045-6cb2d9cc2589\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1413586,
+        "ovtr:id":"98b2b8e5-529f-45af-b045-6cb2d9cc2589",
         "wk:page":"Dhok_Manna"
     },
     "wof:country":"PK",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293389449,
-    "wof:lastmodified":1566584967,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Manna",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

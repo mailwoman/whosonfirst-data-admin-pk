@@ -26,6 +26,12 @@
     "lbl:bbox":"71.32619,34.7882,71.36619,34.8282",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8734519172367: \"4a35b62c-b36c-44c6-9a34-9ad38746b8e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9265501
+        "gn:id":9265501,
+        "ovtr:id":"4a35b62c-b36c-44c6-9a34-9ad38746b8e4"
     },
     "wof:country":"PK",
     "wof:geomhash":"fb5f7441e87d60df50cc1ee1ee61338d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343665295,
-    "wof:lastmodified":1566584154,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lagharai",
     "wof:parent_id":1108692131,
     "wof:placetype":"locality",

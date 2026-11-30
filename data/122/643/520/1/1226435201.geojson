@@ -26,6 +26,12 @@
     "lbl:bbox":"68.95544,25.15532,68.99544,25.19532",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8612723977991: \"0be14073-a59b-4733-9b5a-9f33692eabee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1360585
+        "gn:id":1360585,
+        "ovtr:id":"0be14073-a59b-4733-9b5a-9f33692eabee"
     },
     "wof:country":"PK",
     "wof:geomhash":"ed1db79464b5db99061159f5e76732cc",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226435201,
-    "wof:lastmodified":1566594158,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kot Ahmadian",
     "wof:parent_id":1108692307,
     "wof:placetype":"locality",

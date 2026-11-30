@@ -26,6 +26,12 @@
     "lbl:bbox":"74.33139,34.78833,74.37139,34.82833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8686026011261: \"73f5e114-ff18-4300-931f-52c75efce01c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1412490
+        "gn:id":1412490,
+        "ovtr:id":"73f5e114-ff18-4300-931f-52c75efce01c"
     },
     "wof:country":"PK",
     "wof:geomhash":"7fb085441662ef8941cea43547fada2c",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226640869,
-    "wof:lastmodified":1566594919,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arangkel",
     "wof:parent_id":1108692331,
     "wof:placetype":"locality",

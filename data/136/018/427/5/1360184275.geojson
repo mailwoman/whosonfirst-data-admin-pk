@@ -26,6 +26,12 @@
     "lbl:bbox":"73.62507,32.1171,73.66507,32.1571",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8396291434292: \"5d0b320b-9397-4e82-a268-f63d28060879\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1181270
+        "gn:id":1181270,
+        "ovtr:id":"5d0b320b-9397-4e82-a268-f63d28060879"
     },
     "wof:country":"PK",
     "wof:geomhash":"ec6f3fa99d0ea983eb459ba5d172d9f1",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360184275,
-    "wof:lastmodified":1566591253,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chhani Hinjranwan",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

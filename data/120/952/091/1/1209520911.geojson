@@ -26,6 +26,12 @@
     "lbl:bbox":"74.69801,32.25483,74.73801,32.29483",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8198384659678: \"eb32d2a6-a7c8-408e-91b2-663ea181a1cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1179521
+        "gn:id":1179521,
+        "ovtr:id":"eb32d2a6-a7c8-408e-91b2-663ea181a1cc"
     },
     "wof:country":"PK",
     "wof:geomhash":"f7347bd1f6770ecc16fd2279bb29c849",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209520911,
-    "wof:lastmodified":1566588387,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dogri Hindlan",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

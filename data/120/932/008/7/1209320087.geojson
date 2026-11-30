@@ -26,6 +26,12 @@
     "lbl:bbox":"72.11693,32.22564,72.15693,32.26564",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8604968883782: \"cb4ff7cc-39b2-48e7-b5dc-bf7ebcf0ddcd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11022753
+        "gn:id":11022753,
+        "ovtr:id":"cb4ff7cc-39b2-48e7-b5dc-bf7ebcf0ddcd"
     },
     "wof:country":"PK",
     "wof:geomhash":"ed36709a4636b9e858ecf17a3f57830f",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209320087,
-    "wof:lastmodified":1566588853,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dera Shahianwala",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

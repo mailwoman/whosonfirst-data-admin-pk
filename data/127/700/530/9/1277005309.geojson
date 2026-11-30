@@ -26,6 +26,12 @@
     "lbl:bbox":"73.48577,31.33698,73.52577,31.37698",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8362087079144: \"8fcf6da6-ae6c-4e16-80ca-18c5df1618f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1419853
+        "gn:id":1419853,
+        "ovtr:id":"8fcf6da6-ae6c-4e16-80ca-18c5df1618f9"
     },
     "wof:country":"PK",
     "wof:geomhash":"b48250ff0a1e348a52783149fcb53766",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1277005309,
-    "wof:lastmodified":1566586708,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Five Hundred Thirty-four",
     "wof:parent_id":1108692169,
     "wof:placetype":"locality",

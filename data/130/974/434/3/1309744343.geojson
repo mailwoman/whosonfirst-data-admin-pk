@@ -26,6 +26,12 @@
     "lbl:bbox":"71.32403,31.6736,71.36403,31.7136",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8992056415669: \"b85a2629-9f7b-436e-bf97-2a9923aec7d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1366791
+        "gn:id":1366791,
+        "ovtr:id":"b85a2629-9f7b-436e-bf97-2a9923aec7d3"
     },
     "wof:country":"PK",
     "wof:geomhash":"1e6b2c851f81b9996980e7103aadfa6a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309744343,
-    "wof:lastmodified":1566591658,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khan Muhammadwala",
     "wof:parent_id":1108692143,
     "wof:placetype":"locality",

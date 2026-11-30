@@ -26,6 +26,12 @@
     "lbl:bbox":"74.65265,32.041,74.69265,32.081",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8503870260660: \"4740d06f-1132-47c4-9987-b27f394a5e57\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1381598
+        "gn:id":1381598,
+        "ovtr:id":"4740d06f-1132-47c4-9987-b27f394a5e57"
     },
     "wof:country":"PK",
     "wof:geomhash":"3dc1412861adcdec59d71569c5cbe892",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293594801,
-    "wof:lastmodified":1566585702,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gulla Maharan",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

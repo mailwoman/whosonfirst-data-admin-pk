@@ -26,6 +26,12 @@
     "lbl:bbox":"73.65852,32.94873,73.69852,32.98873",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8601822197466: \"4ede716d-7013-4cef-9825-6cc761d30dfe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1163494
+        "gn:id":1163494,
+        "ovtr:id":"4ede716d-7013-4cef-9825-6cc761d30dfe"
     },
     "wof:country":"PK",
     "wof:geomhash":"10b84916e80299e660eb5c85157aac3c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243295877,
-    "wof:lastmodified":1566592887,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thatti Mughalan",
     "wof:parent_id":1108692227,
     "wof:placetype":"locality",

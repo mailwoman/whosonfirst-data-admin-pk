@@ -26,6 +26,12 @@
     "lbl:bbox":"67.76494,25.39036,67.80494,25.43036",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8152600927937: \"b7ac5eb7-f68c-49a4-9e55-b71bd54087b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1163622
+        "gn:id":1163622,
+        "ovtr:id":"b7ac5eb7-f68c-49a4-9e55-b71bd54087b9"
     },
     "wof:country":"PK",
     "wof:geomhash":"5969d87ae2228d9c8245081ad1f95191",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293486059,
-    "wof:lastmodified":1566585385,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thano Ahmad Khan",
     "wof:parent_id":1108692219,
     "wof:placetype":"locality",

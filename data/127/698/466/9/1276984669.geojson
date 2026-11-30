@@ -26,6 +26,12 @@
     "lbl:bbox":"68.29236,26.08335,68.33236,26.12335",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8665469491351: \"0def0c40-336c-4aa2-96fc-423f40a6af63\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7353656
+        "gn:id":7353656,
+        "ovtr:id":"0def0c40-336c-4aa2-96fc-423f40a6af63"
     },
     "wof:country":"PK",
     "wof:geomhash":"7b5d8b7ce5630e8cf50585d1e6cf33ed",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276984669,
-    "wof:lastmodified":1566587898,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mir Khan Laghari",
     "wof:parent_id":1108692371,
     "wof:placetype":"locality",

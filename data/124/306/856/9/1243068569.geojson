@@ -26,6 +26,12 @@
     "lbl:bbox":"72.82029,34.37655,72.86029,34.41655",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8089617647025: \"4786b602-c741-4e94-8812-c5a213edbafd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1378620
+        "gn:id":1378620,
+        "ovtr:id":"4786b602-c741-4e94-8812-c5a213edbafd"
     },
     "wof:country":"PK",
     "wof:geomhash":"2f2531c38c78c9a8c0477615ed7d2971",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243068569,
-    "wof:lastmodified":1566592037,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barader Pain",
     "wof:parent_id":1108692295,
     "wof:placetype":"locality",

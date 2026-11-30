@@ -26,6 +26,12 @@
     "lbl:bbox":"72.98087,29.4838,73.02087,29.5238",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8041686221246: \"82c51369-a7af-41a3-9b90-8585d7e4578a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11086854
+        "gn:id":11086854,
+        "ovtr:id":"82c51369-a7af-41a3-9b90-8585d7e4578a"
     },
     "wof:country":"PK",
     "wof:geomhash":"1e0c1b3476e084efc6fbce9ddd90fc5f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276897379,
-    "wof:lastmodified":1566586915,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak One Hundred Eleven - Six Right",
     "wof:parent_id":1108692127,
     "wof:placetype":"locality",

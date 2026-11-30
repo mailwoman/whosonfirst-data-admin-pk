@@ -26,6 +26,12 @@
     "lbl:bbox":"74.32745,31.01843,74.36745,31.05843",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8396103120775: \"1fbc7baf-2cd0-47e8-a8fb-e25fb41bead0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1331680
+        "gn:id":1331680,
+        "ovtr:id":"1fbc7baf-2cd0-47e8-a8fb-e25fb41bead0"
     },
     "wof:country":"PK",
     "wof:geomhash":"0246b71206d63ea90468c8ffb43f5db2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293000263,
-    "wof:lastmodified":1566585034,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chuha Jhurmat",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"67.76793,26.48667,67.80793,26.52667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8373475033101: \"5f72a023-eb09-4024-83fe-46703688842b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11120747
+        "gn:id":11120747,
+        "ovtr:id":"5f72a023-eb09-4024-83fe-46703688842b"
     },
     "wof:country":"PK",
     "wof:geomhash":"8b1e25ceb02f4aa503bcb96454f28c11",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276870621,
-    "wof:lastmodified":1566586954,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lal Khan Laghari",
     "wof:parent_id":1108692219,
     "wof:placetype":"locality",

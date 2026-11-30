@@ -26,6 +26,12 @@
     "lbl:bbox":"72.14014,30.9199,72.18014,30.9599",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8573237863512: \"4fb69f13-269a-4453-bd6c-5c20ceb7f939\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1166649
+        "gn:id":1166649,
+        "ovtr:id":"4fb69f13-269a-4453-bd6c-5c20ceb7f939"
     },
     "wof:country":"PK",
     "wof:geomhash":"efff48e326130ab986c5c143268c0289",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259706783,
-    "wof:lastmodified":1566593487,
+    "wof:lastmodified":1796066469,
     "wof:name":"Basti Shah Sadique",
     "wof:parent_id":1108692223,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"73.87659,30.14429,73.91659,30.18429",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8324846771945: \"561db7d9-f940-4873-8c72-e8b416fbb521\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1181222
+        "gn:id":1181222,
+        "ovtr:id":"561db7d9-f940-4873-8c72-e8b416fbb521"
     },
     "wof:country":"PK",
     "wof:geomhash":"4e3ba3b47a0d3283e041684485139e29",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326936007,
-    "wof:lastmodified":1566581787,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chhatteka",
     "wof:parent_id":1108692127,
     "wof:placetype":"locality",

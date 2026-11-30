@@ -26,6 +26,12 @@
     "lbl:bbox":"72.70801,33.15478,72.74801,33.19478",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8187957869958: \"32cf7ae9-ba8a-4ede-9de4-3ae205b44314\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1182650
+        "gn:id":1182650,
+        "ovtr:id":"32cf7ae9-ba8a-4ede-9de4-3ae205b44314"
     },
     "wof:country":"PK",
     "wof:geomhash":"a3e3095ab443166036f40a3283d3049c",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276878161,
-    "wof:lastmodified":1566586946,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bikhari Khurd",
     "wof:parent_id":1108692149,
     "wof:placetype":"locality",

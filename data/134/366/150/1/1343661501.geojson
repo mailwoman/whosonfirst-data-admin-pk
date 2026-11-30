@@ -26,6 +26,12 @@
     "lbl:bbox":"73.27952,32.34883,73.31952,32.38883",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8091766306633: \"29cec07e-cd26-43bc-a3fc-d5d6099c3915\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1182034
+        "gn:id":1182034,
+        "ovtr:id":"29cec07e-cd26-43bc-a3fc-d5d6099c3915"
     },
     "wof:country":"PK",
     "wof:geomhash":"7742be415c7bd937714bceed8d794070",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343661501,
-    "wof:lastmodified":1566584111,
+    "wof:lastmodified":1796066469,
     "wof:name":"Busal Sukha",
     "wof:parent_id":1108692293,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"73.75419,31.48405,73.79419,31.52405",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8872627603117: \"5da9764a-3036-4909-8f87-ef2946e750f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1331145
+        "gn:id":1331145,
+        "ovtr:id":"5da9764a-3036-4909-8f87-ef2946e750f2"
     },
     "wof:country":"PK",
     "wof:geomhash":"d38ea81752c8f68c364ac16a6290b5a2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343458061,
-    "wof:lastmodified":1566584690,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bahadurwala",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

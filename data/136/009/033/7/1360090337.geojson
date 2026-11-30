@@ -26,6 +26,12 @@
     "lbl:bbox":"74.12896,30.80341,74.16896,30.84341",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8395231022136: \"350f2d75-1f6c-4cf1-b70c-8bfc9bb9c718\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1421214
+        "gn:id":1421214,
+        "ovtr:id":"350f2d75-1f6c-4cf1-b70c-8bfc9bb9c718"
     },
     "wof:country":"PK",
     "wof:geomhash":"f744fedfab3f65715e0a78d6bb166910",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360090337,
-    "wof:lastmodified":1566591115,
+    "wof:lastmodified":1796066469,
     "wof:name":"Budhaike",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

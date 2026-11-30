@@ -26,6 +26,12 @@
     "lbl:bbox":"69.58438,32.05227,69.62438,32.09227",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8661394718648: \"23ba8e55-09c5-4f66-acf6-9c75fe9a4605\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1164532
+        "gn:id":1164532,
+        "ovtr:id":"23ba8e55-09c5-4f66-acf6-9c75fe9a4605"
     },
     "wof:country":"PK",
     "wof:geomhash":"329815193af55bcde78858c1180f6717",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326833525,
-    "wof:lastmodified":1566582655,
+    "wof:lastmodified":1796066469,
     "wof:name":"Spale Panra",
     "wof:parent_id":1108692389,
     "wof:placetype":"locality",

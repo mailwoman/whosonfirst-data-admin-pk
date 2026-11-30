@@ -26,6 +26,12 @@
     "lbl:bbox":"71.94996,34.21966,71.98996,34.25966",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8207559234799: \"61726718-bbfe-476d-bc73-99bdf82a4aba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1333173
+        "gn:id":1333173,
+        "ovtr:id":"61726718-bbfe-476d-bc73-99bdf82a4aba"
     },
     "wof:country":"PK",
     "wof:geomhash":"e305b653eb6462e19fee3b0f3d7cbe29",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259584007,
-    "wof:lastmodified":1566593815,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wana Khel",
     "wof:parent_id":1108692299,
     "wof:placetype":"locality",

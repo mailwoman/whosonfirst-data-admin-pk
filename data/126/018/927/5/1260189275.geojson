@@ -26,6 +26,12 @@
     "lbl:bbox":"72.34533,34.69999,72.38533,34.73999",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8297257279843: \"18442965-e6ec-40ea-b65e-74000200c60b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1377792
+        "gn:id":1377792,
+        "ovtr:id":"18442965-e6ec-40ea-b65e-74000200c60b"
     },
     "wof:country":"PK",
     "wof:geomhash":"f9960afd68a79bcf516dae192094709f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260189275,
-    "wof:lastmodified":1566589999,
+    "wof:lastmodified":1796066469,
     "wof:name":"Islam Pur",
     "wof:parent_id":1108692399,
     "wof:placetype":"locality",

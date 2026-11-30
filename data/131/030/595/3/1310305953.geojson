@@ -26,6 +26,12 @@
     "lbl:bbox":"70.71516,32.83918,70.75516,32.87918",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8260002250662: \"c9c15cb0-cf10-4919-bf3d-29f9b79907e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1332618
+        "gn:id":1332618,
+        "ovtr:id":"c9c15cb0-cf10-4919-bf3d-29f9b79907e8"
     },
     "wof:country":"PK",
     "wof:geomhash":"d7f7dcb91414a7309d828ba28ca6e598",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310305953,
-    "wof:lastmodified":1566590530,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nar Jafar Khan",
     "wof:parent_id":1108692137,
     "wof:placetype":"locality",

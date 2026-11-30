@@ -26,6 +26,12 @@
     "lbl:bbox":"73.91985,32.15248,73.95985,32.19248",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8214275350307: \"999d2756-75f6-4e4d-9700-5d4f812d1bbf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1180126
+        "gn:id":1180126,
+        "ovtr:id":"999d2756-75f6-4e4d-9700-5d4f812d1bbf"
     },
     "wof:country":"PK",
     "wof:geomhash":"c63dad7fe8de674f76fdce546044f31e",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293389585,
-    "wof:lastmodified":1566584950,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhapai",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

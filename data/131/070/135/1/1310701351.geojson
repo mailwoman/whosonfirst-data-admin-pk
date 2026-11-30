@@ -26,6 +26,12 @@
     "lbl:bbox":"74.29771,31.75722,74.33771,31.79722",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8898703108951: \"9a2ec787-8720-4af5-943b-caddf6ecb6e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1331305
+        "gn:id":1331305,
+        "ovtr:id":"9a2ec787-8720-4af5-943b-caddf6ecb6e3"
     },
     "wof:country":"PK",
     "wof:geomhash":"b9787b1d5d439f39a81ef5165f0e2920",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310701351,
-    "wof:lastmodified":1566590232,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Forty-seven",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

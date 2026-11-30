@@ -26,6 +26,12 @@
     "lbl:bbox":"74.31086,31.00026,74.35086,31.04026",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8555873846379: \"60a3b93f-4ba3-4916-8a71-dfca415ebae4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -78,6 +84,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1331677,
+        "ovtr:id":"60a3b93f-4ba3-4916-8a71-dfca415ebae4",
         "wk:page":"Fatehpur%2C_Punjab"
     },
     "wof:country":"PK",
@@ -92,7 +99,7 @@
         }
     ],
     "wof:id":1327338773,
-    "wof:lastmodified":1636501953,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fatehpur",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

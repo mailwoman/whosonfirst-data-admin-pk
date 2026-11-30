@@ -26,6 +26,12 @@
     "lbl:bbox":"72.65274,32.90515,72.69274,32.94515",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8994296381834: \"1eafe17b-62f7-443a-b421-25101243377f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7108811
+        "gn:id":7108811,
+        "ovtr:id":"1eafe17b-62f7-443a-b421-25101243377f"
     },
     "wof:country":"PK",
     "wof:geomhash":"b155df7f015b9442183b1585d9fb0a5c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326853475,
-    "wof:lastmodified":1566582588,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Sial",
     "wof:parent_id":1108692149,
     "wof:placetype":"locality",

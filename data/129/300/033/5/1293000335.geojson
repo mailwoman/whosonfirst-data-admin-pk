@@ -26,6 +26,12 @@
     "lbl:bbox":"73.84952,31.38849,73.88952,31.42849",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8837828534064: \"25766061-547a-48b3-a840-7f2dc486b7b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1388462
+        "gn:id":1388462,
+        "ovtr:id":"25766061-547a-48b3-a840-7f2dc486b7b9"
     },
     "wof:country":"PK",
     "wof:geomhash":"fe750917fa43b1084e675da98bd266b3",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293000335,
-    "wof:lastmodified":1566585042,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chhani Chakar",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

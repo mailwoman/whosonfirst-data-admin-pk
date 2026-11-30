@@ -26,6 +26,12 @@
     "lbl:bbox":"73.84182,31.53889,73.88182,31.57889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8265848513655: \"b2d0dc57-b028-4521-9a9e-9075dfc64988\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1331186
+        "gn:id":1331186,
+        "ovtr:id":"b2d0dc57-b028-4521-9a9e-9075dfc64988"
     },
     "wof:country":"PK",
     "wof:geomhash":"437cf0847103a46a122fae0c23f610c8",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1292902919,
-    "wof:lastmodified":1566586040,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Five Hundred Seventy-six",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

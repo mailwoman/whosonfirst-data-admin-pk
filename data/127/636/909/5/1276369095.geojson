@@ -26,6 +26,12 @@
     "lbl:bbox":"73.91216,31.32377,73.95216,31.36377",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8411068371383: \"28e5a2f5-7b2a-4364-96eb-6591e71a09a4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1388393
+        "gn:id":1388393,
+        "ovtr:id":"28e5a2f5-7b2a-4364-96eb-6591e71a09a4"
     },
     "wof:country":"PK",
     "wof:geomhash":"ecdd3f70ef03de305067f9a24be68ef8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276369095,
-    "wof:lastmodified":1566587977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beharipur",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

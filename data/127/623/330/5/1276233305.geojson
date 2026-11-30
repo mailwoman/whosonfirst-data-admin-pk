@@ -26,6 +26,12 @@
     "lbl:bbox":"72.2043,33.22785,72.2443,33.26785",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8074416311833: \"7607998a-2846-4a68-94ec-ed7d06e0b599\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1340876
+        "gn:id":1340876,
+        "ovtr:id":"7607998a-2846-4a68-94ec-ed7d06e0b599"
     },
     "wof:country":"PK",
     "wof:geomhash":"7f52adc78d4614639f2cf97acaeab8e4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276233305,
-    "wof:lastmodified":1566587524,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shoral Dhok",
     "wof:parent_id":1108692119,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"74.85454,36.40605,74.89454,36.44605",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668661690856: \"efc3e4ef-1ebb-4ba2-bca8-8e3736455c0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7427750
+        "gn:id":7427750,
+        "ovtr:id":"efc3e4ef-1ebb-4ba2-bca8-8e3736455c0a"
     },
     "wof:country":"PK",
     "wof:geomhash":"85b1fe3a95e7abad20c59900cd47d185",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1326550299,
-    "wof:lastmodified":1566582752,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sesoni",
     "wof:parent_id":1108692193,
     "wof:placetype":"locality",

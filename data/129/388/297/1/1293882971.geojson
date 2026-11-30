@@ -26,6 +26,12 @@
     "lbl:bbox":"75.20756,32.19312,75.24756,32.23312",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8842618590480: \"1566c3e8-b829-4bb7-a81e-477f9d86a672\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1172609
+        "gn:id":1172609,
+        "ovtr:id":"1566c3e8-b829-4bb7-a81e-477f9d86a672"
     },
     "wof:country":"PK",
     "wof:geomhash":"22eafd9525bb63b83b086bd01a8dd169",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293882971,
-    "wof:lastmodified":1566586542,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quraishan",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

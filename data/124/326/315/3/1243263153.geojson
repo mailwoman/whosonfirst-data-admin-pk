@@ -26,6 +26,12 @@
     "lbl:bbox":"74.45405,31.65414,74.49405,31.69414",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8946241140216: \"978d6785-8851-465f-b2af-640023f1a17f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1331582
+        "gn:id":1331582,
+        "ovtr:id":"978d6785-8851-465f-b2af-640023f1a17f"
     },
     "wof:country":"PK",
     "wof:geomhash":"e5174f22e5bcfa7f3a0033036fb442ef",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243263153,
-    "wof:lastmodified":1566593106,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malakpur",
     "wof:parent_id":1108692273,
     "wof:placetype":"locality",

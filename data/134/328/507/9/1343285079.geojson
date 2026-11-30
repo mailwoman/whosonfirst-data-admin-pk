@@ -26,6 +26,12 @@
     "lbl:bbox":"73.04114,33.20515,73.08114,33.24515",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8985719381554: \"9989a4d4-e8cd-4eec-96a8-6fea200ffdc5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1413617
+        "gn:id":1413617,
+        "ovtr:id":"9989a4d4-e8cd-4eec-96a8-6fea200ffdc5"
     },
     "wof:country":"PK",
     "wof:geomhash":"3eb749691ace594a5b0efbebf35590cb",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343285079,
-    "wof:lastmodified":1566584723,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Mian Abdul Wahab",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

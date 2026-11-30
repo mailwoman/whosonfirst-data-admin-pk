@@ -26,6 +26,12 @@
     "lbl:bbox":"73.04434,31.67638,73.08434,31.71638",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8835687421307: \"f5677ac7-cf80-4cd5-8007-dbd9e927f4f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -71,7 +77,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1184881
+        "gn:id":1184881,
+        "ovtr:id":"f5677ac7-cf80-4cd5-8007-dbd9e927f4f7"
     },
     "wof:country":"PK",
     "wof:geomhash":"c823372b0a7823f36058ce38d8988df0",
@@ -85,7 +92,7 @@
         }
     ],
     "wof:id":1343267131,
-    "wof:lastmodified":1566584768,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahmadabad",
     "wof:parent_id":1108692155,
     "wof:placetype":"locality",

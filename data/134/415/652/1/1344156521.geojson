@@ -26,6 +26,12 @@
     "lbl:bbox":"74.00475,32.75488,74.04475,32.79488",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8387737891152: \"6b5f839f-9395-4dcf-9b85-88e81362ec91\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1371728
+        "gn:id":1371728,
+        "ovtr:id":"6b5f839f-9395-4dcf-9b85-88e81362ec91"
     },
     "wof:country":"PK",
     "wof:geomhash":"250ff433474c940313781fd787d242a7",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1344156521,
-    "wof:lastmodified":1566583619,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chakora",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

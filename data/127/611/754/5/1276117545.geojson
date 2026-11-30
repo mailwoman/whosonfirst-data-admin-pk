@@ -26,6 +26,12 @@
     "lbl:bbox":"73.88908,30.90156,73.92908,30.94156",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8801157822406: \"ee6810cd-50d2-48b0-bcbd-d74628518685\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1417412
+        "gn:id":1417412,
+        "ovtr:id":"ee6810cd-50d2-48b0-bcbd-d74628518685"
     },
     "wof:country":"PK",
     "wof:geomhash":"3ee2e7c109bd121889cff6c73f57e746",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276117545,
-    "wof:lastmodified":1566587029,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jhok Baluchan",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

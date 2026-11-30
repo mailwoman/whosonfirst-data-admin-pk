@@ -26,6 +26,12 @@
     "lbl:bbox":"68.60942,27.56412,68.64942,27.60412",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8380239804026: \"2f0c3698-33fc-448b-b60e-f5e2c25ae388\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1402427
+        "gn:id":1402427,
+        "ovtr:id":"2f0c3698-33fc-448b-b60e-f5e2c25ae388"
     },
     "wof:country":"PK",
     "wof:geomhash":"924fd14bcdc95a5121f5a8a2b289489c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293587557,
-    "wof:lastmodified":1566585860,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Pirano Bhind",
     "wof:parent_id":1108692245,
     "wof:placetype":"locality",

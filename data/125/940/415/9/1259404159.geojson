@@ -26,6 +26,12 @@
     "lbl:bbox":"74.24015,32.93933,74.28015,32.97933",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8636668201492: \"dfeebb13-0c4f-423b-8d22-ea474c9da249\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1413269
+        "gn:id":1413269,
+        "ovtr:id":"dfeebb13-0c4f-423b-8d22-ea474c9da249"
     },
     "wof:country":"PK",
     "wof:geomhash":"5810c3a53931117d5e5d41cb05cdc94c",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1259404159,
-    "wof:lastmodified":1566593531,
+    "wof:lastmodified":1796066469,
     "wof:name":"Panj Pir",
     "wof:parent_id":1108692167,
     "wof:placetype":"locality",

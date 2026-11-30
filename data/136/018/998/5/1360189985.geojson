@@ -26,6 +26,12 @@
     "lbl:bbox":"72.85548,33.48188,72.89548,33.52188",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8859421093885: \"2e22365f-ef47-42ea-8c69-fc34e32f21cd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1339093
+        "gn:id":1339093,
+        "ovtr:id":"2e22365f-ef47-42ea-8c69-fc34e32f21cd"
     },
     "wof:country":"PK",
     "wof:geomhash":"8aa9bbed7703cb940534fd9ab456f02b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360189985,
-    "wof:lastmodified":1566591217,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Paracha",
     "wof:parent_id":1108692119,
     "wof:placetype":"locality",

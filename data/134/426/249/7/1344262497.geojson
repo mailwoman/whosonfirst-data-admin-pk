@@ -26,6 +26,12 @@
     "lbl:bbox":"74.36333,32.39746,74.40333,32.43746",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8288010413450: \"5555903d-d987-45ea-9ea8-bddb985e063a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1380571
+        "gn:id":1380571,
+        "ovtr:id":"5555903d-d987-45ea-9ea8-bddb985e063a"
     },
     "wof:country":"PK",
     "wof:geomhash":"642230a391a1496e8f83e5e13f988c38",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344262497,
-    "wof:lastmodified":1566584461,
+    "wof:lastmodified":1796066469,
     "wof:name":"Puraneke",
     "wof:parent_id":1108692381,
     "wof:placetype":"locality",

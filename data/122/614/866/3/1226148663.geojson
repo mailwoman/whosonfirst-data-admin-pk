@@ -26,6 +26,12 @@
     "lbl:bbox":"73.33456,32.28431,73.37456,32.32431",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8487261614771: \"0e9ed1ad-42aa-4033-b8ee-53e9db0705a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1379969
+        "gn:id":1379969,
+        "ovtr:id":"0e9ed1ad-42aa-4033-b8ee-53e9db0705a7"
     },
     "wof:country":"PK",
     "wof:geomhash":"34d46fd3102e733f75e1427f2c7a65a2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226148663,
-    "wof:lastmodified":1566594624,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kot Pindiwala",
     "wof:parent_id":1108692293,
     "wof:placetype":"locality",

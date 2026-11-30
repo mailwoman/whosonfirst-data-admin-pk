@@ -26,6 +26,12 @@
     "lbl:bbox":"72.89431,36.66293,72.93431,36.70293",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8392999556272: \"d222ea35-60fc-45f4-bdd3-f07f6e7ee000\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1179718
+        "gn:id":1179718,
+        "ovtr:id":"d222ea35-60fc-45f4-bdd3-f07f6e7ee000"
     },
     "wof:country":"PK",
     "wof:geomhash":"95fb2da71ddaed08eed62cdbb0da87ab",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209722379,
-    "wof:lastmodified":1566589353,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dobargar",
     "wof:parent_id":1108692157,
     "wof:placetype":"locality",

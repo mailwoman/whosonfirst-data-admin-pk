@@ -26,6 +26,12 @@
     "lbl:bbox":"72.05169,30.39087,72.09169,30.43087",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8435496527541: \"0313bfb7-5299-428f-ad6b-5dde5bb6bd4c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1382666
+        "gn:id":1382666,
+        "ovtr:id":"0313bfb7-5299-428f-ad6b-5dde5bb6bd4c"
     },
     "wof:country":"PK",
     "wof:geomhash":"03baaf0c018acc5772678306ef61cf24",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343560667,
-    "wof:lastmodified":1566584363,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Fourteen- Nine Right",
     "wof:parent_id":1108692247,
     "wof:placetype":"locality",

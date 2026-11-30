@@ -26,6 +26,12 @@
     "lbl:bbox":"71.90842,30.15297,71.94842,30.19297",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8055244389142: \"14b7ce20-42a9-4d81-a5cc-36feca93fcf6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1410555
+        "gn:id":1410555,
+        "ovtr:id":"14b7ce20-42a9-4d81-a5cc-36feca93fcf6"
     },
     "wof:country":"PK",
     "wof:geomhash":"9e385a73244cd12306f78b6f5d94418c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226365535,
-    "wof:lastmodified":1566595115,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Ninety-six -Ten",
     "wof:parent_id":1108692247,
     "wof:placetype":"locality",

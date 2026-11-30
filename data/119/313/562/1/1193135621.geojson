@@ -26,6 +26,12 @@
     "lbl:bbox":"68.34033,27.99578,68.38033,28.03578",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8607659388668: \"f431648b-ed0f-4d3b-a6e3-60a986bacbea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1418832
+        "gn:id":1418832,
+        "ovtr:id":"f431648b-ed0f-4d3b-a6e3-60a986bacbea"
     },
     "wof:country":"PK",
     "wof:geomhash":"6400ba87e7b50e52b967a423d24167fb",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1193135621,
-    "wof:lastmodified":1566589554,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amirabad Sumro",
     "wof:parent_id":1108692379,
     "wof:placetype":"locality",

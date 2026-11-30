@@ -26,6 +26,12 @@
     "lbl:bbox":"74.39113,31.03567,74.43113,31.07567",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8624029157671: \"df728fc8-d2cf-4f69-babd-6766ac041c52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1331692
+        "gn:id":1331692,
+        "ovtr:id":"df728fc8-d2cf-4f69-babd-6766ac041c52"
     },
     "wof:country":"PK",
     "wof:geomhash":"d02a65e837d214899f63ae40170ee96e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242897017,
-    "wof:lastmodified":1566592223,
+    "wof:lastmodified":1796066469,
     "wof:name":"Basti Khushiwal",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

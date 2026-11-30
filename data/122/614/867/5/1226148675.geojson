@@ -26,6 +26,12 @@
     "lbl:bbox":"73.09697,33.35812,73.13697,33.39812",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8665349334075: \"7f8f3719-988c-43b8-aebd-54177a488017\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7082988
+        "gn:id":7082988,
+        "ovtr:id":"7f8f3719-988c-43b8-aebd-54177a488017"
     },
     "wof:country":"PK",
     "wof:geomhash":"299d78fad7b9cff8786e7db1b1d1161f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226148675,
-    "wof:lastmodified":1566594635,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banga Sohan",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

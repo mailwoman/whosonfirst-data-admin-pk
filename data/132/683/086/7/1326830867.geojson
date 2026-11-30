@@ -26,6 +26,12 @@
     "lbl:bbox":"71.82634,34.15036,71.86634,34.19036",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8318825547486: \"c1d36d62-80f5-4a6d-a489-a3f7691d3f23\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1333084
+        "gn:id":1333084,
+        "ovtr:id":"c1d36d62-80f5-4a6d-a489-a3f7691d3f23"
     },
     "wof:country":"PK",
     "wof:geomhash":"9089206ec2f58fd7aadba50ded2a276f",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1326830867,
-    "wof:lastmodified":1566582705,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yaqub Khan Koruna",
     "wof:parent_id":1108692151,
     "wof:placetype":"locality",

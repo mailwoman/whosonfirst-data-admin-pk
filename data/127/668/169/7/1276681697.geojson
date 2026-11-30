@@ -26,6 +26,12 @@
     "lbl:bbox":"74.40861,32.5209,74.44861,32.5609",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8747522477398: \"7d242234-752b-4e2d-928e-4dac2ff96d41\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1386724
+        "gn:id":1386724,
+        "ovtr:id":"7d242234-752b-4e2d-928e-4dac2ff96d41"
     },
     "wof:country":"PK",
     "wof:geomhash":"d70af02d0a5dbb6435c9135dc0ed616c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276681697,
-    "wof:lastmodified":1566587287,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phullo Deota",
     "wof:parent_id":1108692381,
     "wof:placetype":"locality",

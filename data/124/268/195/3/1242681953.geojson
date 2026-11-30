@@ -26,6 +26,12 @@
     "lbl:bbox":"69.51036,28.0933,69.55036,28.1333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8807744519649: \"2ba059d3-41e8-4673-b45f-d2ce7b090186\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1401280
+        "gn:id":1401280,
+        "ovtr:id":"2ba059d3-41e8-4673-b45f-d2ce7b090186"
     },
     "wof:country":"PK",
     "wof:geomhash":"a958d759094aff09ce80c5b1bb982101",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242681953,
-    "wof:lastmodified":1566592330,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Bagodoro",
     "wof:parent_id":1108692191,
     "wof:placetype":"locality",

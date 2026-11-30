@@ -26,6 +26,12 @@
     "lbl:bbox":"73.8114,30.8938,73.8514,30.9338",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8822468964780: \"9abe93ac-6479-4884-9516-e69c430eee59\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1417499
+        "gn:id":1417499,
+        "ovtr:id":"9abe93ac-6479-4884-9516-e69c430eee59"
     },
     "wof:country":"PK",
     "wof:geomhash":"26706922fe65b848e15007eb3e520707",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292909099,
-    "wof:lastmodified":1566585977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nanuwala",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

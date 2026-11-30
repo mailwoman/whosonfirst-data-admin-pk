@@ -26,6 +26,12 @@
     "lbl:bbox":"73.37149,32.1261,73.41149,32.1661",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8886853446013: \"cc05b644-2c91-4957-aa69-8c0660029261\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1181262
+        "gn:id":1181262,
+        "ovtr:id":"cc05b644-2c91-4957-aa69-8c0660029261"
     },
     "wof:country":"PK",
     "wof:geomhash":"15adbe0192f1342b20567b67b2773b90",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343285115,
-    "wof:lastmodified":1566584720,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thatha Thathran",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

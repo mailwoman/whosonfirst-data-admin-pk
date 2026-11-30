@@ -26,6 +26,12 @@
     "lbl:bbox":"67.75388,26.47316,67.79388,26.51316",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8152734800325: \"65dd3bf1-3c3f-4a03-86ae-a2406d818579\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11120650
+        "gn:id":11120650,
+        "ovtr:id":"65dd3bf1-3c3f-4a03-86ae-a2406d818579"
     },
     "wof:country":"PK",
     "wof:geomhash":"01dd471faddbf8076ba3357605a0a0ae",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344155413,
-    "wof:lastmodified":1566583630,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maru Khan Tal Pur",
     "wof:parent_id":1108692219,
     "wof:placetype":"locality",

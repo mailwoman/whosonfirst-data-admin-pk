@@ -26,6 +26,12 @@
     "lbl:bbox":"73.45751,31.98692,73.49751,32.02692",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8751155210096: \"ce7718be-c1da-4e1d-9918-6528b07bac19\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1163568
+        "gn:id":1163568,
+        "ovtr:id":"ce7718be-c1da-4e1d-9918-6528b07bac19"
     },
     "wof:country":"PK",
     "wof:geomhash":"c5dbc4455d39b0e41cb3293520a5d927",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260206655,
-    "wof:lastmodified":1566589919,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thatha Gajja",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"75.19051,32.21174,75.23051,32.25174",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8029607424598: \"d19e6684-8806-4d22-92e4-68a6e697adbc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1168171
+        "gn:id":1168171,
+        "ovtr:id":"d19e6684-8806-4d22-92e4-68a6e697adbc"
     },
     "wof:country":"PK",
     "wof:geomhash":"5413e88bcd8689e21d8ecb7621f1187c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276340275,
-    "wof:lastmodified":1566587153,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phagwari Hinduan",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

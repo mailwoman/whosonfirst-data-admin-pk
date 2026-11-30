@@ -26,6 +26,12 @@
     "lbl:bbox":"73.72519,30.19132,73.76519,30.23132",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8639613735262: \"c980a07e-2a24-4675-898f-84e55b39bbf2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1184142
+        "gn:id":1184142,
+        "ovtr:id":"c980a07e-2a24-4675-898f-84e55b39bbf2"
     },
     "wof:country":"PK",
     "wof:geomhash":"ab589fba9d35ff118afece69ecc41d12",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209838691,
-    "wof:lastmodified":1566588431,
+    "wof:lastmodified":1796066469,
     "wof:name":"Babia Khurd",
     "wof:parent_id":1108692127,
     "wof:placetype":"locality",

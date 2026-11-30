@@ -26,6 +26,12 @@
     "lbl:bbox":"74.69532,35.24972,74.73532,35.28972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8560943409509: \"dc3b9264-e33a-4648-8726-b452dcbe988e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11069996
+        "gn:id":11069996,
+        "ovtr:id":"dc3b9264-e33a-4648-8726-b452dcbe988e"
     },
     "wof:country":"PK",
     "wof:geomhash":"42136eb7cf0a39a3e8662b5c9397fa32",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1242697953,
-    "wof:lastmodified":1566592498,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hussain Naril Baihk",
     "wof:parent_id":1108692167,
     "wof:placetype":"locality",

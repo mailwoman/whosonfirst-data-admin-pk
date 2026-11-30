@@ -26,6 +26,12 @@
     "lbl:bbox":"74.91025,32.3586,74.95025,32.3986",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8347960760003: \"9bd82e4e-bdfd-45f6-973f-cc34a4d605a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11465182
+        "gn:id":11465182,
+        "ovtr:id":"9bd82e4e-bdfd-45f6-973f-cc34a4d605a8"
     },
     "wof:country":"PK",
     "wof:geomhash":"2776c617a55f2de093a791352e655cc1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292937959,
-    "wof:lastmodified":1566585304,
+    "wof:lastmodified":1796066469,
     "wof:name":"Parthal",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

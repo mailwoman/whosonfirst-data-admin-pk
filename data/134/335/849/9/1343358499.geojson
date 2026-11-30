@@ -26,6 +26,12 @@
     "lbl:bbox":"74.29731,31.24908,74.33731,31.28908",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8581983584069: \"69a0930d-957c-49e2-b232-c1024074021b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1172493,
+        "ovtr:id":"69a0930d-957c-49e2-b232-c1024074021b",
         "wk:page":"Ladheke"
     },
     "wof:country":"PK",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1343358499,
-    "wof:lastmodified":1566584280,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ladheke Niwain",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

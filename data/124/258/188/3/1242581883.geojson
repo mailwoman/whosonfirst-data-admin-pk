@@ -26,6 +26,12 @@
     "lbl:bbox":"68.55582,25.43096,68.59582,25.47096",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8882269146171: \"f63942ad-e3f9-46cc-987f-420da35d6740\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1359004
+        "gn:id":1359004,
+        "ovtr:id":"f63942ad-e3f9-46cc-987f-420da35d6740"
     },
     "wof:country":"PK",
     "wof:geomhash":"46c7c5740d6925d22af63724d29a1718",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242581883,
-    "wof:lastmodified":1566592469,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Tharo Saulangi",
     "wof:parent_id":1108692303,
     "wof:placetype":"locality",

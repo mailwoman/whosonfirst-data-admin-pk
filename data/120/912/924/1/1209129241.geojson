@@ -26,6 +26,12 @@
     "lbl:bbox":"74.18614,31.80495,74.22614,31.84495",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8553925113394: \"2bb7297c-2a7d-470f-978a-3beca8ee4738\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1179296
+        "gn:id":1179296,
+        "ovtr:id":"2bb7297c-2a7d-470f-978a-3beca8ee4738"
     },
     "wof:concordances_alt":{
         "gn:id":[
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209129241,
-    "wof:lastmodified":1706240588,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thata",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

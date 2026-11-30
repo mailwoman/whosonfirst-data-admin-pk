@@ -26,6 +26,12 @@
     "lbl:bbox":"72.94785,32.80401,72.98785,32.84401",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8827944583109: \"c1194e25-791f-4964-bafe-61b9125bc3f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1179983
+        "gn:id":1179983,
+        "ovtr:id":"c1194e25-791f-4964-bafe-61b9125bc3f9"
     },
     "wof:country":"PK",
     "wof:geomhash":"5bdb2c5d219042f76eeb7eb4add042a2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293692401,
-    "wof:lastmodified":1566585838,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Ajri",
     "wof:parent_id":1108692149,
     "wof:placetype":"locality",

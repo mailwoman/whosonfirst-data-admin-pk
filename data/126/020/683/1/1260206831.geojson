@@ -26,6 +26,12 @@
     "lbl:bbox":"73.98278,31.34528,74.02278,31.38528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8667931540752: \"d3aa9e3c-1867-4717-bc4f-232d56b0d62c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1330656
+        "gn:id":1330656,
+        "ovtr:id":"d3aa9e3c-1867-4717-bc4f-232d56b0d62c"
     },
     "wof:country":"PK",
     "wof:geomhash":"58a676b43b2901fa8f57b128299d6936",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260206831,
-    "wof:lastmodified":1566589916,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rangilianwala",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

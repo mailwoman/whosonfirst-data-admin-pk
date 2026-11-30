@@ -26,6 +26,12 @@
     "lbl:bbox":"73.23216,34.5064,73.27216,34.5464",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8314557819746: \"0e4ce4b4-dea9-497a-9b46-af5cd923e3bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1406555
+        "gn:id":1406555,
+        "ovtr:id":"0e4ce4b4-dea9-497a-9b46-af5cd923e3bc"
     },
     "wof:country":"PK",
     "wof:geomhash":"d4d8ea83782f9ebef7ed44fb7758a50e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309713263,
-    "wof:lastmodified":1566591614,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jano Mandi",
     "wof:parent_id":1108692295,
     "wof:placetype":"locality",

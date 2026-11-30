@@ -26,6 +26,12 @@
     "lbl:bbox":"70.70651,25.2385,70.74651,25.2785",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8763535795504: \"07f02c5a-bc37-4c38-8fe5-8bd064053321\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11039779
+        "gn:id":11039779,
+        "ovtr:id":"07f02c5a-bc37-4c38-8fe5-8bd064053321"
     },
     "wof:country":"PK",
     "wof:geomhash":"cbfe55ca66718520eeb83a75f9739137",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242866901,
-    "wof:lastmodified":1566592271,
+    "wof:lastmodified":1796066469,
     "wof:name":"Makoro ji Dhani",
     "wof:parent_id":1108692409,
     "wof:placetype":"locality",

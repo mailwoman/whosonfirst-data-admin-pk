@@ -26,6 +26,12 @@
     "lbl:bbox":"71.32043,32.23578,71.36043,32.27578",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8985525765818: \"697b66d3-3ade-4b05-affb-ae1d90af1ca5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1342492
+        "gn:id":1342492,
+        "ovtr:id":"697b66d3-3ade-4b05-affb-ae1d90af1ca5"
     },
     "wof:country":"PK",
     "wof:geomhash":"7308f29803bd72b76614f37def6396f7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276878319,
-    "wof:lastmodified":1566586996,
+    "wof:lastmodified":1796066469,
     "wof:name":"Musewali",
     "wof:parent_id":1108692305,
     "wof:placetype":"locality",

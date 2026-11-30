@@ -26,6 +26,12 @@
     "lbl:bbox":"73.48483,30.80438,73.52483,30.84438",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8975387737900: \"a1daffa3-a3e6-4eb6-af04-7b83cf06c423\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1416772
+        "gn:id":1416772,
+        "ovtr:id":"a1daffa3-a3e6-4eb6-af04-7b83cf06c423"
     },
     "wof:country":"PK",
     "wof:geomhash":"f7c33bac2644be0b352f4c84d3f35d9f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360084355,
-    "wof:lastmodified":1566591177,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Twenty-six -Two Left",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

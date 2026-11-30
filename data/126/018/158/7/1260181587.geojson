@@ -26,6 +26,12 @@
     "lbl:bbox":"70.36863,29.00039,70.40863,29.04039",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8859249135239: \"72ce37d7-2b9d-4cbb-b8ff-8c16518f82ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1402990
+        "gn:id":1402990,
+        "ovtr:id":"72ce37d7-2b9d-4cbb-b8ff-8c16518f82ed"
     },
     "wof:country":"PK",
     "wof:geomhash":"3478f6025d1277c57e3d45f7926dcf64",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260181587,
-    "wof:lastmodified":1566589941,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jharbhar",
     "wof:parent_id":1108692359,
     "wof:placetype":"locality",

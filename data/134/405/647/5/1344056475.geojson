@@ -26,6 +26,12 @@
     "lbl:bbox":"73.51954,32.05976,73.55954,32.09976",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8932572203621: \"b529d649-5377-4820-b0c7-60e390da4efd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1178960
+        "gn:id":1178960,
+        "ovtr:id":"b529d649-5377-4820-b0c7-60e390da4efd"
     },
     "wof:country":"PK",
     "wof:geomhash":"7e1189c21d2dc915637f283d997ffaae",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344056475,
-    "wof:lastmodified":1566584606,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ganjianwala",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

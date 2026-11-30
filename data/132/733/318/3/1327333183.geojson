@@ -26,6 +26,12 @@
     "lbl:bbox":"74.99786,32.42654,75.03786,32.46654",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8671871608758: \"2248fe6c-9223-408b-9b02-21345c73f2f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11081265
+        "gn:id":11081265,
+        "ovtr:id":"2248fe6c-9223-408b-9b02-21345c73f2f8"
     },
     "wof:country":"PK",
     "wof:geomhash":"0597082cbc7c559de2153a9e8fed0f64",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327333183,
-    "wof:lastmodified":1566582352,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tarapur",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

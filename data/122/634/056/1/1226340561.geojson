@@ -26,6 +26,12 @@
     "lbl:bbox":"68.61911,25.21796,68.65911,25.25796",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8058175030132: \"983959d5-55e6-448e-bde6-426f1fb977c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1359417
+        "gn:id":1359417,
+        "ovtr:id":"983959d5-55e6-448e-bde6-426f1fb977c2"
     },
     "wof:country":"PK",
     "wof:geomhash":"78c432b8ba1ae9e71a72318ce10efaf5",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226340561,
-    "wof:lastmodified":1566594406,
+    "wof:lastmodified":1796066469,
     "wof:name":"Utac Haji Allahdad Khan Talpur",
     "wof:parent_id":1108692403,
     "wof:placetype":"locality",

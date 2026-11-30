@@ -26,6 +26,12 @@
     "lbl:bbox":"74.13446,31.18265,74.17446,31.22265",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8874550669848: \"c516213e-0966-4356-ab89-bba9d4259cda\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1388632
+        "gn:id":1388632,
+        "ovtr:id":"c516213e-0966-4356-ab89-bba9d4259cda"
     },
     "wof:country":"PK",
     "wof:geomhash":"a1d52862b0aa0ad0d3ffc66408c09e63",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326753613,
-    "wof:lastmodified":1566581604,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mehmudabad",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

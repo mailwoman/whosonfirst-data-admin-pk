@@ -26,6 +26,12 @@
     "lbl:bbox":"74.28242,32.47327,74.32242,32.51327",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8202496292541: \"809c6622-cbfa-4d4c-a115-6c97df51ebb1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1166049
+        "gn:id":1166049,
+        "ovtr:id":"809c6622-cbfa-4d4c-a115-6c97df51ebb1"
     },
     "wof:country":"PK",
     "wof:geomhash":"be9582b2232c7500cafd2ebc3b2e8fc1",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326653305,
-    "wof:lastmodified":1566583003,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saranke",
     "wof:parent_id":1108692381,
     "wof:placetype":"locality",

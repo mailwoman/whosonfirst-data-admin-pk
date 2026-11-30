@@ -26,6 +26,12 @@
     "lbl:bbox":"74.12531,32.01904,74.16531,32.05904",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8896942970389: \"b6ca2972-8d2f-46fe-a4cf-54f01199790d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1413231
+        "gn:id":1413231,
+        "ovtr:id":"b6ca2972-8d2f-46fe-a4cf-54f01199790d"
     },
     "wof:country":"PK",
     "wof:geomhash":"b2a9d4a83560caaeb5fd8c24de84d5ec",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326629681,
-    "wof:lastmodified":1566582943,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghummanwala",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

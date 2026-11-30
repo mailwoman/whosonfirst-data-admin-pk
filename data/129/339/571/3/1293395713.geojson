@@ -26,6 +26,12 @@
     "lbl:bbox":"73.89761,30.58686,73.93761,30.62686",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8873600670022: \"1ff6369f-7e01-4905-bc1f-c250b6829623\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11558861
+        "gn:id":11558861,
+        "ovtr:id":"1ff6369f-7e01-4905-bc1f-c250b6829623"
     },
     "wof:country":"PK",
     "wof:geomhash":"f8a290fbf31c21702cfee8f8f5036f61",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293395713,
-    "wof:lastmodified":1566585224,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rukanpura",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"75.05518,32.23036,75.09518,32.27036",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8401744038401: \"73674e54-ff8d-4068-94e7-51d1ed0cffa5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11081379
+        "gn:id":11081379,
+        "ovtr:id":"73674e54-ff8d-4068-94e7-51d1ed0cffa5"
     },
     "wof:country":"PK",
     "wof:geomhash":"421ca3dcaf355fcc39cf4ca008a164a3",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209814851,
-    "wof:lastmodified":1566589278,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jhijowali",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

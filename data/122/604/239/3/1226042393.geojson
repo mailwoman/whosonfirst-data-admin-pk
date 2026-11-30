@@ -26,6 +26,12 @@
     "lbl:bbox":"74.58771,32.12105,74.62771,32.16105",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8508479033106: \"487a2613-ed31-49e0-8070-4e6869ec6e14\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1167391
+        "gn:id":1167391,
+        "ovtr:id":"487a2613-ed31-49e0-8070-4e6869ec6e14"
     },
     "wof:country":"PK",
     "wof:geomhash":"7566cbfad90460239534714fdb1ea5f6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226042393,
-    "wof:lastmodified":1566594497,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rajddiwali",
     "wof:parent_id":1108692381,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"62.74562,27.9971,62.78562,28.0371",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8940816665469: \"d3be8a0c-6279-4b58-8f69-5725ece46895\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1350637
+        "gn:id":1350637,
+        "ovtr:id":"d3be8a0c-6279-4b58-8f69-5725ece46895"
     },
     "wof:country":"PK",
     "wof:geomhash":"a706d4a7cbf802860bb06a81b10de27e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360197245,
-    "wof:lastmodified":1566591385,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazahsar",
     "wof:parent_id":1108692147,
     "wof:placetype":"locality",

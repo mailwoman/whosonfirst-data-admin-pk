@@ -26,6 +26,12 @@
     "lbl:bbox":"74.26815,32.70076,74.30815,32.74076",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8905877920450: \"e2208802-f093-46ba-a03c-da16a22f0c7b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1386881
+        "gn:id":1386881,
+        "ovtr:id":"e2208802-f093-46ba-a03c-da16a22f0c7b"
     },
     "wof:country":"PK",
     "wof:geomhash":"2cb52dbced5dbbf37fe9eaebfbe07a69",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260103371,
-    "wof:lastmodified":1566590117,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jasso Sarai",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

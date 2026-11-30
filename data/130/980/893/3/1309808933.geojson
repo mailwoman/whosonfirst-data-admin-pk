@@ -26,6 +26,12 @@
     "lbl:bbox":"73.16686,33.24762,73.20686,33.28762",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8364105435761: \"c39de593-942f-4c05-918e-15e0087f5a93\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7089710
+        "gn:id":7089710,
+        "ovtr:id":"c39de593-942f-4c05-918e-15e0087f5a93"
     },
     "wof:country":"PK",
     "wof:geomhash":"2232dc9ae17d14a53cfd718b13110d9d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309808933,
-    "wof:lastmodified":1566591684,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohra Kanial",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

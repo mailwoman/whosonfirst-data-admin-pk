@@ -26,6 +26,12 @@
     "lbl:bbox":"73.45998,30.84064,73.49998,30.88064",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8261405826614: \"3be26077-940d-4472-a429-020d164a6dad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11543153
+        "gn:id":11543153,
+        "ovtr:id":"3be26077-940d-4472-a429-020d164a6dad"
     },
     "wof:country":"PK",
     "wof:geomhash":"37f50c9f3cccda11f8f9ef2523cf75c5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293315573,
-    "wof:lastmodified":1566585119,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Twenty-eight -Two Right A",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

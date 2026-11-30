@@ -26,6 +26,12 @@
     "lbl:bbox":"71.20407,32.08164,71.24407,32.12164",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8730148763761: \"d62ae901-9d65-4143-854f-c5e4dc334fc1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1168845
+        "gn:id":1168845,
+        "ovtr:id":"d62ae901-9d65-4143-854f-c5e4dc334fc1"
     },
     "wof:country":"PK",
     "wof:geomhash":"c7334ee21e5140f1495e32b2a37e5926",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260079799,
-    "wof:lastmodified":1566589784,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nun Dogar",
     "wof:parent_id":1108692143,
     "wof:placetype":"locality",

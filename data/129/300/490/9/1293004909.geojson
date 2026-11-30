@@ -26,6 +26,12 @@
     "lbl:bbox":"67.8047,26.85053,67.8447,26.89053",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8211968090089: \"93745b6a-0d29-4a00-9f84-beb5e13ae64c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1167698
+        "gn:id":1167698,
+        "ovtr:id":"93745b6a-0d29-4a00-9f84-beb5e13ae64c"
     },
     "wof:country":"PK",
     "wof:geomhash":"a5bdb463262967160ce1bd258335bdb2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293004909,
-    "wof:lastmodified":1566584994,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Purana Diro",
     "wof:parent_id":1108692159,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"72.38216,32.30322,72.42216,32.34322",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8180934089412: \"727e8330-42a7-42a9-ba1c-a07a98ec105e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -101,7 +107,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1174352
+        "gn:id":1174352,
+        "ovtr:id":"727e8330-42a7-42a9-ba1c-a07a98ec105e"
     },
     "wof:country":"PK",
     "wof:geomhash":"4fa812446e443812c5ba71f1a675a992",
@@ -115,7 +122,7 @@
         }
     ],
     "wof:id":1276477143,
-    "wof:lastmodified":1660238937,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khairpur",
     "wof:parent_id":1108692251,
     "wof:placetype":"locality",

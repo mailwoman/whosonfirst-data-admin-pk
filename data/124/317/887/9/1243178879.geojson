@@ -26,6 +26,12 @@
     "lbl:bbox":"71.55048,34.0646,71.59048,34.1046",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8950723851535: \"bf9a5ce2-8aed-4a1f-943d-526f4af180ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1177121
+        "gn:id":1177121,
+        "ovtr:id":"bf9a5ce2-8aed-4a1f-943d-526f4af180ad"
     },
     "wof:country":"PK",
     "wof:geomhash":"a1c307fba5ac680e90620ec4e038b6aa",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243178879,
-    "wof:lastmodified":1566592988,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hariana Payan",
     "wof:parent_id":1108692347,
     "wof:placetype":"locality",

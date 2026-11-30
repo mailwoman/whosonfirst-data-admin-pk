@@ -26,6 +26,12 @@
     "lbl:bbox":"73.29853,33.17755,73.33853,33.21755",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8521845865558: \"2285a89c-cc36-4d2b-9aa3-34dc0f07d4d7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11425403
+        "gn:id":11425403,
+        "ovtr:id":"2285a89c-cc36-4d2b-9aa3-34dc0f07d4d7"
     },
     "wof:country":"PK",
     "wof:geomhash":"0598f407739e0ad73dc703195fee8bec",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259506491,
-    "wof:lastmodified":1566593649,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Gondal",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

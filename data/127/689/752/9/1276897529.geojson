@@ -26,6 +26,12 @@
     "lbl:bbox":"73.28718,31.30086,73.32718,31.34086",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668086823956: \"92361a4d-3563-407e-8c40-26aa3197062e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1180514
+        "gn:id":1180514,
+        "ovtr:id":"92361a4d-3563-407e-8c40-26aa3197062e"
     },
     "wof:country":"PK",
     "wof:geomhash":"d1b74c9e8112ed5cea80898db17464d7",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276897529,
-    "wof:lastmodified":1566586913,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Sixty-seven Gugera Branch",
     "wof:parent_id":1108692169,
     "wof:placetype":"locality",

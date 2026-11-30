@@ -26,6 +26,12 @@
     "lbl:bbox":"74.89523,35.64832,74.93523,35.68832",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8563496388411: \"c00a640a-32fe-4b03-9933-87ad65e0d784\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7423566
+        "gn:id":7423566,
+        "ovtr:id":"c00a640a-32fe-4b03-9933-87ad65e0d784"
     },
     "wof:country":"PK",
     "wof:geomhash":"1c6428797a9b97041e7d00da148a37c4",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1276319177,
-    "wof:lastmodified":1566587976,
+    "wof:lastmodified":1796066469,
     "wof:name":"Juch",
     "wof:parent_id":1108692133,
     "wof:placetype":"locality",

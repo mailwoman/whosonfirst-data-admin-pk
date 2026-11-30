@@ -26,6 +26,12 @@
     "lbl:bbox":"71.59432,33.00403,71.63432,33.04403",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8756725053006: \"7c457a4d-c5af-4953-bd17-4f0a55dc9f69\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7070514
+        "gn:id":7070514,
+        "ovtr:id":"7c457a4d-c5af-4953-bd17-4f0a55dc9f69"
     },
     "wof:country":"PK",
     "wof:geomhash":"a3e3322fe9c1db31ad113699676fd13a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1344180275,
-    "wof:lastmodified":1566584550,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paros Khel",
     "wof:parent_id":1108692305,
     "wof:placetype":"locality",

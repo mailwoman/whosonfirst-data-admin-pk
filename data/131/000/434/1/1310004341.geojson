@@ -26,6 +26,12 @@
     "lbl:bbox":"68.1124,27.56611,68.1524,27.60611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8820415972944: \"7beacb24-54a7-4e59-a7e1-d640714378b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1357363
+        "gn:id":1357363,
+        "ovtr:id":"7beacb24-54a7-4e59-a7e1-d640714378b4"
     },
     "wof:country":"PK",
     "wof:geomhash":"78d360a9377627863d5d0fce67afa725",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310004341,
-    "wof:lastmodified":1566590434,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chakar Ali Kalhoro",
     "wof:parent_id":1108692277,
     "wof:placetype":"locality",

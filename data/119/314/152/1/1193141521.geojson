@@ -26,6 +26,12 @@
     "lbl:bbox":"67.64715,26.67086,67.68715,26.71086",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8892597902794: \"aff2cf85-44dd-40ab-ac06-bffd8569933e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1364890
+        "gn:id":1364890,
+        "ovtr:id":"aff2cf85-44dd-40ab-ac06-bffd8569933e"
     },
     "wof:country":"PK",
     "wof:geomhash":"81000ebe6b7227ef0dbba00319628da6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1193141521,
-    "wof:lastmodified":1566589598,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dinar Panhawar",
     "wof:parent_id":1108692159,
     "wof:placetype":"locality",

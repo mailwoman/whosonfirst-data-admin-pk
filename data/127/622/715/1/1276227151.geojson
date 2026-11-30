@@ -26,6 +26,12 @@
     "lbl:bbox":"72.61051,33.47676,72.65051,33.51676",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8295648204671: \"f2da0955-4a6c-4408-98e8-a35edb7b3b2e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1164135
+        "gn:id":1164135,
+        "ovtr:id":"f2da0955-4a6c-4408-98e8-a35edb7b3b2e"
     },
     "wof:country":"PK",
     "wof:geomhash":"6a9dc342a4d72d65b28bfb29c040dffa",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276227151,
-    "wof:lastmodified":1566587368,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tajabara",
     "wof:parent_id":1108692119,
     "wof:placetype":"locality",

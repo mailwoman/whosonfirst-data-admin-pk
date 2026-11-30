@@ -26,6 +26,12 @@
     "lbl:bbox":"73.64766,31.16615,73.68766,31.20615",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8785434203278: \"e4534d8c-13a6-4dd9-9ed9-9e50fa6afcfc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1419968
+        "gn:id":1419968,
+        "ovtr:id":"e4534d8c-13a6-4dd9-9ed9-9e50fa6afcfc"
     },
     "wof:country":"PK",
     "wof:geomhash":"e9720cc9669d2165d785e5d3b4294ab3",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243195415,
-    "wof:lastmodified":1566593070,
+    "wof:lastmodified":1796066469,
     "wof:name":"Waraichwala",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

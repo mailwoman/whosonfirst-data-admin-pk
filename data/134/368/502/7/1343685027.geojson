@@ -26,6 +26,12 @@
     "lbl:bbox":"74.19944,30.94232,74.23944,30.98232",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8776805353836: \"4245fbdc-88a1-4ead-843b-6aee2d8fc61d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1183017
+        "gn:id":1183017,
+        "ovtr:id":"4245fbdc-88a1-4ead-843b-6aee2d8fc61d"
     },
     "wof:country":"PK",
     "wof:geomhash":"491b07736119c5a35af595932b180214",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343685027,
-    "wof:lastmodified":1566584207,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baigpur",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

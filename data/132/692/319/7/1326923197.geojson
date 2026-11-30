@@ -26,6 +26,12 @@
     "lbl:bbox":"68.39999,27.84861,68.43999,27.88861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8483736749059: \"aca27666-4c05-4874-a41f-fc14a8dab1ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1411397
+        "gn:id":1411397,
+        "ovtr:id":"aca27666-4c05-4874-a41f-fc14a8dab1ec"
     },
     "wof:country":"PK",
     "wof:geomhash":"529a78dfe9929380b40f30e785cad81c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326923197,
-    "wof:lastmodified":1566581833,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Hafizabad",
     "wof:parent_id":1108692379,
     "wof:placetype":"locality",

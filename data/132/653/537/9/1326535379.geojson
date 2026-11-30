@@ -26,6 +26,12 @@
     "lbl:bbox":"72.73851,31.92485,72.77851,31.96485",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8075023774941: \"ade22d82-1d43-4622-95dc-5cdd9be996e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1382315
+        "gn:id":1382315,
+        "ovtr:id":"ade22d82-1d43-4622-95dc-5cdd9be996e9"
     },
     "wof:country":"PK",
     "wof:geomhash":"973a75f451784511d04fc4b822281761",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326535379,
-    "wof:lastmodified":1566583065,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak One Hundred Five South Branch",
     "wof:parent_id":1108692367,
     "wof:placetype":"locality",

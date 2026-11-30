@@ -26,6 +26,12 @@
     "lbl:bbox":"71.99014,31.53329,72.03014,31.57329",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8996256701722: \"3cbbd106-6a12-4516-bbf0-04093aa8bc9d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1372035
+        "gn:id":1372035,
+        "ovtr:id":"3cbbd106-6a12-4516-bbf0-04093aa8bc9d"
     },
     "wof:country":"PK",
     "wof:geomhash":"0812cbc7cb009bffecd4f65644ea6bf5",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310028905,
-    "wof:lastmodified":1566590961,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akirianwala",
     "wof:parent_id":1108692251,
     "wof:placetype":"locality",

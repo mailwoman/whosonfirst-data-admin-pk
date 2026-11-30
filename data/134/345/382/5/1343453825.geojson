@@ -26,6 +26,12 @@
     "lbl:bbox":"67.69392,27.86701,67.73392,27.90701",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8226487555493: \"73e06bd4-b1f2-41da-a1a0-e9e6a37f2968\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1352199
+        "gn:id":1352199,
+        "ovtr:id":"73e06bd4-b1f2-41da-a1a0-e9e6a37f2968"
     },
     "wof:country":"PK",
     "wof:geomhash":"766aeea48c3ea4a15eec45811e799658",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343453825,
-    "wof:lastmodified":1566584670,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Mir Karam Khan",
     "wof:parent_id":1108692355,
     "wof:placetype":"locality",

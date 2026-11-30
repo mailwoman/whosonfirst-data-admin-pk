@@ -26,6 +26,12 @@
     "lbl:bbox":"73.92764,32.16721,73.96764,32.20721",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8554227097162: \"cbed07c3-59e8-493c-9ae3-ca1b0ddd2a0b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1180543
+        "gn:id":1180543,
+        "ovtr:id":"cbed07c3-59e8-493c-9ae3-ca1b0ddd2a0b"
     },
     "wof:country":"PK",
     "wof:geomhash":"68588d80d0e94d5d713c48c9bef20551",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193137017,
-    "wof:lastmodified":1566589530,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dargahiwala",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

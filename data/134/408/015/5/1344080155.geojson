@@ -26,6 +26,12 @@
     "lbl:bbox":"74.90183,32.122,74.94183,32.162",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8965235771946: \"e8c9e5d0-dd5a-4cd0-bcc5-d8e085a5a33b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11466319
+        "gn:id":11466319,
+        "ovtr:id":"e8c9e5d0-dd5a-4cd0-bcc5-d8e085a5a33b"
     },
     "wof:country":"PK",
     "wof:geomhash":"dc31e8cdd2db367870bf1b11a348f00b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344080155,
-    "wof:lastmodified":1566583699,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thilla Khurd",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

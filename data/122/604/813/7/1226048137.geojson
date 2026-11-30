@@ -26,6 +26,12 @@
     "lbl:bbox":"73.91472,30.93,73.95472,30.97",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8664160411206: \"36c8ea3b-3ee2-4963-97bf-d66142a68bfd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1417423
+        "gn:id":1417423,
+        "ovtr:id":"36c8ea3b-3ee2-4963-97bf-d66142a68bfd"
     },
     "wof:country":"PK",
     "wof:geomhash":"118e6d88838e71db73e39308a4905737",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226048137,
-    "wof:lastmodified":1566594487,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saddha Hithar",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

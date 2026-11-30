@@ -26,6 +26,12 @@
     "lbl:bbox":"71.21458,32.55846,71.25458,32.59846",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8614607696688: \"d94f1441-df6d-4e05-83f7-22df6ff3455e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1365565
+        "gn:id":1365565,
+        "ovtr:id":"d94f1441-df6d-4e05-83f7-22df6ff3455e"
     },
     "wof:country":"PK",
     "wof:geomhash":"641df9c2ee3a6018cc34cc06cdef6e0c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343662861,
-    "wof:lastmodified":1566584133,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mir Alam",
     "wof:parent_id":1108692305,
     "wof:placetype":"locality",

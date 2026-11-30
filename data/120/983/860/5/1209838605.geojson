@@ -26,6 +26,12 @@
     "lbl:bbox":"75.08902,32.31146,75.12902,32.35146",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8575664755828: \"556c6c1e-cfbb-4a08-958e-af8f305da5e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11081446
+        "gn:id":11081446,
+        "ovtr:id":"556c6c1e-cfbb-4a08-958e-af8f305da5e8"
     },
     "wof:country":"PK",
     "wof:geomhash":"816372a247e62957c08b37a3516538b2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209838605,
-    "wof:lastmodified":1566588432,
+    "wof:lastmodified":1796066469,
     "wof:name":"Behlolpur Bala",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

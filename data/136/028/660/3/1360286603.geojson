@@ -26,6 +26,12 @@
     "lbl:bbox":"72.26054,34.42341,72.30054,34.46341",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8011889141878: \"1a8ffc3a-cf59-4533-9671-fb80a5da8d90\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1384766
+        "gn:id":1384766,
+        "ovtr:id":"1a8ffc3a-cf59-4533-9671-fb80a5da8d90"
     },
     "wof:country":"PK",
     "wof:geomhash":"82e85101ac67de4628882471354508dd",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360286603,
-    "wof:lastmodified":1566591325,
+    "wof:lastmodified":1796066469,
     "wof:name":"Char Banda",
     "wof:parent_id":1108692145,
     "wof:placetype":"locality",

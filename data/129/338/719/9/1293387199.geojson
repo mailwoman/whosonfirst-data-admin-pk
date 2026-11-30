@@ -26,6 +26,12 @@
     "lbl:bbox":"73.74564,34.38504,73.78564,34.42504",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8591768063749: \"9bb9919d-63aa-4136-9334-93985039bf8d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1415912
+        "gn:id":1415912,
+        "ovtr:id":"9bb9919d-63aa-4136-9334-93985039bf8d"
     },
     "wof:country":"PK",
     "wof:geomhash":"0562129a0c5ff4838bc368d610fc9ca6",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293387199,
-    "wof:lastmodified":1566584965,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chilehana",
     "wof:parent_id":1108692331,
     "wof:placetype":"locality",

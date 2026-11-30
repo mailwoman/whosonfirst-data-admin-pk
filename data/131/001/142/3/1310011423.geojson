@@ -26,6 +26,12 @@
     "lbl:bbox":"73.54005,30.49499,73.58005,30.53499",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8051638948887: \"8585140a-e472-4363-b33d-706a512abc24\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1416883
+        "gn:id":1416883,
+        "ovtr:id":"8585140a-e472-4363-b33d-706a512abc24"
     },
     "wof:country":"PK",
     "wof:geomhash":"b7bee578316dbfcad1f6f9510db06ea3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310011423,
-    "wof:lastmodified":1566590591,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fazalgarh",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

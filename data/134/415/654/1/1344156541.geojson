@@ -26,6 +26,12 @@
     "lbl:bbox":"72.68331,33.43018,72.72331,33.47018",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8228084868384: \"9df1a137-d7b5-41aa-9292-3e6651eb0767\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1341510
+        "gn:id":1341510,
+        "ovtr:id":"9df1a137-d7b5-41aa-9292-3e6651eb0767"
     },
     "wof:country":"PK",
     "wof:geomhash":"36bb7cfbd40ec9268232c93d28a1be24",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344156541,
-    "wof:lastmodified":1566583624,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Mian Lal",
     "wof:parent_id":1108692119,
     "wof:placetype":"locality",

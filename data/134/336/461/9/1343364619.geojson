@@ -26,6 +26,12 @@
     "lbl:bbox":"74.75765,31.99889,74.79765,32.03889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8160245748520: \"cf93f501-6b58-4c3a-87ef-1c0a714c42aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11466184
+        "gn:id":11466184,
+        "ovtr:id":"cf93f501-6b58-4c3a-87ef-1c0a714c42aa"
     },
     "wof:country":"PK",
     "wof:geomhash":"814ee91396e47339b067dee4e4bf2139",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343364619,
-    "wof:lastmodified":1566583337,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hajiwala",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

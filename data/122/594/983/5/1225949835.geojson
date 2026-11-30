@@ -26,6 +26,12 @@
     "lbl:bbox":"71.52624,32.53494,71.56624,32.57494",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8443834080985: \"226f0cd8-d8d7-4899-9fce-64c052faf046\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7322022
+        "gn:id":7322022,
+        "ovtr:id":"226f0cd8-d8d7-4899-9fce-64c052faf046"
     },
     "wof:country":"PK",
     "wof:geomhash":"0add3c0a909edbda186257b11aec0645",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225949835,
-    "wof:lastmodified":1566594051,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jhamra Gharbi",
     "wof:parent_id":1108692305,
     "wof:placetype":"locality",

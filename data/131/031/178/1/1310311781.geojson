@@ -26,6 +26,12 @@
     "lbl:bbox":"71.26306,33.57979,71.30306,33.61979",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8195179456496: \"c4daf20a-723b-4de9-9326-fbd4c7a41a09\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -86,7 +92,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1165163
+        "gn:id":1165163,
+        "ovtr:id":"c4daf20a-723b-4de9-9326-fbd4c7a41a09"
     },
     "wof:country":"PK",
     "wof:geomhash":"0b21a40c3fc57bf956590ef94e01bd67",
@@ -100,7 +107,7 @@
         }
     ],
     "wof:id":1310311781,
-    "wof:lastmodified":1566590488,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sherkot",
     "wof:parent_id":1108692263,
     "wof:placetype":"locality",

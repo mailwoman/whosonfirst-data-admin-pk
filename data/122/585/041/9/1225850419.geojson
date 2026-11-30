@@ -26,6 +26,12 @@
     "lbl:bbox":"73.36563,33.14266,73.40563,33.18266",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8349754662651: \"bf41f25c-01a3-43a2-a8f2-ce1ddae30ede\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1379561
+        "gn:id":1379561,
+        "ovtr:id":"bf41f25c-01a3-43a2-a8f2-ce1ddae30ede"
     },
     "wof:country":"PK",
     "wof:geomhash":"2c1114a051ee69b69340516594d888b3",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1225850419,
-    "wof:lastmodified":1566595133,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pind Mate Khan",
     "wof:parent_id":1108692227,
     "wof:placetype":"locality",

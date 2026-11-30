@@ -26,6 +26,12 @@
     "lbl:bbox":"73.85023,31.32908,73.89023,31.36908",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8103128836719: \"d1992227-1f23-43f0-ab2e-bd28c78c3c23\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1388392
+        "gn:id":1388392,
+        "ovtr:id":"d1992227-1f23-43f0-ab2e-bd28c78c3c23"
     },
     "wof:country":"PK",
     "wof:geomhash":"ec68008d2b994528a5d9c11b2b265075",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243369235,
-    "wof:lastmodified":1566591917,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaim da Kot",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

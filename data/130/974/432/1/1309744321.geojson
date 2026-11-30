@@ -26,6 +26,12 @@
     "lbl:bbox":"74.73777,32.19492,74.77777,32.23492",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8273646650561: \"77e1d934-366e-42ce-935d-385e7f392850\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11466086
+        "gn:id":11466086,
+        "ovtr:id":"77e1d934-366e-42ce-935d-385e7f392850"
     },
     "wof:country":"PK",
     "wof:geomhash":"890ddd33a70313974b18a28055f60c36",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309744321,
-    "wof:lastmodified":1566591659,
+    "wof:lastmodified":1796066469,
     "wof:name":"Narangwali",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

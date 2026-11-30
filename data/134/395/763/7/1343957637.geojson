@@ -26,6 +26,12 @@
     "lbl:bbox":"74.84373,32.11086,74.88373,32.15086",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8257168790321: \"b93e4d82-2769-49f1-9e85-8387334f27f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11466221
+        "gn:id":11466221,
+        "ovtr:id":"b93e4d82-2769-49f1-9e85-8387334f27f5"
     },
     "wof:country":"PK",
     "wof:geomhash":"4e1167072791e24d8a970bd584464892",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343957637,
-    "wof:lastmodified":1566584042,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bola Bejwa",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"72.95976,32.96444,72.99976,33.00444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8577851673603: \"c038dcaa-dbe2-473a-a28d-0e2df517ea52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7108658
+        "gn:id":7108658,
+        "ovtr:id":"c038dcaa-dbe2-473a-a28d-0e2df517ea52"
     },
     "wof:country":"PK",
     "wof:geomhash":"7922da1d41b75bcd991484091700fcfc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243171651,
-    "wof:lastmodified":1566593014,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Iqbalabad",
     "wof:parent_id":1108692149,
     "wof:placetype":"locality",

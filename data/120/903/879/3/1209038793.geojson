@@ -26,6 +26,12 @@
     "lbl:bbox":"74.585,32.50519,74.625,32.54519",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8262319270279: \"dde7b148-bfdc-4e65-afd7-17736cfd0538\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1180694
+        "gn:id":1180694,
+        "ovtr:id":"dde7b148-bfdc-4e65-afd7-17736cfd0538"
     },
     "wof:country":"PK",
     "wof:geomhash":"d45037ba8cde307117c0ff4cbfce4efd",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209038793,
-    "wof:lastmodified":1566588886,
+    "wof:lastmodified":1796066469,
     "wof:name":"Daluwali",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

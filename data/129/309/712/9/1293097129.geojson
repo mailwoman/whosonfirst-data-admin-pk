@@ -26,6 +26,12 @@
     "lbl:bbox":"68.59757,25.49985,68.63757,25.53985",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8923551703972: \"4750dc3d-ac7e-4264-96cb-858f3259a811\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1169246
+        "gn:id":1169246,
+        "ovtr:id":"4750dc3d-ac7e-4264-96cb-858f3259a811"
     },
     "wof:country":"PK",
     "wof:geomhash":"498cb871852d6758305a8f99163a9112",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293097129,
-    "wof:lastmodified":1566585081,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nasarpur",
     "wof:parent_id":1108692303,
     "wof:placetype":"locality",

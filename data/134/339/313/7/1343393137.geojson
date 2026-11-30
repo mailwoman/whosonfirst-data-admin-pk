@@ -26,6 +26,12 @@
     "lbl:bbox":"73.63473,30.57124,73.67473,30.61124",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8773842633798: \"28080a12-a62c-43dc-81f5-0f54547dac8b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1416924
+        "gn:id":1416924,
+        "ovtr:id":"28080a12-a62c-43dc-81f5-0f54547dac8b"
     },
     "wof:country":"PK",
     "wof:geomhash":"9739bcd7c9f446e482c8fb0aad4cc977",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343393137,
-    "wof:lastmodified":1566583453,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bahawal Das",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

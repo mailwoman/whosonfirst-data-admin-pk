@@ -26,6 +26,12 @@
     "lbl:bbox":"73.62615,32.45471,73.66615,32.49471",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8769921592648: \"9039cb26-69c3-49b1-b9e9-c503d461ae5a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,6 +50,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1172914,
+        "ovtr:id":"9039cb26-69c3-49b1-b9e9-c503d461ae5a",
         "wk:page":"Kot_Rahim_Shah"
     },
     "wof:country":"PK",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243577303,
-    "wof:lastmodified":1566592562,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kot Rahm Shah",
     "wof:parent_id":1108692293,
     "wof:placetype":"locality",

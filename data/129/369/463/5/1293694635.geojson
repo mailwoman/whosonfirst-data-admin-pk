@@ -26,6 +26,12 @@
     "lbl:bbox":"66.73,24.93,66.77,24.97",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8792831574459: \"efc8af5c-98e0-4215-8d4f-439ce96f5bfe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1177982
+        "gn:id":1177982,
+        "ovtr:id":"efc8af5c-98e0-4215-8d4f-439ce96f5bfe"
     },
     "wof:country":"PK",
     "wof:geomhash":"7df5d156f87fddbd0be8249956eaabdb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293694635,
-    "wof:lastmodified":1566585812,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Haji Shah Beg",
     "wof:parent_id":1108692233,
     "wof:placetype":"locality",

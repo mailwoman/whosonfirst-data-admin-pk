@@ -26,6 +26,12 @@
     "lbl:bbox":"71.98533,34.26858,72.02533,34.30858",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036406994649: \"cd5b462a-8de8-4488-b41b-07f02c21aa69\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1167937
+        "gn:id":1167937,
+        "ovtr:id":"cd5b462a-8de8-4488-b41b-07f02c21aa69"
     },
     "wof:country":"PK",
     "wof:geomhash":"cff1d415548dc1a5e5d994c8a09dacb8",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1193143917,
-    "wof:lastmodified":1566589576,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pirabad",
     "wof:parent_id":1108692299,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"71.00239,32.16512,71.04239,32.20512",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8270242309606: \"9781dc03-1396-4352-95e0-f3af5d37b23e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1365767
+        "gn:id":1365767,
+        "ovtr:id":"9781dc03-1396-4352-95e0-f3af5d37b23e"
     },
     "wof:country":"PK",
     "wof:geomhash":"e822074c9a8bcb1b655b18711cd6f429",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326530665,
-    "wof:lastmodified":1566583085,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chohanwala Khu",
     "wof:parent_id":1108692165,
     "wof:placetype":"locality",

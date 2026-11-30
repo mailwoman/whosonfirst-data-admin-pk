@@ -26,6 +26,12 @@
     "lbl:bbox":"70.39971,25.53664,70.43971,25.57664",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8657032474672: \"cdd72b81-c992-48c1-8853-4c1fadbc56a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11039297
+        "gn:id":11039297,
+        "ovtr:id":"cdd72b81-c992-48c1-8853-4c1fadbc56a0"
     },
     "wof:country":"PK",
     "wof:geomhash":"dd198fcc46ca6a777b5beb9e15e62eee",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293492091,
-    "wof:lastmodified":1566585470,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pirano jo Par",
     "wof:parent_id":1108692409,
     "wof:placetype":"locality",

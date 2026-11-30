@@ -26,6 +26,12 @@
     "lbl:bbox":"73.18653,33.13835,73.22653,33.17835",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8284074082383: \"a2ed4615-ae76-4b43-a945-13959a158e13\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1176830
+        "gn:id":1176830,
+        "ovtr:id":"a2ed4615-ae76-4b43-a945-13959a158e13"
     },
     "wof:country":"PK",
     "wof:geomhash":"772c34df54ceeb3bb09d4cca4c737aa5",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293389669,
-    "wof:lastmodified":1566584948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Husang",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

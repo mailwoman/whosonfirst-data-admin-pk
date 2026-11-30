@@ -26,6 +26,12 @@
     "lbl:bbox":"75.15774,32.37209,75.19774,32.41209",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8219761093087: \"5dca5db1-e608-4851-bb3f-dea791aa0a4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11081313
+        "gn:id":11081313,
+        "ovtr:id":"5dca5db1-e608-4851-bb3f-dea791aa0a4f"
     },
     "wof:country":"PK",
     "wof:geomhash":"badf89d5026e709f738a047d0e80d70d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343285017,
-    "wof:lastmodified":1566584722,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Nahra",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

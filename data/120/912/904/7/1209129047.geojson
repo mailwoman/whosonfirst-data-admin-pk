@@ -26,6 +26,12 @@
     "lbl:bbox":"73.8065,30.91152,73.8465,30.95152",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8106184723222: \"0f6b08c7-ddc1-4a83-b67f-cf8fb77b0096\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1417398
+        "gn:id":1417398,
+        "ovtr:id":"0f6b08c7-ddc1-4a83-b67f-cf8fb77b0096"
     },
     "wof:country":"PK",
     "wof:geomhash":"641b1840abd93397ff467c77a15648f5",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209129047,
-    "wof:lastmodified":1566588541,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Eight",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

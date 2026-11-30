@@ -26,6 +26,12 @@
     "lbl:bbox":"73.76215,31.83175,73.80215,31.87175",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8580122469412: \"e74be18b-eb49-480d-aed0-3a3743a4b3fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1163825
+        "gn:id":1163825,
+        "ovtr:id":"e74be18b-eb49-480d-aed0-3a3743a4b3fd"
     },
     "wof:country":"PK",
     "wof:geomhash":"853c73b43007299a49f91cc8f2d4167e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309711835,
-    "wof:lastmodified":1566591610,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tarhun Saiyedan",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"71.59997,32.42844,71.63997,32.46844",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8548938466929: \"1ae9189e-d800-493e-a9c2-b05aa0179d3d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -156,7 +162,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1181015
+        "gn:id":1181015,
+        "ovtr:id":"1ae9189e-d800-493e-a9c2-b05aa0179d3d"
     },
     "wof:country":"PK",
     "wof:geomhash":"045067d59f16b40d1883c042b5ef0c54",
@@ -170,7 +177,7 @@
         }
     ],
     "wof:id":1310606485,
-    "wof:lastmodified":1636502027,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muzaffarpur",
     "wof:parent_id":1108692305,
     "wof:placetype":"locality",

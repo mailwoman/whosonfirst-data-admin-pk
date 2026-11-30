@@ -26,6 +26,12 @@
     "lbl:bbox":"73.46348,32.79092,73.50348,32.83092",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8631107219181: \"076f9d74-054b-4ad1-9327-631fc8157ae3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1181760
+        "gn:id":1181760,
+        "ovtr:id":"076f9d74-054b-4ad1-9327-631fc8157ae3"
     },
     "wof:country":"PK",
     "wof:geomhash":"8817f055b0cb106861984598819194f6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310204543,
-    "wof:lastmodified":1566590666,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Muhammda",
     "wof:parent_id":1108692227,
     "wof:placetype":"locality",

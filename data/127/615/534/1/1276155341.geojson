@@ -26,6 +26,12 @@
     "lbl:bbox":"74.30506,32.69444,74.34506,32.73444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8397315751062: \"ccbcc67f-1668-4a62-86e3-be785da01f92\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1386877
+        "gn:id":1386877,
+        "ovtr:id":"ccbcc67f-1668-4a62-86e3-be785da01f92"
     },
     "wof:country":"PK",
     "wof:geomhash":"5b735b30e346ab4d1bc744ef29d98b27",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276155341,
-    "wof:lastmodified":1566587631,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shah Jahani",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

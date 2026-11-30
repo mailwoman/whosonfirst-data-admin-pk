@@ -26,6 +26,12 @@
     "lbl:bbox":"72.42488,32.27577,72.46488,32.31577",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8219364241857: \"56bba2f9-2ba3-459c-8197-ffdb1bf47380\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1182135
+        "gn:id":1182135,
+        "ovtr:id":"56bba2f9-2ba3-459c-8197-ffdb1bf47380"
     },
     "wof:country":"PK",
     "wof:geomhash":"e4af3f2d593cb6d1f1475dcea52c04a1",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1344262595,
-    "wof:lastmodified":1566584435,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jalalpur Jagir",
     "wof:parent_id":1108692251,
     "wof:placetype":"locality",

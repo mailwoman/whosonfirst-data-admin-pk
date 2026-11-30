@@ -26,6 +26,12 @@
     "lbl:bbox":"70.11195,32.7945,70.15195,32.8345",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8138797392458: \"d0cd38c2-c613-476b-a84c-5700f782ff49\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1340563
+        "gn:id":1340563,
+        "ovtr:id":"d0cd38c2-c613-476b-a84c-5700f782ff49"
     },
     "wof:country":"PK",
     "wof:geomhash":"eb4d3220be002f7f94ef518fd24ac376",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260185757,
-    "wof:lastmodified":1566589967,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malik Khel Kalle",
     "wof:parent_id":890422345,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"73.19501,29.72562,73.23501,29.76562",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8252147997227: \"c4152c41-bb40-4daa-9252-39f041a88c31\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11086930
+        "gn:id":11086930,
+        "ovtr:id":"c4152c41-bb40-4daa-9252-39f041a88c31"
     },
     "wof:country":"PK",
     "wof:geomhash":"65baaf7b35532cc92d64e0d7dbb45fbc",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209111677,
-    "wof:lastmodified":1566589024,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haji Nathe Khan",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

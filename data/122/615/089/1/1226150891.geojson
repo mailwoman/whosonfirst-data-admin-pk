@@ -26,6 +26,12 @@
     "lbl:bbox":"67.26985,30.79479,67.30985,30.83479",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8623509449398: \"3b3dc814-4e69-4885-8de6-c331ed8e4686\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6273578
+        "gn:id":6273578,
+        "ovtr:id":"3b3dc814-4e69-4885-8de6-c331ed8e4686"
     },
     "wof:country":"PK",
     "wof:geomhash":"6d1add7eb76122bf61ffb8689b7efb73",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226150891,
-    "wof:lastmodified":1566594856,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barshor",
     "wof:parent_id":1108692349,
     "wof:placetype":"locality",

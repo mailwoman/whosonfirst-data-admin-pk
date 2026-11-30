@@ -26,6 +26,12 @@
     "lbl:bbox":"73.97884,32.44802,74.01884,32.48802",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8580566270541: \"e3076ac0-ee19-4e17-b701-75db9152b2cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1412963
+        "gn:id":1412963,
+        "ovtr:id":"e3076ac0-ee19-4e17-b701-75db9152b2cc"
     },
     "wof:country":"PK",
     "wof:geomhash":"c943e1f1133b02a8efac0baceb2807bc",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276369343,
-    "wof:lastmodified":1566587990,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kot Qutah Din",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"73.64022,32.06341,73.68022,32.10341",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8942094848388: \"4e4c0224-2fa8-41ee-8a70-09ece423eb17\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1180008
+        "gn:id":1180008,
+        "ovtr:id":"4e4c0224-2fa8-41ee-8a70-09ece423eb17"
     },
     "wof:country":"PK",
     "wof:geomhash":"9ddc44ad09fdd8e7076ae4a5ec1a45fb",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243090551,
-    "wof:lastmodified":1566591965,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhingranwali",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

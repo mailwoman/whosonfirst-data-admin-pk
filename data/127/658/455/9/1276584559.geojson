@@ -26,6 +26,12 @@
     "lbl:bbox":"73.17649,31.88417,73.21649,31.92417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8065081898611: \"c7be5e22-57f3-4044-939a-08944ef47a0b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1389103
+        "gn:id":1389103,
+        "ovtr:id":"c7be5e22-57f3-4044-939a-08944ef47a0b"
     },
     "wof:country":"PK",
     "wof:geomhash":"4e10a9767c43de80ccbe868e906d26b6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276584559,
-    "wof:lastmodified":1566587188,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thatta Sohawa",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"72.84152,30.99678,72.88152,31.03678",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8169208200207: \"abdb14b7-5654-4f76-957d-c28325a69e09\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1177679
+        "gn:id":1177679,
+        "ovtr:id":"abdb14b7-5654-4f76-957d-c28325a69e09"
     },
     "wof:country":"PK",
     "wof:geomhash":"c891931706796b8867b6110f1cbe73db",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326553329,
-    "wof:lastmodified":1566582747,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Two Hundred Seventeen Gugera Branch",
     "wof:parent_id":1108692169,
     "wof:placetype":"locality",

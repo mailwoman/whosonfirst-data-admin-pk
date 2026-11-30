@@ -26,6 +26,12 @@
     "lbl:bbox":"74.11898,32.36235,74.15898,32.40235",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8527203722994: \"74e7fb10-37f8-4c0d-840f-98c75f765ca9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1413018
+        "gn:id":1413018,
+        "ovtr:id":"74e7fb10-37f8-4c0d-840f-98c75f765ca9"
     },
     "wof:country":"PK",
     "wof:geomhash":"6afdd217685404b1a76b1d6e11dd516f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1210016145,
-    "wof:lastmodified":1566589394,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dadwali Sharif",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

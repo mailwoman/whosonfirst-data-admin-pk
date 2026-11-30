@@ -26,6 +26,12 @@
     "lbl:bbox":"73.4282,32.12833,73.4682,32.16833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8568143943539: \"48b35e61-3fc9-49d5-b533-e26662633a85\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1183673
+        "gn:id":1183673,
+        "ovtr:id":"48b35e61-3fc9-49d5-b533-e26662633a85"
     },
     "wof:country":"PK",
     "wof:geomhash":"8f5be1316065bba1f715a553c6a1a2dd",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242777323,
-    "wof:lastmodified":1566592676,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baleke Kuhna",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

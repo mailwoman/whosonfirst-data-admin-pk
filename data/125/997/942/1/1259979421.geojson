@@ -26,6 +26,12 @@
     "lbl:bbox":"74.45708,31.76235,74.49708,31.80235",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8821222012252: \"7f990832-50d1-4dc5-9278-30d648551dd2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1331328
+        "gn:id":1331328,
+        "ovtr:id":"7f990832-50d1-4dc5-9278-30d648551dd2"
     },
     "wof:country":"PK",
     "wof:geomhash":"033bba607825558358a9b2f66d7788c1",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259979421,
-    "wof:lastmodified":1566593356,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gorian Mughlan",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

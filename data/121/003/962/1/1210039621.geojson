@@ -26,6 +26,12 @@
     "lbl:bbox":"73.61309,31.39623,73.65309,31.43623",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8328193541011: \"84faae90-30d7-4821-a792-6b6cd427b8e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1419836
+        "gn:id":1419836,
+        "ovtr:id":"84faae90-30d7-4821-a792-6b6cd427b8e2"
     },
     "wof:country":"PK",
     "wof:geomhash":"d457e585f982b46918c0c1828f055ef7",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1210039621,
-    "wof:lastmodified":1566589409,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Five Hundred Sixty-three Gugera Branch",
     "wof:parent_id":1108692169,
     "wof:placetype":"locality",

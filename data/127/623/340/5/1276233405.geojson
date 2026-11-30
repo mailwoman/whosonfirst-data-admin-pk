@@ -26,6 +26,12 @@
     "lbl:bbox":"73.67666,32.4619,73.71666,32.5019",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8896800992699: \"3738d466-47f0-4c8e-ad17-c866dead85ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1165443
+        "gn:id":1165443,
+        "ovtr:id":"3738d466-47f0-4c8e-ad17-c866dead85ee"
     },
     "wof:country":"PK",
     "wof:geomhash":"2d340eb243e927739f52fcec670c3885",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276233405,
-    "wof:lastmodified":1566587541,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shaikh Alipur",
     "wof:parent_id":1108692293,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"70.60035,29.78183,70.64035,29.82183",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8685325787434: \"976d1411-b647-4d73-b01e-a4443571286e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1171185,
+        "ovtr:id":"976d1411-b647-4d73-b01e-a4443571286e",
         "wk:page":"Mana_Ahmadani"
     },
     "wof:country":"PK",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1259588783,
-    "wof:lastmodified":1566593839,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mana Ahmadani",
     "wof:parent_id":1108692359,
     "wof:placetype":"locality",

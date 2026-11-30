@@ -26,6 +26,12 @@
     "lbl:bbox":"73.67999,31.79147,73.71999,31.83147",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8877730664151: \"d17ac2ea-00c7-4a56-9b44-a79b2fd31ea2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1388981
+        "gn:id":1388981,
+        "ovtr:id":"d17ac2ea-00c7-4a56-9b44-a79b2fd31ea2"
     },
     "wof:country":"PK",
     "wof:geomhash":"a90f5ac3375f4a8133df00e530bce113",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310411231,
-    "wof:lastmodified":1566590223,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thatta Qadir Shah",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

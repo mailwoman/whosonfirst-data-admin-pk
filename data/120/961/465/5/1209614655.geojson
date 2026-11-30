@@ -26,6 +26,12 @@
     "lbl:bbox":"73.47787,31.81624,73.51787,31.85624",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8589570460128: \"beef5f25-b7cd-48b0-8038-610bfa8561ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1329803
+        "gn:id":1329803,
+        "ovtr:id":"beef5f25-b7cd-48b0-8038-610bfa8561ff"
     },
     "wof:country":"PK",
     "wof:geomhash":"0cf164c8e8a0f1c6505a393e19a7f0f2",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209614655,
-    "wof:lastmodified":1566588788,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thatta Pinana",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

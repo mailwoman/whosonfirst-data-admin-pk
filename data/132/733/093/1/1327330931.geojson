@@ -26,6 +26,12 @@
     "lbl:bbox":"73.78514,33.01381,73.82514,33.05381",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8004526551184: \"36f0f1f7-2b3e-4c36-a34e-8e0f8c67250b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1386477
+        "gn:id":1386477,
+        "ovtr:id":"36f0f1f7-2b3e-4c36-a34e-8e0f8c67250b"
     },
     "wof:country":"PK",
     "wof:geomhash":"5dd5cc7f498e3efc136883228c63ca0b",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1327330931,
-    "wof:lastmodified":1566582347,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Langa",
     "wof:parent_id":1108692309,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"68.24246,27.18208,68.28246,27.22208",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8287516024008: \"7de44069-6297-4dcd-8da8-7aaa47a781c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1170134
+        "gn:id":1170134,
+        "ovtr:id":"7de44069-6297-4dcd-8da8-7aaa47a781c8"
     },
     "wof:country":"PK",
     "wof:geomhash":"755daa255f7422cc24fd79ae7b621f3e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225849369,
-    "wof:lastmodified":1566595164,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohbatdero Sial",
     "wof:parent_id":1108692329,
     "wof:placetype":"locality",

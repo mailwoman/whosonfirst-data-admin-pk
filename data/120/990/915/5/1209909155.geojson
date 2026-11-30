@@ -26,6 +26,12 @@
     "lbl:bbox":"68.03866,27.53818,68.07866,27.57818",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8229570403349: \"4c4adaa7-d83b-42f5-9ca4-5059962b3934\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1357569
+        "gn:id":1357569,
+        "ovtr:id":"4c4adaa7-d83b-42f5-9ca4-5059962b3934"
     },
     "wof:country":"PK",
     "wof:geomhash":"40d992e45d0bdbafffe8fb9df5285635",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209909155,
-    "wof:lastmodified":1566588362,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ali Sher Metla",
     "wof:parent_id":1108692355,
     "wof:placetype":"locality",

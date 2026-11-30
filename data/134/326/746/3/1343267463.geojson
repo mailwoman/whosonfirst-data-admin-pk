@@ -26,6 +26,12 @@
     "lbl:bbox":"73.76383,30.77431,73.80383,30.81431",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204568724111: \"b60bcf1f-279e-4230-afc4-60e1ca54d5c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1177186
+        "gn:id":1177186,
+        "ovtr:id":"b60bcf1f-279e-4230-afc4-60e1ca54d5c9"
     },
     "wof:country":"PK",
     "wof:geomhash":"9c9aae1b917a4db769c775dd0573328b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343267463,
-    "wof:lastmodified":1566584779,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hans Uttarwale",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

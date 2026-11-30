@@ -27,6 +27,12 @@
     "lbl:bbox":"74.53,31.51333,74.57,31.55333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8026650442589: \"988b10d0-6435-4ab6-9a05-8605d202bad9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1171006
+        "gn:id":1171006,
+        "ovtr:id":"988b10d0-6435-4ab6-9a05-8605d202bad9"
     },
     "wof:country":"PK",
     "wof:geomhash":"3b56c6846df536f350ae0ec07547b6d0",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243005377,
-    "wof:lastmodified":1566591876,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manihala",
     "wof:parent_id":1108692273,
     "wof:placetype":"locality",

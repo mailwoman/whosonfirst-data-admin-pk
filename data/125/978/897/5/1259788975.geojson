@@ -26,6 +26,12 @@
     "lbl:bbox":"72.76565,33.46617,72.80565,33.50617",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8580771121839: \"cf112037-9adf-405d-a31d-459cb73e320e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7096693
+        "gn:id":7096693,
+        "ovtr:id":"cf112037-9adf-405d-a31d-459cb73e320e"
     },
     "wof:country":"PK",
     "wof:geomhash":"e8d5e57d996d3f08fa680e46a6509a30",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259788975,
-    "wof:lastmodified":1566593592,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Khilri",
     "wof:parent_id":1108692119,
     "wof:placetype":"locality",

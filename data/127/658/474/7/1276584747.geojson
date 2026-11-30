@@ -26,6 +26,12 @@
     "lbl:bbox":"73.74834,31.29518,73.78834,31.33518",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8351508831962: \"898bc653-f5c9-4dce-82de-365413942e13\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1388362
+        "gn:id":1388362,
+        "ovtr:id":"898bc653-f5c9-4dce-82de-365413942e13"
     },
     "wof:country":"PK",
     "wof:geomhash":"95c4b5f31fa0363a94ea26390329ed03",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276584747,
-    "wof:lastmodified":1566587195,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bonga Gillan",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

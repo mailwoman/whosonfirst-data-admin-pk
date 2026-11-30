@@ -26,6 +26,12 @@
     "lbl:bbox":"73.92737,32.61537,73.96737,32.65537",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8935906363035: \"d95bcb69-efc4-488b-9a15-8924e9ac4cf4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1181190
+        "gn:id":1181190,
+        "ovtr:id":"d95bcb69-efc4-488b-9a15-8924e9ac4cf4"
     },
     "wof:country":"PK",
     "wof:geomhash":"bca5e9f333f69d86a8ca2e25b298f741",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209420287,
-    "wof:lastmodified":1566589142,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chhokar",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

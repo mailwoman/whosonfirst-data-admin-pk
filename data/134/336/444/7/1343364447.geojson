@@ -26,6 +26,12 @@
     "lbl:bbox":"73.85378,30.33801,73.89378,30.37801",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8853061912910: \"8551f87f-12ef-48f6-814a-f8af57cdeb61\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11545040
+        "gn:id":11545040,
+        "ovtr:id":"8551f87f-12ef-48f6-814a-f8af57cdeb61"
     },
     "wof:country":"PK",
     "wof:geomhash":"14820f42029826219f355564d839034b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343364447,
-    "wof:lastmodified":1566583323,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhaini Sulaimankki",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

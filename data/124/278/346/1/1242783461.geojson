@@ -26,6 +26,12 @@
     "lbl:bbox":"72.79839,31.28778,72.83839,31.32778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8998126676826: \"de8de7c3-400c-476d-b189-e5042161c82a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1382440
+        "gn:id":1382440,
+        "ovtr:id":"de8de7c3-400c-476d-b189-e5042161c82a"
     },
     "wof:country":"PK",
     "wof:geomhash":"962eba2824ce329cd11d5d4ca3701604",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242783461,
-    "wof:lastmodified":1566592727,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Eighty-two Jhang Branch",
     "wof:parent_id":1108692413,
     "wof:placetype":"locality",

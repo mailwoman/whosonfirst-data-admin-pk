@@ -26,6 +26,12 @@
     "lbl:bbox":"74.10729,32.25376,74.14729,32.29376",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8052801673665: \"407a9a42-06c4-437c-ab19-113db2707095\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1184078
+        "gn:id":1184078,
+        "ovtr:id":"407a9a42-06c4-437c-ab19-113db2707095"
     },
     "wof:country":"PK",
     "wof:geomhash":"8070e2d0f7b4b9f8f1d600e0d2696728",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343761699,
-    "wof:lastmodified":1566583884,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baddogi Saiah",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

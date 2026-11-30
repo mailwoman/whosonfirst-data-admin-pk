@@ -26,6 +26,12 @@
     "lbl:bbox":"74.22968,32.20206,74.26968,32.24206",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8936485310488: \"cc9acda1-1acf-448c-97ca-5b4680b17f8a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7111165
+        "gn:id":7111165,
+        "ovtr:id":"cc9acda1-1acf-448c-97ca-5b4680b17f8a"
     },
     "wof:country":"PK",
     "wof:geomhash":"5759cf9abe1e224491146801c4d7a83f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226465589,
-    "wof:lastmodified":1566594863,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kotli Adu",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

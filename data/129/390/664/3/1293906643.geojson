@@ -26,6 +26,12 @@
     "lbl:bbox":"74.50184,32.06902,74.54184,32.10902",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8638748994688: \"33115560-088b-4653-a8da-47ab01053fbf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1181719
+        "gn:id":1181719,
+        "ovtr:id":"33115560-088b-4653-a8da-47ab01053fbf"
     },
     "wof:country":"PK",
     "wof:geomhash":"8bbb46ce7d8acc1b44d4a3d9fc8c16dc",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293906643,
-    "wof:lastmodified":1566585276,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ogo Chak",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

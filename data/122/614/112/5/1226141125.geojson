@@ -26,6 +26,12 @@
     "lbl:bbox":"67.94231,27.51614,67.98231,27.55614",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8200240510669: \"a5856205-ffd2-4892-b757-98c13935d34d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1178770
+        "gn:id":1178770,
+        "ovtr:id":"a5856205-ffd2-4892-b757-98c13935d34d"
     },
     "wof:country":"PK",
     "wof:geomhash":"366623428e4948310e9791a7b85a0967",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226141125,
-    "wof:lastmodified":1566594681,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghatthar",
     "wof:parent_id":1108692355,
     "wof:placetype":"locality",

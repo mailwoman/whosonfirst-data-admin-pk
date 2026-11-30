@@ -26,6 +26,12 @@
     "lbl:bbox":"73.0074,33.97783,73.0474,34.01783",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8172943578444: \"d8ee3824-a3e5-42d6-8015-57f51eb2d9b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7075620
+        "gn:id":7075620,
+        "ovtr:id":"d8ee3824-a3e5-42d6-8015-57f51eb2d9b7"
     },
     "wof:country":"PK",
     "wof:geomhash":"0b19326dfe3e5870a2cc325682980379",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360185465,
-    "wof:lastmodified":1566591267,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bihari Bandi",
     "wof:parent_id":1108692205,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"73.22134,33.31778,73.26134,33.35778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8583876528285: \"a7b10c8f-97c1-47ca-b8ab-ab4bd4c297b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11424925
+        "gn:id":11424925,
+        "ovtr:id":"a7b10c8f-97c1-47ca-b8ab-ab4bd4c297b1"
     },
     "wof:country":"PK",
     "wof:geomhash":"488b3541cc89f133c8d97634cd885a6a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310210489,
-    "wof:lastmodified":1566590805,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Bahawal",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

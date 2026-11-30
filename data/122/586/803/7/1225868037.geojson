@@ -26,6 +26,12 @@
     "lbl:bbox":"73.67808,32.22909,73.71808,32.26909",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8678449266998: \"420666b3-6b1c-4483-b4d0-be31596bd61a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1164435
+        "gn:id":1164435,
+        "ovtr:id":"420666b3-6b1c-4483-b4d0-be31596bd61a"
     },
     "wof:country":"PK",
     "wof:geomhash":"d33f924c2d598d7886564c86dc93038b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1225868037,
-    "wof:lastmodified":1566594575,
+    "wof:lastmodified":1796066469,
     "wof:name":"Soianwala",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

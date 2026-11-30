@@ -26,6 +26,12 @@
     "lbl:bbox":"74.05569,32.12446,74.09569,32.16446",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8948143706896: \"e78e4f3a-b832-4295-9c93-a4b789b99798\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11453422
+        "gn:id":11453422,
+        "ovtr:id":"e78e4f3a-b832-4295-9c93-a4b789b99798"
     },
     "wof:country":"PK",
     "wof:geomhash":"75bc2dfc2ce99d158e41d4f830dc2cb3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260103359,
-    "wof:lastmodified":1566590127,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alipur Araian",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

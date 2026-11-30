@@ -17,6 +17,12 @@
     "lbl:longitude":72.804246,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8625803891236: \"c6535228-f2a7-4cfe-9b5b-3f191b8c33b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":9.0,
@@ -79,6 +85,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1171198,
+        "ovtr:id":"c6535228-f2a7-4cfe-9b5b-3f191b8c33b8",
         "qs_pg:id":130747,
         "wd:id":"Q6745993"
     },
@@ -95,7 +102,7 @@
         }
     ],
     "wof:id":1125937531,
-    "wof:lastmodified":1690854280,
+    "wof:lastmodified":1796066469,
     "wof:name":"M\u0101mu K\u0101njan",
     "wof:parent_id":1108692169,
     "wof:placetype":"locality",

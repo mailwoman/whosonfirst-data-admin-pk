@@ -26,6 +26,12 @@
     "lbl:bbox":"73.90494,32.27505,73.94494,32.31505",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8630384929291: \"9b142cef-dd65-477f-8c99-87c5ae05b138\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1175933
+        "gn:id":1175933,
+        "ovtr:id":"9b142cef-dd65-477f-8c99-87c5ae05b138"
     },
     "wof:country":"PK",
     "wof:geomhash":"fd7ad3671de4ae6172924cb8d356faa6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293906811,
-    "wof:lastmodified":1566585258,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jhamwala",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"75.05186,32.13298,75.09186,32.17298",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8220194866129: \"6561c0d2-7bfb-47e5-b11e-fa5b7ac0da6c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1163287
+        "gn:id":1163287,
+        "ovtr:id":"6561c0d2-7bfb-47e5-b11e-fa5b7ac0da6c"
     },
     "wof:country":"PK",
     "wof:geomhash":"66e98e2a2e372ce2d3a0892af7f39eec",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310310409,
-    "wof:lastmodified":1566590460,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tittarpur",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

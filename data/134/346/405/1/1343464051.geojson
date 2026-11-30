@@ -26,6 +26,12 @@
     "lbl:bbox":"74.18299,32.56563,74.22299,32.60563",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8897800827273: \"4978aa9d-3689-451c-a17e-2e3a769d8d52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1412881
+        "gn:id":1412881,
+        "ovtr:id":"4978aa9d-3689-451c-a17e-2e3a769d8d52"
     },
     "wof:country":"PK",
     "wof:geomhash":"7a89d581cd816f46064f865c0e98d2bc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343464051,
-    "wof:lastmodified":1566583768,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nasowali",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"74.1972,32.26657,74.2372,32.30657",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8075817311238: \"55000567-f55b-4efd-813d-49da68f1435b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1413088
+        "gn:id":1413088,
+        "ovtr:id":"55000567-f55b-4efd-813d-49da68f1435b"
     },
     "wof:country":"PK",
     "wof:geomhash":"b060bc86db31ae0dcabc5a82918c8c7e",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209514829,
-    "wof:lastmodified":1566588936,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thatta Dad",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

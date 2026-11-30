@@ -26,6 +26,12 @@
     "lbl:bbox":"67.83575,27.25696,67.87575,27.29696",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8469127930624: \"67848b16-5a46-459a-ae80-e949cd1429a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11117734
+        "gn:id":11117734,
+        "ovtr:id":"67848b16-5a46-459a-ae80-e949cd1429a2"
     },
     "wof:country":"PK",
     "wof:geomhash":"b5a9df655154f31d826de21df6819721",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209110383,
-    "wof:lastmodified":1566589035,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dur Muhammad Sehal",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

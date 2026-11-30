@@ -26,6 +26,12 @@
     "lbl:bbox":"74.22146,31.32765,74.26146,31.36765",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8397246118823: \"91b94b42-7314-4645-84c3-25267d15abce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11509878
+        "gn:id":11509878,
+        "ovtr:id":"91b94b42-7314-4645-84c3-25267d15abce"
     },
     "wof:country":"PK",
     "wof:geomhash":"199780d8af4af12385ad7d1d72885a4b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209913711,
-    "wof:lastmodified":1566588200,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kot Nur Muhammad",
     "wof:parent_id":1108692273,
     "wof:placetype":"locality",

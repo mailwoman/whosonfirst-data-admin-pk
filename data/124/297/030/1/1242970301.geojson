@@ -26,6 +26,12 @@
     "lbl:bbox":"73.4099,31.55668,73.4499,31.59668",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8600552881846: \"ae9219f1-0eb2-4c61-a15b-20c83db89ed1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1389369
+        "gn:id":1389369,
+        "ovtr:id":"ae9219f1-0eb2-4c61-a15b-20c83db89ed1"
     },
     "wof:country":"PK",
     "wof:geomhash":"e236cfaeee1faff762a36e9ab5775752",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242970301,
-    "wof:lastmodified":1566592815,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Fifty-one Rakh Branch",
     "wof:parent_id":1108692169,
     "wof:placetype":"locality",

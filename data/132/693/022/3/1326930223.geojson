@@ -26,6 +26,12 @@
     "lbl:bbox":"73.09605,33.50387,73.13605,33.54387",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8400959725305: \"7ac8b66f-9041-4fc7-8dd2-a3858973108f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":0,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11449820
+        "gn:id":11449820,
+        "ovtr:id":"7ac8b66f-9041-4fc7-8dd2-a3858973108f"
     },
     "wof:country":"PK",
     "wof:geomhash":"0aa81301c3aa045f097f5e6e9703a6da",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1326930223,
-    "wof:lastmodified":1660245182,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohra Kalu",
     "wof:parent_id":85675741,
     "wof:placetype":"locality",

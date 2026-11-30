@@ -26,6 +26,12 @@
     "lbl:bbox":"68.37016,27.81967,68.41016,27.85967",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8659298736477: \"3319e9fe-13ee-4fd9-b721-328dfd1d7ca9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7371925
+        "gn:id":7371925,
+        "ovtr:id":"3319e9fe-13ee-4fd9-b721-328dfd1d7ca9"
     },
     "wof:country":"PK",
     "wof:geomhash":"4d708a7f1a84c60dae09903c1d597d90",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292898787,
-    "wof:lastmodified":1566585287,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Dilmurad Khuros",
     "wof:parent_id":1108692379,
     "wof:placetype":"locality",

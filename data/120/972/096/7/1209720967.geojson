@@ -26,6 +26,12 @@
     "lbl:bbox":"73.37591,32.27639,73.41591,32.31639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8007888299559: \"3898ee79-9295-4673-b1ae-bd919a44dfe6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1379968
+        "gn:id":1379968,
+        "ovtr:id":"3898ee79-9295-4673-b1ae-bd919a44dfe6"
     },
     "wof:country":"PK",
     "wof:geomhash":"ed43caa9e2beb79b6ebe343824b55365",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209720967,
-    "wof:lastmodified":1566589332,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhuni Khurd",
     "wof:parent_id":1108692293,
     "wof:placetype":"locality",

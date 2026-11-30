@@ -26,6 +26,12 @@
     "lbl:bbox":"71.6172,35.97578,71.6572,36.01578",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8259853784608: \"4233fc5e-f627-4ceb-89bb-0387789e27bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1373224
+        "gn:id":1373224,
+        "ovtr:id":"4233fc5e-f627-4ceb-89bb-0387789e27bc"
     },
     "wof:country":"PK",
     "wof:geomhash":"9cd43539642407ff6ad9b2a9d54c09b0",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343959133,
-    "wof:lastmodified":1566584070,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ucho Gol",
     "wof:parent_id":1108692157,
     "wof:placetype":"locality",

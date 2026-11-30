@@ -26,6 +26,12 @@
     "lbl:bbox":"72.21492,34.63749,72.25492,34.67749",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8769145810404: \"c3a19a28-7fa0-4e69-994f-284d75148349\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1383765
+        "gn:id":1383765,
+        "ovtr:id":"c3a19a28-7fa0-4e69-994f-284d75148349"
     },
     "wof:country":"PK",
     "wof:geomhash":"f4524db17ee105d111ffe7dd90289882",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310305711,
-    "wof:lastmodified":1566590568,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nat Maira",
     "wof:parent_id":1108692399,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"74.11545,30.97064,74.15545,31.01064",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8928728232637: \"87b511a2-8995-494b-b5ce-5f2b94daabea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1421158
+        "gn:id":1421158,
+        "ovtr:id":"87b511a2-8995-494b-b5ce-5f2b94daabea"
     },
     "wof:country":"PK",
     "wof:geomhash":"a96212ece10ee34332fc11ae0544e6c7",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209247093,
-    "wof:lastmodified":1566588555,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balaga Singhwala",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

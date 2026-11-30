@@ -26,6 +26,12 @@
     "lbl:bbox":"67.81399,29.39262,67.85399,29.43262",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8608381507383: \"5c6817a9-e03b-4d57-bcc1-996e4f3220e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1394776
+        "gn:id":1394776,
+        "ovtr:id":"5c6817a9-e03b-4d57-bcc1-996e4f3220e3"
     },
     "wof:country":"PK",
     "wof:geomhash":"bdd75a0585f9427414acd4888c1178a3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360287605,
-    "wof:lastmodified":1566591339,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bagra Kulachi",
     "wof:parent_id":1108692229,
     "wof:placetype":"locality",

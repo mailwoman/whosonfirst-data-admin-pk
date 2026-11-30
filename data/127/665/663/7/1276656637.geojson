@@ -26,6 +26,12 @@
     "lbl:bbox":"72.46288,31.45999,72.50288,31.49999",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8114188011912: \"136737b2-98d2-4091-88c0-32e45da4ec94\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1174120
+        "gn:id":1174120,
+        "ovtr:id":"136737b2-98d2-4091-88c0-32e45da4ec94"
     },
     "wof:country":"PK",
     "wof:geomhash":"15bd2d1eecb312c53a400dd6d6bbdd25",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276656637,
-    "wof:lastmodified":1566587831,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khanuana",
     "wof:parent_id":1108692223,
     "wof:placetype":"locality",

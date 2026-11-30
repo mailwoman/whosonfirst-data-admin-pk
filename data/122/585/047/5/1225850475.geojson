@@ -26,6 +26,12 @@
     "lbl:bbox":"70.99737,29.87898,71.03737,29.91898",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8535857430498: \"a972f594-6081-4133-9964-a83ab14ee3ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1163360
+        "gn:id":1163360,
+        "ovtr:id":"a972f594-6081-4133-9964-a83ab14ee3ed"
     },
     "wof:country":"PK",
     "wof:geomhash":"e654896a345610d519844a706071b932",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225850475,
-    "wof:lastmodified":1566595136,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tibbi Nunari",
     "wof:parent_id":1108692321,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"71.83534,34.26406,71.87534,34.30406",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8608340114876: \"4a8aaa41-46c8-4dfb-909f-5804942c4645\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1334269
+        "gn:id":1334269,
+        "ovtr:id":"4a8aaa41-46c8-4dfb-909f-5804942c4645"
     },
     "wof:country":"PK",
     "wof:geomhash":"0722ec73a4b677cd2aa236150c0a0380",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1344058067,
-    "wof:lastmodified":1566584615,
+    "wof:lastmodified":1796066469,
     "wof:name":"Garu Shah",
     "wof:parent_id":1108692299,
     "wof:placetype":"locality",

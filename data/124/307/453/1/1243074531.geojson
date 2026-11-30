@@ -26,6 +26,12 @@
     "lbl:bbox":"71.01491,32.6473,71.05491,32.6873",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8995010147081: \"c76195aa-215d-487e-b935-eaf4a883a963\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1365599
+        "gn:id":1365599,
+        "ovtr:id":"c76195aa-215d-487e-b935-eaf4a883a963"
     },
     "wof:country":"PK",
     "wof:geomhash":"9b49a8ccc78d694fcb99301773a2c314",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243074531,
-    "wof:lastmodified":1566591820,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banda Bahawali",
     "wof:parent_id":1108692275,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"73.34798,31.80816,73.38798,31.84816",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8393806233987: \"134e1464-2f41-487e-a637-4378b52796c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7331650
+        "gn:id":7331650,
+        "ovtr:id":"134e1464-2f41-487e-a637-4378b52796c3"
     },
     "wof:country":"PK",
     "wof:geomhash":"c66b693deea2499d46ef33d86e1a62f4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243363159,
-    "wof:lastmodified":1566591916,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thatta Langar",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

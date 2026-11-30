@@ -26,6 +26,12 @@
     "lbl:bbox":"72.79449,33.70351,72.83449,33.74351",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8045709620987: \"18d2e18b-355b-4a2d-bf67-baa77b8f6740\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1338978
+        "gn:id":1338978,
+        "ovtr:id":"18d2e18b-355b-4a2d-bf67-baa77b8f6740"
     },
     "wof:country":"PK",
     "wof:geomhash":"37b0daf0443ea8cdc6289c88961b97ea",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226442035,
-    "wof:lastmodified":1566594187,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Wajjan",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

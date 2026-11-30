@@ -26,6 +26,12 @@
     "lbl:bbox":"74.1872,31.08769,74.2272,31.12769",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8360290698588: \"88c9751d-50b2-4d24-b5d9-9a361cb62a14\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1347058
+        "gn:id":1347058,
+        "ovtr:id":"88c9751d-50b2-4d24-b5d9-9a361cb62a14"
     },
     "wof:country":"PK",
     "wof:geomhash":"659e845c73db52adaae834bf83ea9711",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209838741,
-    "wof:lastmodified":1566588422,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bahmaniwala",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

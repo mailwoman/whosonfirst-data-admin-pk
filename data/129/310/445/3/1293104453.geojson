@@ -26,6 +26,12 @@
     "lbl:bbox":"71.64632,30.18704,71.68632,30.22704",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8601302850989: \"4a85b3d9-ad52-4821-8299-22b9a376b60c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1356761
+        "gn:id":1356761,
+        "ovtr:id":"4a85b3d9-ad52-4821-8299-22b9a376b60c"
     },
     "wof:country":"PK",
     "wof:geomhash":"001954979c48a58533e9d5b39d5e8385",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293104453,
-    "wof:lastmodified":1566586405,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gokalwala",
     "wof:parent_id":1108692313,
     "wof:placetype":"locality",

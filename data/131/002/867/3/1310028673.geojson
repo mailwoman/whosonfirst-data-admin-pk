@@ -26,6 +26,12 @@
     "lbl:bbox":"74.75316,32.20948,74.79316,32.24948",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8595391563672: \"b46d9308-1221-4074-9e93-9574bd05c04f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11466083
+        "gn:id":11466083,
+        "ovtr:id":"b46d9308-1221-4074-9e93-9574bd05c04f"
     },
     "wof:country":"PK",
     "wof:geomhash":"533960290b5b9e03adda01c927414486",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310028673,
-    "wof:lastmodified":1566590952,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khemonwali",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

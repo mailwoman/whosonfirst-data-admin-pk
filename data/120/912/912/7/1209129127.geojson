@@ -26,6 +26,12 @@
     "lbl:bbox":"71.33301,29.8932,71.37301,29.9332",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8515424158567: \"af9d9639-f7ae-4dcd-82e7-ae1f940cc1e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1165503
+        "gn:id":1165503,
+        "ovtr:id":"af9d9639-f7ae-4dcd-82e7-ae1f940cc1e1"
     },
     "wof:country":"PK",
     "wof:geomhash":"ead6af6d177fecba90a2ca236c13a98e",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209129127,
-    "wof:lastmodified":1566588536,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shah Pur Ubbha",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

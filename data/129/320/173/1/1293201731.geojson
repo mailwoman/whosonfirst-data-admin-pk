@@ -26,6 +26,12 @@
     "lbl:bbox":"70.5369,32.99651,70.5769,33.03651",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8003855121485: \"16eab309-60f7-4361-8dab-6298ed0760a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1335769
+        "gn:id":1335769,
+        "ovtr:id":"16eab309-60f7-4361-8dab-6298ed0760a8"
     },
     "wof:country":"PK",
     "wof:geomhash":"774f1e0f123cdff967f1f7a9c86eeeff",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293201731,
-    "wof:lastmodified":1566586129,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mashar Kalle",
     "wof:parent_id":1108692137,
     "wof:placetype":"locality",

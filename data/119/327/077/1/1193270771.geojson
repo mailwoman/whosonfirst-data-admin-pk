@@ -26,6 +26,12 @@
     "lbl:bbox":"68.26617,27.75407,68.30617,27.79407",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8136780005526: \"30321d00-dbd9-40a4-a699-6a6566f497dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1181301
+        "gn:id":1181301,
+        "ovtr:id":"30321d00-dbd9-40a4-a699-6a6566f497dd"
     },
     "wof:country":"PK",
     "wof:geomhash":"9c1d2a7334db3c9d184f99df5c70f53d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193270771,
-    "wof:lastmodified":1566589684,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Chhajra",
     "wof:parent_id":1108692277,
     "wof:placetype":"locality",

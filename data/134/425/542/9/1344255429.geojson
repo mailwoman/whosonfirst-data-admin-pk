@@ -26,6 +26,12 @@
     "lbl:bbox":"67.95995,27.81519,67.99995,27.85519",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8091062078227: \"e6555d13-9405-4546-a82f-ca906bfb74ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1352317
+        "gn:id":1352317,
+        "ovtr:id":"e6555d13-9405-4546-a82f-ca906bfb74ad"
     },
     "wof:country":"PK",
     "wof:geomhash":"645218a376609b431d866c909c4b4359",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1344255429,
-    "wof:lastmodified":1566583531,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chakiani",
     "wof:parent_id":1108692355,
     "wof:placetype":"locality",

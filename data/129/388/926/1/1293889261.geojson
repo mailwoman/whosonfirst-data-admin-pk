@@ -26,6 +26,12 @@
     "lbl:bbox":"74.47129,32.36759,74.51129,32.40759",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8772408199001: \"dba89a06-d19e-4e9a-a5c7-3a480fba3b3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11457108
+        "gn:id":11457108,
+        "ovtr:id":"dba89a06-d19e-4e9a-a5c7-3a480fba3b3b"
     },
     "wof:country":"PK",
     "wof:geomhash":"117eb48e44ff227b6d826021d15829bd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293889261,
-    "wof:lastmodified":1566586554,
+    "wof:lastmodified":1796066469,
     "wof:name":"Changanwali",
     "wof:parent_id":1108692381,
     "wof:placetype":"locality",

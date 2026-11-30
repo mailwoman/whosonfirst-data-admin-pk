@@ -26,6 +26,12 @@
     "lbl:bbox":"72.67911,34.00889,72.71911,34.04889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8671366911300: \"12555590-4e42-4434-a830-e36ae15cff9f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1420478
+        "gn:id":1420478,
+        "ovtr:id":"12555590-4e42-4434-a830-e36ae15cff9f"
     },
     "wof:country":"PK",
     "wof:geomhash":"3b07a4e433a936f1fa0c06b53b37cf79",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259484339,
-    "wof:lastmodified":1566593453,
+    "wof:lastmodified":1796066469,
     "wof:name":"Umer Khana",
     "wof:parent_id":1108692205,
     "wof:placetype":"locality",

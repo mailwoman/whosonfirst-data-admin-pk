@@ -26,6 +26,12 @@
     "lbl:bbox":"74.05192,30.75215,74.09192,30.79215",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8749080968252: \"df438fe4-b33f-475b-a343-c83e22f26acc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1421204
+        "gn:id":1421204,
+        "ovtr:id":"df438fe4-b33f-475b-a343-c83e22f26acc"
     },
     "wof:country":"PK",
     "wof:geomhash":"1bcf29f8a7f310e968fc1997008d346c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243171591,
-    "wof:lastmodified":1566592977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Atari Akike",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

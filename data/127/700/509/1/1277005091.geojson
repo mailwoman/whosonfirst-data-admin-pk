@@ -26,6 +26,12 @@
     "lbl:bbox":"71.73894,29.89063,71.77894,29.93063",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8591829654350: \"28aebf51-c57f-45e0-b22c-6e93b85efd82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1167515
+        "gn:id":1167515,
+        "ovtr:id":"28aebf51-c57f-45e0-b22c-6e93b85efd82"
     },
     "wof:country":"PK",
     "wof:geomhash":"89764e788f3ca0256de5f3e6a18b847f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1277005091,
-    "wof:lastmodified":1566586711,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qutbpur",
     "wof:parent_id":1108692287,
     "wof:placetype":"locality",

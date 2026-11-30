@@ -26,6 +26,12 @@
     "lbl:bbox":"75.09393,32.34365,75.13393,32.38365",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8104480736943: \"6fceadca-1219-44bf-b600-50fcf3b716ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11081454
+        "gn:id":11081454,
+        "ovtr:id":"6fceadca-1219-44bf-b600-50fcf3b716ae"
     },
     "wof:country":"PK",
     "wof:geomhash":"750e202eec77957bb306966ec11a0d43",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242976303,
-    "wof:lastmodified":1566592841,
+    "wof:lastmodified":1796066469,
     "wof:name":"Samsival",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"73.88078,31.3098,73.92078,31.3498",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8596248900194: \"0ae23846-9360-45fd-b18d-5e4a8e6372ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1178986
+        "gn:id":1178986,
+        "ovtr:id":"0ae23846-9360-45fd-b18d-5e4a8e6372ed"
     },
     "wof:country":"PK",
     "wof:geomhash":"da8484e06629724c43c5000f154a79b0",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1209314253,
-    "wof:lastmodified":1566588051,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gangapur",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

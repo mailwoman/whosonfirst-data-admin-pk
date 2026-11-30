@@ -26,6 +26,12 @@
     "lbl:bbox":"75.06349,32.13404,75.10349,32.17404",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204952333312: \"9f3a2154-b0fc-4d67-809a-8cd9d5e6df56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1172539
+        "gn:id":1172539,
+        "ovtr:id":"9f3a2154-b0fc-4d67-809a-8cd9d5e6df56"
     },
     "wof:country":"PK",
     "wof:geomhash":"fa6ae1e822c6b9c5cb7c8f2c5e51475c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242777449,
-    "wof:lastmodified":1566592693,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kutrowal",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

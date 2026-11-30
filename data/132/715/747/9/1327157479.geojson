@@ -26,6 +26,12 @@
     "lbl:bbox":"74.06058,32.88572,74.10058,32.92572",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8509335605045: \"132469e6-d286-4768-ae72-0e1706f34b1f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1181082
+        "gn:id":1181082,
+        "ovtr:id":"132469e6-d286-4768-ae72-0e1706f34b1f"
     },
     "wof:country":"PK",
     "wof:geomhash":"574159b55690b4b22df2808e4b15c57e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327157479,
-    "wof:lastmodified":1566581996,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chiriawala Sharif",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

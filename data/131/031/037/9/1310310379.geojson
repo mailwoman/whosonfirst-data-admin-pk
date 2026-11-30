@@ -26,6 +26,12 @@
     "lbl:bbox":"73.52257,31.66243,73.56257,31.70243",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8213768065496: \"82519106-5c85-4010-9f98-6c85dcf8a8a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1163421
+        "gn:id":1163421,
+        "ovtr:id":"82519106-5c85-4010-9f98-6c85dcf8a8a8"
     },
     "wof:country":"PK",
     "wof:geomhash":"0f5d9e240ae95d8ba9c98e132ae0f317",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310310379,
-    "wof:lastmodified":1566590465,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Ten",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

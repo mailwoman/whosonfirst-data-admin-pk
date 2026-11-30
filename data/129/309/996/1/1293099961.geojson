@@ -26,6 +26,12 @@
     "lbl:bbox":"72.55704,34.29738,72.59704,34.33738",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8438397924933: \"e41bfe10-a5d9-45d6-8332-f541d2abe3f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1173603
+        "gn:id":1173603,
+        "ovtr:id":"e41bfe10-a5d9-45d6-8332-f541d2abe3f9"
     },
     "wof:country":"PK",
     "wof:geomhash":"93245dd3442bf97b76e33902acfc920e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293099961,
-    "wof:lastmodified":1566585059,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kangalai",
     "wof:parent_id":1108692145,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"72.45472,34.30305,72.49472,34.34305",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8891541525276: \"22886b22-a522-4787-87cf-90bd84546f55\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1384868
+        "gn:id":1384868,
+        "ovtr:id":"22886b22-a522-4787-87cf-90bd84546f55"
     },
     "wof:country":"PK",
     "wof:geomhash":"08b422c273244675fa8821a53b6fd540",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310006697,
-    "wof:lastmodified":1566590412,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhandi Kot",
     "wof:parent_id":1108692145,
     "wof:placetype":"locality",

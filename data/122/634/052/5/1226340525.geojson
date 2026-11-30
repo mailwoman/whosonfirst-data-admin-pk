@@ -26,6 +26,12 @@
     "lbl:bbox":"69.67498,25.32919,69.71498,25.36919",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8771569492939: \"c1fa22dc-728f-482d-8ec5-7acf7e3e7cf6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1362630
+        "gn:id":1362630,
+        "ovtr:id":"c1fa22dc-728f-482d-8ec5-7acf7e3e7cf6"
     },
     "wof:country":"PK",
     "wof:geomhash":"2fa55a3725d58bda108489fb49d6a7e9",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226340525,
-    "wof:lastmodified":1566594365,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Habji Thakur",
     "wof:parent_id":1108692417,
     "wof:placetype":"locality",

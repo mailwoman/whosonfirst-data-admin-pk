@@ -26,6 +26,12 @@
     "lbl:bbox":"73.36808,31.92136,73.40808,31.96136",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8793200631722: \"2bb6db42-8383-4960-b385-882f8ef28ad2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7331321
+        "gn:id":7331321,
+        "ovtr:id":"2bb6db42-8383-4960-b385-882f8ef28ad2"
     },
     "wof:country":"PK",
     "wof:geomhash":"5397cf752bb1e14960f612977720bff2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310210615,
-    "wof:lastmodified":1566590823,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thatta Hashmat",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"73.48243,31.10499,73.52243,31.14499",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8092760524887: \"b5de3c0a-55b5-40d4-90fa-d3e838fe8cc7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1166430,
+        "ovtr:id":"b5de3c0a-55b5-40d4-90fa-d3e838fe8cc7",
         "wk:page":"Syedwala"
     },
     "wof:country":"PK",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1226265985,
-    "wof:lastmodified":1566594235,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saiyiedwala Purana",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

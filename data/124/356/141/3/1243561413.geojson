@@ -26,6 +26,12 @@
     "lbl:bbox":"71.70295,34.28525,71.74295,34.32525",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8161283884148: \"28dcef0d-61c1-4c23-aecb-15aee30d04f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10348838
+        "gn:id":10348838,
+        "ovtr:id":"28dcef0d-61c1-4c23-aecb-15aee30d04f6"
     },
     "wof:country":"PK",
     "wof:geomhash":"008a73044017924e477370e27b7360c7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243561413,
-    "wof:lastmodified":1566592625,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thaikadarano Kalle",
     "wof:parent_id":1108692151,
     "wof:placetype":"locality",

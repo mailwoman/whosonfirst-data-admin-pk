@@ -26,6 +26,12 @@
     "lbl:bbox":"72.36295,31.41427,72.40295,31.45427",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8110699854195: \"bd6ab1ff-1022-4919-9add-d3066d6534d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11464280
+        "gn:id":11464280,
+        "ovtr:id":"bd6ab1ff-1022-4919-9add-d3066d6534d6"
     },
     "wof:country":"PK",
     "wof:geomhash":"1c6fae9789e98c6bf9cd4a0517a02cab",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277005057,
-    "wof:lastmodified":1566586697,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chah Jandiwala",
     "wof:parent_id":1108692223,
     "wof:placetype":"locality",

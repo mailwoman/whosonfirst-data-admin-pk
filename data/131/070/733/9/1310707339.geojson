@@ -26,6 +26,12 @@
     "lbl:bbox":"73.98734,30.99497,74.02734,31.03497",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015730923281: \"f3913b42-3965-43ac-a2a9-accd58cc7434\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1347093
+        "gn:id":1347093,
+        "ovtr:id":"f3913b42-3965-43ac-a2a9-accd58cc7434"
     },
     "wof:country":"PK",
     "wof:geomhash":"f6337089bd5b3686013930075835e686",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310707339,
-    "wof:lastmodified":1566590274,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gurmukh Singwala",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

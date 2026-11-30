@@ -26,6 +26,12 @@
     "lbl:bbox":"73.2018,33.72747,73.2418,33.76747",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8975681124757: \"4f916a7b-e3a4-4c0c-857a-947db42d4b05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1168102
+        "gn:id":1168102,
+        "ovtr:id":"4f916a7b-e3a4-4c0c-857a-947db42d4b05"
     },
     "wof:country":"PK",
     "wof:geomhash":"2e6af5a77703e9b0212bc5686a86bba7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310585833,
-    "wof:lastmodified":1566590991,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phulgran",
     "wof:parent_id":85675741,
     "wof:placetype":"locality",

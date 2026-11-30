@@ -26,6 +26,12 @@
     "lbl:bbox":"74.38805,32.07265,74.42805,32.11265",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8048901648477: \"3768c00d-b485-4895-9af7-3f6a508ce805\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1381273
+        "gn:id":1381273,
+        "ovtr:id":"3768c00d-b485-4895-9af7-3f6a508ce805"
     },
     "wof:country":"PK",
     "wof:geomhash":"5ca1bb76abe2b7436aeffcd876e69db1",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242970367,
-    "wof:lastmodified":1566592810,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Ram Das Naya",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

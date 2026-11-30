@@ -26,6 +26,12 @@
     "lbl:bbox":"68.02871,28.02947,68.06871,28.06947",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8010337243079: \"3cd0a1a3-cf34-4e8e-a811-c649cc1fa911\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -281,7 +287,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1184621
+        "gn:id":1184621,
+        "ovtr:id":"3cd0a1a3-cf34-4e8e-a811-c649cc1fa911"
     },
     "wof:country":"PK",
     "wof:geomhash":"b9658e4ed591d5d072c9a3ad77863b99",
@@ -295,7 +302,7 @@
         }
     ],
     "wof:id":1293097115,
-    "wof:lastmodified":1660239034,
+    "wof:lastmodified":1796066469,
     "wof:name":"Allahabad",
     "wof:parent_id":1108692215,
     "wof:placetype":"locality",

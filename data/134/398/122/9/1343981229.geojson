@@ -26,6 +26,12 @@
     "lbl:bbox":"73.46609,30.73463,73.50609,30.77463",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8568329555216: \"5e43fe4d-3fe3-48ec-875e-1afaa7ef921b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1416700
+        "gn:id":1416700,
+        "ovtr:id":"5e43fe4d-3fe3-48ec-875e-1afaa7ef921b"
     },
     "wof:country":"PK",
     "wof:geomhash":"b773b2b644a435a5ae9fe3f8dbf175a9",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343981229,
-    "wof:lastmodified":1566583438,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Fourty-six -Two Left",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

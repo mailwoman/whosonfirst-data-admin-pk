@@ -26,6 +26,12 @@
     "lbl:bbox":"68.96383,24.55889,69.00383,24.59889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8476325879145: \"c360d0b5-4ec3-42cb-af98-5bc21d47619e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11376034
+        "gn:id":11376034,
+        "ovtr:id":"c360d0b5-4ec3-42cb-af98-5bc21d47619e"
     },
     "wof:country":"PK",
     "wof:geomhash":"d1d0d2d339bbf21da53af60f77b83e9a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293097161,
-    "wof:lastmodified":1566585112,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ali Murad Chandia",
     "wof:parent_id":1108692123,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"74.45427,31.82218,74.49427,31.86218",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8556637715758: \"42eae13d-da15-41af-89a5-af8d3139cbb0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1331350
+        "gn:id":1331350,
+        "ovtr:id":"42eae13d-da15-41af-89a5-af8d3139cbb0"
     },
     "wof:country":"PK",
     "wof:geomhash":"e1423e2a86ab3a5209b12d360afe0aa6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310632741,
-    "wof:lastmodified":1566590511,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mughlanwala",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

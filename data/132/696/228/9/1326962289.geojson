@@ -26,6 +26,12 @@
     "lbl:bbox":"72.88895,31.03991,72.92895,31.07991",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8522960049847: \"88fd3175-489f-4d42-8673-a0f10aa20090\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1174278
+        "gn:id":1174278,
+        "ovtr:id":"88fd3175-489f-4d42-8673-a0f10aa20090"
     },
     "wof:country":"PK",
     "wof:geomhash":"8e839c4a3dd531de2297cfda0dffedf1",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326962289,
-    "wof:lastmodified":1566582976,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak One Hundred Forty-three Gugera Branch",
     "wof:parent_id":1108692169,
     "wof:placetype":"locality",

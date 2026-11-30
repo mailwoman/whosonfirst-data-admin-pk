@@ -26,6 +26,12 @@
     "lbl:bbox":"72.12889,30.27198,72.16889,30.31198",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8291849680297: \"8f3f944b-9618-4024-8ce5-1e6edce1c380\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1382618
+        "gn:id":1382618,
+        "ovtr:id":"8f3f944b-9618-4024-8ce5-1e6edce1c380"
     },
     "wof:country":"PK",
     "wof:geomhash":"51fb3b6f5e2dbccc326bd08e19c64afd",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293521627,
-    "wof:lastmodified":1566585245,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Twenty-nine- Ten Right",
     "wof:parent_id":1108692247,
     "wof:placetype":"locality",

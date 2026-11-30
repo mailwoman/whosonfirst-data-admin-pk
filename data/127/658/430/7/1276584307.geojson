@@ -26,6 +26,12 @@
     "lbl:bbox":"72.99736,33.36446,73.03736,33.40446",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8608310230507: \"0eccee5e-0082-41ed-8ca8-1d327bc1cdae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7082423
+        "gn:id":7082423,
+        "ovtr:id":"0eccee5e-0082-41ed-8ca8-1d327bc1cdae"
     },
     "wof:country":"PK",
     "wof:geomhash":"fd6cf702eafd726f0b0cf5a0aa252fe0",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276584307,
-    "wof:lastmodified":1566587186,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gandhian",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

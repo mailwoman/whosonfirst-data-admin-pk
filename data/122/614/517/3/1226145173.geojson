@@ -26,6 +26,12 @@
     "lbl:bbox":"68.28364,28.50807,68.32364,28.54807",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8229550153439: \"706ea9cb-f2d7-47a0-b57a-5df4fcb5e9e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11146243
+        "gn:id":11146243,
+        "ovtr:id":"706ea9cb-f2d7-47a0-b57a-5df4fcb5e9e0"
     },
     "wof:country":"PK",
     "wof:geomhash":"c81903fb8732b4273eb466dde46b02fb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226145173,
-    "wof:lastmodified":1566594639,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saiyed Yusaf Shah",
     "wof:parent_id":1108692327,
     "wof:placetype":"locality",

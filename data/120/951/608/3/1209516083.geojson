@@ -26,6 +26,12 @@
     "lbl:bbox":"71.55833,34.04319,71.59833,34.08319",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8294108628137: \"31946bdf-b81d-4168-8edb-5cd1db1a75a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1448959
+        "gn:id":1448959,
+        "ovtr:id":"31946bdf-b81d-4168-8edb-5cd1db1a75a7"
     },
     "wof:country":"PK",
     "wof:geomhash":"96011da88749941ed1f0652668084114",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209516083,
-    "wof:lastmodified":1566588980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khidra Khel",
     "wof:parent_id":1108692347,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"73.37602,32.96431,73.41602,33.00431",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8207082721001: \"fd403854-6827-4cfa-b72c-d92aca7c4998\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1371104
+        "gn:id":1371104,
+        "ovtr:id":"fd403854-6827-4cfa-b72c-d92aca7c4998"
     },
     "wof:country":"PK",
     "wof:geomhash":"3b48532bf3800680477f8c9db91912c4",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276123731,
-    "wof:lastmodified":1566587625,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Mustafa",
     "wof:parent_id":1108692227,
     "wof:placetype":"locality",

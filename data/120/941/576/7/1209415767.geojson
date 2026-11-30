@@ -26,6 +26,12 @@
     "lbl:bbox":"71.55122,34.15904,71.59122,34.19904",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8175240323168: \"e38567a3-7f3a-4ca7-be7f-4f67c21fb851\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1333920
+        "gn:id":1333920,
+        "ovtr:id":"e38567a3-7f3a-4ca7-be7f-4f67c21fb851"
     },
     "wof:country":"PK",
     "wof:geomhash":"12be23a8e05a8e0b92c0f1b5a7a6bfff",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209415767,
-    "wof:lastmodified":1566588516,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mian Qala",
     "wof:parent_id":1108692151,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"73.82171,30.19854,73.86171,30.23854",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8006701833842: \"38e647e9-04a3-4e46-b31a-c0e3e8f5d2b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1164693
+        "gn:id":1164693,
+        "ovtr:id":"38e647e9-04a3-4e46-b31a-c0e3e8f5d2b1"
     },
     "wof:country":"PK",
     "wof:geomhash":"83452a0456969c3841f813a949be8dc2",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226347537,
-    "wof:lastmodified":1566594351,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sobhawala",
     "wof:parent_id":1108692127,
     "wof:placetype":"locality",

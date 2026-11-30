@@ -26,6 +26,12 @@
     "lbl:bbox":"73.13606,33.14577,73.17606,33.18577",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8322510724198: \"0d96778c-10fe-498a-b722-2d8920e3d503\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1413593
+        "gn:id":1413593,
+        "ovtr:id":"0d96778c-10fe-498a-b722-2d8920e3d503"
     },
     "wof:country":"PK",
     "wof:geomhash":"36190e6dd90d61aeab79c70d608e1302",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259783167,
-    "wof:lastmodified":1566593597,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nata Makhan",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

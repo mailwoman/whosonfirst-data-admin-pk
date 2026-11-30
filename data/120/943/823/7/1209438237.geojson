@@ -26,6 +26,12 @@
     "lbl:bbox":"74.63134,32.44831,74.67134,32.48831",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319268078147: \"402ac53b-763c-4522-97a8-f5feff0b66cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1169404
+        "gn:id":1169404,
+        "ovtr:id":"402ac53b-763c-4522-97a8-f5feff0b66cb"
     },
     "wof:country":"PK",
     "wof:geomhash":"4a079a536da230911237ab69afcd89a0",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209438237,
-    "wof:lastmodified":1566589265,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nandipur",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

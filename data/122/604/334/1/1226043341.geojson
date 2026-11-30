@@ -26,6 +26,12 @@
     "lbl:bbox":"73.0738,33.87036,73.1138,33.91036",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8934198846530: \"626a104d-93fe-478b-a24e-b6f6512f3eac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7075917
+        "gn:id":7075917,
+        "ovtr:id":"626a104d-93fe-478b-a24e-b6f6512f3eac"
     },
     "wof:country":"PK",
     "wof:geomhash":"50349cc6948396b388b9d48705091716",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226043341,
-    "wof:lastmodified":1566594474,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sari Bang Galian",
     "wof:parent_id":1108692205,
     "wof:placetype":"locality",

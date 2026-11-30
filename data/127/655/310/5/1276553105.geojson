@@ -26,6 +26,12 @@
     "lbl:bbox":"74.25852,31.71411,74.29852,31.75411",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8964249871629: \"d70fe80a-a2b2-4346-97ee-f7f5c38d34a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1331587
+        "gn:id":1331587,
+        "ovtr:id":"d70fe80a-a2b2-4346-97ee-f7f5c38d34a3"
     },
     "wof:country":"PK",
     "wof:geomhash":"844abfca985cee3a4d515afd2b2fd48b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276553105,
-    "wof:lastmodified":1566587711,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Forty-four",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"72.33655,35.01233,72.37655,35.05233",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8288235052294: \"3ae994c6-63f2-4a32-b880-cac408dfba14\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1390957
+        "gn:id":1390957,
+        "ovtr:id":"3ae994c6-63f2-4a32-b880-cac408dfba14"
     },
     "wof:country":"PK",
     "wof:geomhash":"b300a543daa26901c18411feaa708d90",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360185815,
-    "wof:lastmodified":1566591237,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jaur Bandai",
     "wof:parent_id":1108692399,
     "wof:placetype":"locality",

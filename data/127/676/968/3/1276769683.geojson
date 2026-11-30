@@ -26,6 +26,12 @@
     "lbl:bbox":"72.45915,35.05342,72.49915,35.09342",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8870970104655: \"c35a4132-192c-4f85-b5ce-722ddd512414\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7443275
+        "gn:id":7443275,
+        "ovtr:id":"c35a4132-192c-4f85-b5ce-722ddd512414"
     },
     "wof:country":"PK",
     "wof:geomhash":"a6217169fb70e2ca143384bf89d89537",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276769683,
-    "wof:lastmodified":1566587446,
+    "wof:lastmodified":1796066469,
     "wof:name":"Binarai",
     "wof:parent_id":1108692399,
     "wof:placetype":"locality",

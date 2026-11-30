@@ -26,6 +26,12 @@
     "lbl:bbox":"67.78441,26.61996,67.82441,26.65996",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8172718935734: \"75fe352c-3eda-4798-8c05-7d1606e664e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1184544
+        "gn:id":1184544,
+        "ovtr:id":"75fe352c-3eda-4798-8c05-7d1606e664e0"
     },
     "wof:country":"PK",
     "wof:geomhash":"e1475d3c1deb390ce3d43b5068a74c1f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243458913,
-    "wof:lastmodified":1566592959,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aminani",
     "wof:parent_id":1108692159,
     "wof:placetype":"locality",

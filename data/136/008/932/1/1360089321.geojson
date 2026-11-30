@@ -26,6 +26,12 @@
     "lbl:bbox":"67.66918,24.71113,67.70918,24.75113",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8399939078273: \"2c4f5262-b637-46e8-9d3d-1618519907c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1344794
+        "gn:id":1344794,
+        "ovtr:id":"2c4f5262-b637-46e8-9d3d-1618519907c3"
     },
     "wof:country":"PK",
     "wof:geomhash":"6b925f0c339b93906752564dd570c81b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360089321,
-    "wof:lastmodified":1566591161,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Ahmedabad",
     "wof:parent_id":1108692411,
     "wof:placetype":"locality",

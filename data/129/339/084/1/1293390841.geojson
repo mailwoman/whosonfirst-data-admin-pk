@@ -26,6 +26,12 @@
     "lbl:bbox":"73.21256,34.48523,73.25256,34.52523",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015496991534: \"171c8fd6-cbb2-4ed0-9c8f-ea090de17bd7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1173003
+        "gn:id":1173003,
+        "ovtr:id":"171c8fd6-cbb2-4ed0-9c8f-ea090de17bd7"
     },
     "wof:country":"PK",
     "wof:geomhash":"14628435a5ad8e32ae6ff3a16f26e42c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293390841,
-    "wof:lastmodified":1566585178,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kotli Pain",
     "wof:parent_id":1108692295,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"73.82363,30.49874,73.86363,30.53874",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8059591878043: \"7c55046c-1b4a-4f3d-9246-172d28c2539b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11544888
+        "gn:id":11544888,
+        "ovtr:id":"7c55046c-1b4a-4f3d-9246-172d28c2539b"
     },
     "wof:country":"PK",
     "wof:geomhash":"23a108bce8dcc0431f427f797825f5eb",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243553989,
-    "wof:lastmodified":1566592076,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kot Jan Muhammad",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

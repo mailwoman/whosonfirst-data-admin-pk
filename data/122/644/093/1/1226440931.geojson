@@ -26,6 +26,12 @@
     "lbl:bbox":"68.14176,27.82557,68.18176,27.86557",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8513939392140: \"88738630-c91d-4dc2-87bb-b22b8c9cc274\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1184660
+        "gn:id":1184660,
+        "ovtr:id":"88738630-c91d-4dc2-87bb-b22b8c9cc274"
     },
     "wof:country":"PK",
     "wof:geomhash":"ebc28511428e5860d8dcbbead4145af8",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226440931,
-    "wof:lastmodified":1566594221,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Ali Muhammad Sumro",
     "wof:parent_id":1108692355,
     "wof:placetype":"locality",

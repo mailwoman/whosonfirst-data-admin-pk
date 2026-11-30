@@ -26,6 +26,12 @@
     "lbl:bbox":"72.34493,33.46741,72.38493,33.50741",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8370923661825: \"84655aaf-6349-452b-bb83-ec575ce68028\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11413707
+        "gn:id":11413707,
+        "ovtr:id":"84655aaf-6349-452b-bb83-ec575ce68028"
     },
     "wof:country":"PK",
     "wof:geomhash":"ba7e659e2be4936c4e9284343d1594da",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259689587,
-    "wof:lastmodified":1566593716,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Soba Khan",
     "wof:parent_id":1108692119,
     "wof:placetype":"locality",

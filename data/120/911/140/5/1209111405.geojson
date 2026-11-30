@@ -26,6 +26,12 @@
     "lbl:bbox":"73.48622,32.19678,73.52622,32.23678",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8655863412790: \"90e8f880-7564-4bd8-a0d6-4d3d7034cabc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1173285
+        "gn:id":1173285,
+        "ovtr:id":"90e8f880-7564-4bd8-a0d6-4d3d7034cabc"
     },
     "wof:country":"PK",
     "wof:geomhash":"7d0d7508681d5860bb454680f154db98",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209111405,
-    "wof:lastmodified":1566589070,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kot Fazil",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

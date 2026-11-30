@@ -26,6 +26,12 @@
     "lbl:bbox":"74.4453,31.04931,74.4853,31.08931",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8142304019702: \"ce7ba1b1-5e18-4cb0-a1b2-c50f493bb5e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11510677
+        "gn:id":11510677,
+        "ovtr:id":"ce7ba1b1-5e18-4cb0-a1b2-c50f493bb5e7"
     },
     "wof:country":"PK",
     "wof:geomhash":"26eebb4a41f8e4f65e8016d702e0cbb6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343560499,
-    "wof:lastmodified":1566584320,
+    "wof:lastmodified":1796066469,
     "wof:name":"Theh Bahwaniwala",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

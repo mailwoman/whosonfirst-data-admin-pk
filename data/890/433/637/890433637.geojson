@@ -17,6 +17,12 @@
     "lbl:longitude":71.207091,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8398055718925: \"5eed0db3-f23a-40a9-b23f-e94f1837dadc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":10.0,
@@ -51,6 +57,7 @@
     "wof:concordances":{
         "gn:id":1179305,
         "gp:id":2210939,
+        "ovtr:id":"5eed0db3-f23a-40a9-b23f-e94f1837dadc",
         "qs_pg:id":130844
     },
     "wof:country":"PK",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":890433637,
-    "wof:lastmodified":1660241848,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Two Hundred Forty-Nine TDA",
     "wof:parent_id":1108692283,
     "wof:placetype":"locality",

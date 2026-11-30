@@ -26,6 +26,12 @@
     "lbl:bbox":"73.74218,30.77724,73.78218,30.81724",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8868911247408: \"a8dbd67e-d20c-40c5-8b29-2f8b12a06bab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11544417
+        "gn:id":11544417,
+        "ovtr:id":"a8dbd67e-d20c-40c5-8b29-2f8b12a06bab"
     },
     "wof:country":"PK",
     "wof:geomhash":"cf4d4222afd2bc45ae92a48298589193",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293783765,
-    "wof:lastmodified":1566585538,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Nineteen D",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

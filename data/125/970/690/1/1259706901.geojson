@@ -26,6 +26,12 @@
     "lbl:bbox":"73.25152,32.60977,73.29152,32.64977",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8348117413534: \"83c28b7b-8bba-4813-a3de-fd99ef63b0dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11444372
+        "gn:id":11444372,
+        "ovtr:id":"83c28b7b-8bba-4813-a3de-fd99ef63b0dc"
     },
     "wof:country":"PK",
     "wof:geomhash":"465d13c402a5caf12c5128048a3e3790",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259706901,
-    "wof:lastmodified":1566593490,
+    "wof:lastmodified":1796066469,
     "wof:name":"Burj Ahmad Khan",
     "wof:parent_id":1108692227,
     "wof:placetype":"locality",

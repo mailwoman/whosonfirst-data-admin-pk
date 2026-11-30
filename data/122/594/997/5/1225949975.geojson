@@ -26,6 +26,12 @@
     "lbl:bbox":"71.68214,32.99247,71.72214,33.03247",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8980425179033: \"d14bf7c3-eb29-4bbc-8a04-f4afcef1bbb0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7067900
+        "gn:id":7067900,
+        "ovtr:id":"d14bf7c3-eb29-4bbc-8a04-f4afcef1bbb0"
     },
     "wof:country":"PK",
     "wof:geomhash":"248b739e55972c715f0eb2d6638464cf",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225949975,
-    "wof:lastmodified":1566594032,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pir Phai",
     "wof:parent_id":1108692305,
     "wof:placetype":"locality",

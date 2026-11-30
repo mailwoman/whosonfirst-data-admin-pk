@@ -26,6 +26,12 @@
     "lbl:bbox":"71.89114,31.44263,71.93114,31.48263",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8564270534659: \"08404787-d217-4302-b02a-8ef9c7dc5525\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7409339
+        "gn:id":7409339,
+        "ovtr:id":"08404787-d217-4302-b02a-8ef9c7dc5525"
     },
     "wof:country":"PK",
     "wof:geomhash":"b85a379884d0f49db8fe365ecdb5a30b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193142649,
-    "wof:lastmodified":1566589609,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhidwalwala",
     "wof:parent_id":1108692143,
     "wof:placetype":"locality",

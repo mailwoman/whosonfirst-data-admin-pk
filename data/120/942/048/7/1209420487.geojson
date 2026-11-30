@@ -26,6 +26,12 @@
     "lbl:bbox":"73.47849,32.72108,73.51849,32.76108",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8958386050040: \"73cc2e86-70b5-431d-bfc3-56d35cf560df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1179929
+        "gn:id":1179929,
+        "ovtr:id":"73cc2e86-70b5-431d-bfc3-56d35cf560df"
     },
     "wof:country":"PK",
     "wof:geomhash":"175f7a01ef386b456deb715673a7e4ce",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209420487,
-    "wof:lastmodified":1566589122,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Shadi",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

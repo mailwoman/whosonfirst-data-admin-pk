@@ -26,6 +26,12 @@
     "lbl:bbox":"72.68546,33.4392,72.72546,33.4792",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8906795820320: \"78778dcc-115a-4aca-84b8-d1d24994645a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1341508
+        "gn:id":1341508,
+        "ovtr:id":"78778dcc-115a-4aca-84b8-d1d24994645a"
     },
     "wof:country":"PK",
     "wof:geomhash":"8877fa4fb70db84ebf9723f9997cccd8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276681789,
-    "wof:lastmodified":1566587304,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Uthian",
     "wof:parent_id":1108692119,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"75.02851,32.39486,75.06851,32.43486",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8189767478032: \"e06eab16-ce4c-41b6-96b0-bf0086ffc878\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11081279
+        "gn:id":11081279,
+        "ovtr:id":"e06eab16-ce4c-41b6-96b0-bf0086ffc878"
     },
     "wof:country":"PK",
     "wof:geomhash":"36a384f5e2731fe54f744b75a3770f33",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226651407,
-    "wof:lastmodified":1566594984,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tarakwal",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

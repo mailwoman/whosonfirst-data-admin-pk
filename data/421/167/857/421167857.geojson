@@ -14,6 +14,12 @@
     "lbl:longitude":68.856043,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8576387164024: \"2ebda4a1-ffcd-49a0-bfe2-92b29016d4b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":11.0,
@@ -60,6 +66,7 @@
     "wof:concordances":{
         "gn:id":1167342,
         "gp:id":2206315,
+        "ovtr:id":"2ebda4a1-ffcd-49a0-bfe2-92b29016d4b5",
         "qs_pg:id":461909
     },
     "wof:country":"PK",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":421167857,
-    "wof:lastmodified":1660241291,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rajo Khanani",
     "wof:parent_id":1108692123,
     "wof:placetype":"locality",

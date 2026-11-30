@@ -26,6 +26,12 @@
     "lbl:bbox":"72.09355,34.17677,72.13355,34.21677",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8372157022990: \"e5479245-c581-4d4e-8c56-8f0dfd0da760\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1169884
+        "gn:id":1169884,
+        "ovtr:id":"e5479245-c581-4d4e-8c56-8f0dfd0da760"
     },
     "wof:country":"PK",
     "wof:geomhash":"bd52cabb143748191798d2b25451a280",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259383523,
-    "wof:lastmodified":1566593164,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muhib Banda",
     "wof:parent_id":1108692299,
     "wof:placetype":"locality",

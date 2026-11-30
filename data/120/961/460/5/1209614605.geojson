@@ -26,6 +26,12 @@
     "lbl:bbox":"74.31464,31.27173,74.35464,31.31173",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8367449462192: \"3c9355a6-69b4-4075-97f8-da8ce1d5e874\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1331606
+        "gn:id":1331606,
+        "ovtr:id":"3c9355a6-69b4-4075-97f8-da8ce1d5e874"
     },
     "wof:country":"PK",
     "wof:geomhash":"6da5e51eb65478a3f066bb79c55ac174",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209614605,
-    "wof:lastmodified":1566588809,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sultanpura",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

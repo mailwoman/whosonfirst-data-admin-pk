@@ -26,6 +26,12 @@
     "lbl:bbox":"74.04294,30.96634,74.08294,31.00634",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8810211867184: \"18a23688-f371-4bc3-8592-cc21f972a88c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1421146
+        "gn:id":1421146,
+        "ovtr:id":"18a23688-f371-4bc3-8592-cc21f972a88c"
     },
     "wof:country":"PK",
     "wof:geomhash":"c13be1c39583b521c9c44fd1cac373ff",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1210016327,
-    "wof:lastmodified":1566589384,
+    "wof:lastmodified":1796066469,
     "wof:name":"Harseh Naushahra",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

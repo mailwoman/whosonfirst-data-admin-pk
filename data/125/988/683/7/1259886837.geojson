@@ -26,6 +26,12 @@
     "lbl:bbox":"72.65337,34.94635,72.69337,34.98635",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8038157076622: \"41eff358-6f83-4319-acdf-0d9befc32e7a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1421004
+        "gn:id":1421004,
+        "ovtr:id":"41eff358-6f83-4319-acdf-0d9befc32e7a"
     },
     "wof:country":"PK",
     "wof:geomhash":"692cb251a9009858f52afbb9859f22a8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259886837,
-    "wof:lastmodified":1566594011,
+    "wof:lastmodified":1796066469,
     "wof:name":"Srakhpa",
     "wof:parent_id":1108692373,
     "wof:placetype":"locality",

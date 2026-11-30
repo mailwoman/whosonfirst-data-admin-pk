@@ -26,6 +26,12 @@
     "lbl:bbox":"74.85516,32.12905,74.89516,32.16905",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8276694141803: \"4ac8239f-848b-41ac-a6a6-c125c8b3cd85\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11466233
+        "gn:id":11466233,
+        "ovtr:id":"4ac8239f-848b-41ac-a6a6-c125c8b3cd85"
     },
     "wof:country":"PK",
     "wof:geomhash":"f4d4961acb465ea507c361e5b4182bc8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293783787,
-    "wof:lastmodified":1566585543,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sagharpur",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

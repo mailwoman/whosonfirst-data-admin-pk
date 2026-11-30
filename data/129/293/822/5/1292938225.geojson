@@ -26,6 +26,12 @@
     "lbl:bbox":"73.48489,32.41537,73.52489,32.45537",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8797977473219: \"3491664b-5f3d-4786-8324-f084125c2cab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1380090
+        "gn:id":1380090,
+        "ovtr:id":"3491664b-5f3d-4786-8324-f084125c2cab"
     },
     "wof:country":"PK",
     "wof:geomhash":"1180c6a59ca4c5a1d9114d1da847d21d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292938225,
-    "wof:lastmodified":1566585309,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chhanni RahimShah",
     "wof:parent_id":1108692293,
     "wof:placetype":"locality",

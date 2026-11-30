@@ -26,6 +26,12 @@
     "lbl:bbox":"71.86308,33.96972,71.90308,34.00972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8984754708249: \"58949550-6733-4b7d-99e5-ddfafa7e5cab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1184192
+        "gn:id":1184192,
+        "ovtr:id":"58949550-6733-4b7d-99e5-ddfafa7e5cab"
     },
     "wof:country":"PK",
     "wof:geomhash":"be35b2994e90199eb27d0026014cc4cf",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209920989,
-    "wof:lastmodified":1566588828,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aza Khel Payan",
     "wof:parent_id":1108692335,
     "wof:placetype":"locality",

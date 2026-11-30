@@ -26,6 +26,12 @@
     "lbl:bbox":"74.06699,32.00783,74.10699,32.04783",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8856977749653: \"46c7399a-c865-4cf5-b22c-3a3e42d318bb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1413239
+        "gn:id":1413239,
+        "ovtr:id":"46c7399a-c865-4cf5-b22c-3a3e42d318bb"
     },
     "wof:country":"PK",
     "wof:geomhash":"4d3534491f8bc9ab0b92baeb5564d57a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243269643,
-    "wof:lastmodified":1566593081,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Purian",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"70.27449,25.6043,70.31449,25.6443",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8703304506367: \"f94f11ab-f811-49d1-b938-b731f2ea342a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11039141
+        "gn:id":11039141,
+        "ovtr:id":"f94f11ab-f811-49d1-b938-b731f2ea342a"
     },
     "wof:country":"PK",
     "wof:geomhash":"772cb9aba62e4d4f2ca53c0a5ba0e47e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309910383,
-    "wof:lastmodified":1566591411,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhojania",
     "wof:parent_id":1108692409,
     "wof:placetype":"locality",

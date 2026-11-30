@@ -26,6 +26,12 @@
     "lbl:bbox":"73.78877,31.70725,73.82877,31.74725",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8086556527678: \"cb529f89-0c59-4fcb-b569-75f16e90ad9c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1331253
+        "gn:id":1331253,
+        "ovtr:id":"cb529f89-0c59-4fcb-b569-75f16e90ad9c"
     },
     "wof:country":"PK",
     "wof:geomhash":"222b75fc2082ff5e448dac84a403c900",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343661591,
-    "wof:lastmodified":1566584112,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dera Nagan",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

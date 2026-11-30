@@ -26,6 +26,12 @@
     "lbl:bbox":"74.818,32.43402,74.858,32.47402",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8240285495501: \"212d9a17-1aee-49c4-8b68-1736859ca863\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7465679
+        "gn:id":7465679,
+        "ovtr:id":"212d9a17-1aee-49c4-8b68-1736859ca863"
     },
     "wof:country":"PK",
     "wof:geomhash":"41beddbfcf07396d59724cbf2e98460a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310500973,
-    "wof:lastmodified":1566590883,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Atma Ram",
     "wof:parent_id":1108692381,
     "wof:placetype":"locality",

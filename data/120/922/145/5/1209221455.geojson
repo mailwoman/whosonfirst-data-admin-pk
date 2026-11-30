@@ -26,6 +26,12 @@
     "lbl:bbox":"72.41756,34.52484,72.45756,34.56484",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8263253227204: \"de7c7f3f-be51-4ca4-bfae-1d2b7155ab15\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11414845
+        "gn:id":11414845,
+        "ovtr:id":"de7c7f3f-be51-4ca4-bfae-1d2b7155ab15"
     },
     "wof:country":"PK",
     "wof:geomhash":"45537d27ce85787ea9406954774c65ca",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209221455,
-    "wof:lastmodified":1566588721,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sher Khanabad",
     "wof:parent_id":1108692145,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"72.34995,33.4721,72.38995,33.5121",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8090472860200: \"55698650-e44d-4193-b3fc-17c0ae897377\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1340759
+        "gn:id":1340759,
+        "ovtr:id":"55698650-e44d-4193-b3fc-17c0ae897377"
     },
     "wof:country":"PK",
     "wof:geomhash":"1c5285770c30d1bf16fe47c31eca6e41",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310005339,
-    "wof:lastmodified":1566590402,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Mirza Khan",
     "wof:parent_id":1108692119,
     "wof:placetype":"locality",

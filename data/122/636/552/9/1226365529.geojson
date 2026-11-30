@@ -26,6 +26,12 @@
     "lbl:bbox":"73.80487,31.32314,73.84487,31.36314",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8118820520469: \"5781bbd0-2886-4a56-8b95-0c343ecd4298\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1388390
+        "gn:id":1388390,
+        "ovtr:id":"5781bbd0-2886-4a56-8b95-0c343ecd4298"
     },
     "wof:country":"PK",
     "wof:geomhash":"3cd793fe823bd1243688d8ecbb711bbb",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226365529,
-    "wof:lastmodified":1566595112,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shadi Kot",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

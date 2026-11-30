@@ -26,6 +26,12 @@
     "lbl:bbox":"72.00905,34.07736,72.04905,34.11736",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8656154774564: \"7e141411-10fe-4620-9bd1-32ce35918f42\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1172551
+        "gn:id":1172551,
+        "ovtr:id":"7e141411-10fe-4620-9bd1-32ce35918f42"
     },
     "wof:country":"PK",
     "wof:geomhash":"cac6da178510f67fd5cc794066dd0505",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309810367,
-    "wof:lastmodified":1566591745,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kutterpana",
     "wof:parent_id":1108692335,
     "wof:placetype":"locality",

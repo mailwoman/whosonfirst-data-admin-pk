@@ -26,6 +26,12 @@
     "lbl:bbox":"73.36563,35.19297,73.40563,35.23297",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8807278358830: \"e4b6b998-9665-4b4f-b02f-2ff2c39bb052\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11022438
+        "gn:id":11022438,
+        "ovtr:id":"e4b6b998-9665-4b4f-b02f-2ff2c39bb052"
     },
     "wof:country":"PK",
     "wof:geomhash":"39665ad46fddb0ac097268205b3ab656",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293687523,
-    "wof:lastmodified":1566585729,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gabarbanda",
     "wof:parent_id":1108692265,
     "wof:placetype":"locality",

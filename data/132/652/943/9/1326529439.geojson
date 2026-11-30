@@ -26,6 +26,12 @@
     "lbl:bbox":"71.94874,30.1947,71.98874,30.2347",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8960031554604: \"aad869cc-8fe7-4d64-b86b-1d7efec88aa9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1410569
+        "gn:id":1410569,
+        "ovtr:id":"aad869cc-8fe7-4d64-b86b-1d7efec88aa9"
     },
     "wof:country":"PK",
     "wof:geomhash":"b2072b57e9fff4f5f7207084e7656fef",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326529439,
-    "wof:lastmodified":1566582820,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Seventy-four -Ten Right",
     "wof:parent_id":1108692247,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"68.40667,25.38488,68.44667,25.42488",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8514975271555: \"77f35a2a-0fce-451f-8d8d-f7d815f74b75\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11371705
+        "gn:id":11371705,
+        "ovtr:id":"77f35a2a-0fce-451f-8d8d-f7d815f74b75"
     },
     "wof:country":"PK",
     "wof:geomhash":"90f9c520b799cc3932d312d87805cfc9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309904389,
-    "wof:lastmodified":1566591454,
+    "wof:lastmodified":1796066469,
     "wof:name":"Idris Detho",
     "wof:parent_id":1108692211,
     "wof:placetype":"locality",

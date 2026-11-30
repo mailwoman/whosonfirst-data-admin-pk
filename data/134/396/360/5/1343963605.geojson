@@ -26,6 +26,12 @@
     "lbl:bbox":"74.17444,32.58102,74.21444,32.62102",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8321195889717: \"8ace5b5e-934c-4fa9-880a-ea79254ff72f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1412854
+        "gn:id":1412854,
+        "ovtr:id":"8ace5b5e-934c-4fa9-880a-ea79254ff72f"
     },
     "wof:country":"PK",
     "wof:geomhash":"ab4db9df9a0d1dca2b7d224173369425",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343963605,
-    "wof:lastmodified":1566583397,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sohil Kalan",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

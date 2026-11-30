@@ -26,6 +26,12 @@
     "lbl:bbox":"74.41034,31.71032,74.45034,31.75032",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8612207912299: \"69d65a5b-a661-46ca-94ab-2c911dd3765b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1171838
+        "gn:id":1171838,
+        "ovtr:id":"69d65a5b-a661-46ca-94ab-2c911dd3765b"
     },
     "wof:country":"PK",
     "wof:geomhash":"c2554726b7b2bf04dc49c47b4cf1e992",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327356651,
-    "wof:lastmodified":1566582412,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubanwala",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

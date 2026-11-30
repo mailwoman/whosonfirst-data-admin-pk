@@ -26,6 +26,12 @@
     "lbl:bbox":"71.83259,32.65428,71.87259,32.69428",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8516511211297: \"8b2dcd04-a9b1-41bd-8e87-302089e3c0f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1333342
+        "gn:id":1333342,
+        "ovtr:id":"8b2dcd04-a9b1-41bd-8e87-302089e3c0f0"
     },
     "wof:country":"PK",
     "wof:geomhash":"3b41a173d0e898280e7f0a748ecb5780",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309711765,
-    "wof:lastmodified":1566591616,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhur Nakka",
     "wof:parent_id":1108692305,
     "wof:placetype":"locality",

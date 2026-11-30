@@ -26,6 +26,12 @@
     "lbl:bbox":"73.77907,31.52656,73.81907,31.56656",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8029284879881: \"b17c5b78-5b75-4fd5-ac3a-4af902afcf2c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1331156,
+        "ovtr:id":"b17c5b78-5b75-4fd5-ac3a-4af902afcf2c",
         "wk:page":"Kot_Chandi"
     },
     "wof:country":"PK",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1327231329,
-    "wof:lastmodified":1566582036,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kot Shah Muhammad",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

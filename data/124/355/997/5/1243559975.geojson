@@ -26,6 +26,12 @@
     "lbl:bbox":"74.36802,31.72843,74.40802,31.76843",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8756588327066: \"3246e900-e33b-4f4e-95a3-6e8440597370\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11510773
+        "gn:id":11510773,
+        "ovtr:id":"3246e900-e33b-4f4e-95a3-6e8440597370"
     },
     "wof:country":"PK",
     "wof:geomhash":"2df6a87c804bc64bb144c5a67c81480f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243559975,
-    "wof:lastmodified":1566592079,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mubarikpura Khurd",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

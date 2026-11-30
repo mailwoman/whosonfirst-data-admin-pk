@@ -26,6 +26,12 @@
     "lbl:bbox":"74.56151,32.47003,74.60151,32.51003",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8506136296338: \"f096bced-d3ac-4622-b0ec-de4e42c01fa9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1184583
+        "gn:id":1184583,
+        "ovtr:id":"f096bced-d3ac-4622-b0ec-de4e42c01fa9"
     },
     "wof:country":"PK",
     "wof:geomhash":"e5d17f3fd679f9c76bc0e6e0fe66c893",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326529479,
-    "wof:lastmodified":1566582790,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alu Chak",
     "wof:parent_id":1108692381,
     "wof:placetype":"locality",

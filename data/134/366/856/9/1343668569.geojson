@@ -26,6 +26,12 @@
     "lbl:bbox":"71.422,35.99452,71.462,36.03452",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8075909533123: \"6d34fca7-9c75-4452-801c-89f29181cc6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10997573
+        "gn:id":10997573,
+        "ovtr:id":"6d34fca7-9c75-4452-801c-89f29181cc6f"
     },
     "wof:country":"PK",
     "wof:geomhash":"4ca4df328188d55250c68df15dfcac98",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343668569,
-    "wof:lastmodified":1566584141,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uoshiyak",
     "wof:parent_id":1108692157,
     "wof:placetype":"locality",

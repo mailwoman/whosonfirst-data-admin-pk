@@ -26,6 +26,12 @@
     "lbl:bbox":"74.05668,31.43536,74.09668,31.47536",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8388304665895: \"959a0a2c-c85f-4a80-9d83-84c3e893abfe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1330707
+        "gn:id":1330707,
+        "ovtr:id":"959a0a2c-c85f-4a80-9d83-84c3e893abfe"
     },
     "wof:country":"PK",
     "wof:geomhash":"e7a0989e5bf1b50a0319aa6e596f408a",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276768459,
-    "wof:lastmodified":1566587416,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sikhanwala",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

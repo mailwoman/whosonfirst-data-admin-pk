@@ -26,6 +26,12 @@
     "lbl:bbox":"72.62176,31.15076,72.66176,31.19076",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8307953599511: \"5c334317-bea4-4e08-bb5b-fbdb0dbd7d8c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1173978
+        "gn:id":1173978,
+        "ovtr:id":"5c334317-bea4-4e08-bb5b-fbdb0dbd7d8c"
     },
     "wof:country":"PK",
     "wof:geomhash":"836832bd68fd1db23b8e668091960290",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209820669,
-    "wof:lastmodified":1566588694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Three Hundred",
     "wof:parent_id":1108692413,
     "wof:placetype":"locality",

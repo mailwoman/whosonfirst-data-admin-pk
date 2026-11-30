@@ -26,6 +26,12 @@
     "lbl:bbox":"70.50614,30.83866,70.54614,30.87866",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8882069172012: \"da0174f2-ae30-4fe9-bdee-6fc2f10b59c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1419353
+        "gn:id":1419353,
+        "ovtr:id":"da0174f2-ae30-4fe9-bdee-6fc2f10b59c1"
     },
     "wof:country":"PK",
     "wof:geomhash":"bb05e51b456f453decd12d89395565e6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293493261,
-    "wof:lastmodified":1566585486,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhognewali",
     "wof:parent_id":1108692163,
     "wof:placetype":"locality",

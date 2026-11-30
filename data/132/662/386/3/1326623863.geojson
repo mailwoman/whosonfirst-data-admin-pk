@@ -26,6 +26,12 @@
     "lbl:bbox":"74.37187,36.22901,74.41187,36.26901",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8922100362715: \"e05bc4cb-770f-4160-afa1-96139ac662e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11036979
+        "gn:id":11036979,
+        "ovtr:id":"e05bc4cb-770f-4160-afa1-96139ac662e1"
     },
     "wof:country":"PK",
     "wof:geomhash":"4abe59af15486b2a2afc82e1270d683f",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1326623863,
-    "wof:lastmodified":1660239393,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hussainabad",
     "wof:parent_id":1108692193,
     "wof:placetype":"locality",

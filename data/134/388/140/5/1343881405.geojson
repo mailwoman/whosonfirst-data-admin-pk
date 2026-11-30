@@ -26,6 +26,12 @@
     "lbl:bbox":"73.69987,32.97213,73.73987,33.01213",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8678584016247: \"bf0d2744-6a76-424b-983f-7b17577cce34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1172648
+        "gn:id":1172648,
+        "ovtr:id":"bf0d2744-6a76-424b-983f-7b17577cce34"
     },
     "wof:country":"PK",
     "wof:geomhash":"7e0921e43065aace1d4a09e94b1b52b8",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343881405,
-    "wof:lastmodified":1566584913,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuntrili",
     "wof:parent_id":1108692227,
     "wof:placetype":"locality",

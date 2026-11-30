@@ -26,6 +26,12 @@
     "lbl:bbox":"74.93412,32.18656,74.97412,32.22656",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8811414903381: \"96b82dd0-e802-4203-995a-d90ae50d1bb2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1182236
+        "gn:id":1182236,
+        "ovtr:id":"96b82dd0-e802-4203-995a-d90ae50d1bb2"
     },
     "wof:country":"PK",
     "wof:geomhash":"bafb596ba418b554975d2569c6fc7fa4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243560027,
-    "wof:lastmodified":1566592624,
+    "wof:lastmodified":1796066469,
     "wof:name":"Budha Pind",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

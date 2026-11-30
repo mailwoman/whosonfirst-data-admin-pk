@@ -26,6 +26,12 @@
     "lbl:bbox":"73.31716,31.92175,73.35716,31.96175",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8991134457600: \"a5e3bbd3-1a10-4b2a-b8a8-80f2525b7af8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7330870
+        "gn:id":7330870,
+        "ovtr:id":"a5e3bbd3-1a10-4b2a-b8a8-80f2525b7af8"
     },
     "wof:country":"PK",
     "wof:geomhash":"5d6ff3bc6746a11d11671f367ce47807",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209105485,
-    "wof:lastmodified":1566589252,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mirza Bhangsinka",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

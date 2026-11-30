@@ -26,6 +26,12 @@
     "lbl:bbox":"74.00549,31.38263,74.04549,31.42263",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8734910132898: \"f76f4cfc-a46c-4934-b27f-e843cf7f965a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1330664
+        "gn:id":1330664,
+        "ovtr:id":"f76f4cfc-a46c-4934-b27f-e843cf7f965a"
     },
     "wof:country":"PK",
     "wof:geomhash":"ba1677daa018adbda791b312198d1938",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1193021635,
-    "wof:lastmodified":1566589657,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhulle Shah",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

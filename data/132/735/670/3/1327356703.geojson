@@ -26,6 +26,12 @@
     "lbl:bbox":"73.355,31.36472,73.395,31.40472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8085037376537: \"0039baf2-1f28-4c6f-935e-52a5454ce2da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1388727
+        "gn:id":1388727,
+        "ovtr:id":"0039baf2-1f28-4c6f-935e-52a5454ce2da"
     },
     "wof:country":"PK",
     "wof:geomhash":"3c41ec24a692fac9b3f40764d5c5c348",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327356703,
-    "wof:lastmodified":1566582405,
+    "wof:lastmodified":1796066469,
     "wof:name":"Garh Lachhmi Sahai",
     "wof:parent_id":1108692169,
     "wof:placetype":"locality",

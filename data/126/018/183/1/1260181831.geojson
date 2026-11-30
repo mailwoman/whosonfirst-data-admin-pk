@@ -26,6 +26,12 @@
     "lbl:bbox":"73.95546,31.7661,73.99546,31.8061",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8781191937791: \"06823797-f3e6-4d7a-bce8-d31faff911ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1170263
+        "gn:id":1170263,
+        "ovtr:id":"06823797-f3e6-4d7a-bce8-d31faff911ec"
     },
     "wof:country":"PK",
     "wof:geomhash":"6807a56333571d06a88d00244a3016ba",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260181831,
-    "wof:lastmodified":1566590000,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mirza Virkan",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

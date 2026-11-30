@@ -26,6 +26,12 @@
     "lbl:bbox":"71.46951,34.09656,71.50951,34.13656",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8839746216838: \"edb33323-9041-4268-beed-b748ded069c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1333720
+        "gn:id":1333720,
+        "ovtr:id":"edb33323-9041-4268-beed-b748ded069c3"
     },
     "wof:country":"PK",
     "wof:geomhash":"643bebbd0273475d9a8d549846922bc9",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209215549,
-    "wof:lastmodified":1566589189,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yar Ghalji",
     "wof:parent_id":1108692347,
     "wof:placetype":"locality",

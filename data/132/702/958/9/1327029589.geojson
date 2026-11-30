@@ -26,6 +26,12 @@
     "lbl:bbox":"71.46176,32.90518,71.50176,32.94518",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8789114288493: \"b537aa15-57e8-4df0-ae48-dfaa3ee0955a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -95,7 +101,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1176366
+        "gn:id":1176366,
+        "ovtr:id":"b537aa15-57e8-4df0-ae48-dfaa3ee0955a"
     },
     "wof:country":"PK",
     "wof:geomhash":"58f0e239d3b0b9448b75f5b1288f55fd",
@@ -109,7 +116,7 @@
         }
     ],
     "wof:id":1327029589,
-    "wof:lastmodified":1660239446,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jalalpur",
     "wof:parent_id":1108692305,
     "wof:placetype":"locality",

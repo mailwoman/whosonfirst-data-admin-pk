@@ -26,6 +26,12 @@
     "lbl:bbox":"73.58322,31.86844,73.62322,31.90844",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8786238570080: \"e89f08ed-bc11-41eb-869b-b2a63deda570\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1179071
+        "gn:id":1179071,
+        "ovtr:id":"e89f08ed-bc11-41eb-869b-b2a63deda570"
     },
     "wof:country":"PK",
     "wof:geomhash":"0433ae44290480aecf185c063a75c8da",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260079877,
-    "wof:lastmodified":1566589802,
+    "wof:lastmodified":1796066469,
     "wof:name":"Galluke",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

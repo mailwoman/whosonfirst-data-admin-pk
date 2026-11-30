@@ -26,6 +26,12 @@
     "lbl:bbox":"73.23866,30.87145,73.27866,30.91145",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8608682256752: \"0f00089d-9bde-49ed-af93-c7c3f21211d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1331966
+        "gn:id":1331966,
+        "ovtr:id":"0f00089d-9bde-49ed-af93-c7c3f21211d5"
     },
     "wof:country":"PK",
     "wof:geomhash":"7d1a6f1288d93fd9e366eb5312097b9d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1277108911,
-    "wof:lastmodified":1566588016,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thatta Hussainka",
     "wof:parent_id":1108692363,
     "wof:placetype":"locality",

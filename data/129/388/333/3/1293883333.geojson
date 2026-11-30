@@ -26,6 +26,12 @@
     "lbl:bbox":"73.3451,31.93838,73.3851,31.97838",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8722846871399: \"313961ef-0f6f-480d-b1c1-89ed0797ce94\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7331006
+        "gn:id":7331006,
+        "ovtr:id":"313961ef-0f6f-480d-b1c1-89ed0797ce94"
     },
     "wof:country":"PK",
     "wof:geomhash":"9940d3a77e808d840bafd642b3c96714",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293883333,
-    "wof:lastmodified":1566586527,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ukalanwala",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

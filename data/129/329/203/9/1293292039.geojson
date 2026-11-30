@@ -26,6 +26,12 @@
     "lbl:bbox":"74.0346,31.45809,74.0746,31.49809",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8187308607067: \"bced5909-f96a-46c9-bb0a-7bd55181bde2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1330736
+        "gn:id":1330736,
+        "ovtr:id":"bced5909-f96a-46c9-bb0a-7bd55181bde2"
     },
     "wof:country":"PK",
     "wof:geomhash":"bb8a0a766147add8ae9a247b6c8ff417",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293292039,
-    "wof:lastmodified":1566586223,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mimbranwala",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

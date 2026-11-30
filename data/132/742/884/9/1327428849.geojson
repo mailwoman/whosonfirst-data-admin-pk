@@ -26,6 +26,12 @@
     "lbl:bbox":"73.49549,33.34896,73.53549,33.38896",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8519464749226: \"2cee009c-1ffc-481b-9d99-af6ca3ab08a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11047586
+        "gn:id":11047586,
+        "ovtr:id":"2cee009c-1ffc-481b-9d99-af6ca3ab08a2"
     },
     "wof:country":"PK",
     "wof:geomhash":"76827676e070e45dc4705a9903365eaa",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327428849,
-    "wof:lastmodified":1566583270,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hayal Pindra",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

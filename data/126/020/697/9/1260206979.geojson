@@ -26,6 +26,12 @@
     "lbl:bbox":"73.18431,31.7995,73.22431,31.8395",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8231322368245: \"2729d785-f08a-49b2-81ac-b0e2b1755e08\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1389056
+        "gn:id":1389056,
+        "ovtr:id":"2729d785-f08a-49b2-81ac-b0e2b1755e08"
     },
     "wof:country":"PK",
     "wof:geomhash":"7aeec02c37209e8b9bd8337f09cb31cf",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260206979,
-    "wof:lastmodified":1566589917,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghabrika",
     "wof:parent_id":1108692155,
     "wof:placetype":"locality",

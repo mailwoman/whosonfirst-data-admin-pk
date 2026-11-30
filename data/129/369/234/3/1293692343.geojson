@@ -26,6 +26,12 @@
     "lbl:bbox":"72.91049,33.33363,72.95049,33.37363",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8887303864401: \"0a1b8614-f35d-4fe4-8c24-e9b68a7f6907\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1181370
+        "gn:id":1181370,
+        "ovtr:id":"0a1b8614-f35d-4fe4-8c24-e9b68a7f6907"
     },
     "wof:country":"PK",
     "wof:geomhash":"424eb602823c8cc4321e0c1d598be3c4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293692343,
-    "wof:lastmodified":1566585818,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chauntra",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"74.40391,31.03191,74.44391,31.07191",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8212894891348: \"4813c9c5-704e-46eb-8f74-4dcad8107ddd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1331693
+        "gn:id":1331693,
+        "ovtr:id":"4813c9c5-704e-46eb-8f74-4dcad8107ddd"
     },
     "wof:country":"PK",
     "wof:geomhash":"d6c26269acf0bb2fbcb3b24d29425204",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259382379,
-    "wof:lastmodified":1566593225,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kotla Shaikh Natha",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

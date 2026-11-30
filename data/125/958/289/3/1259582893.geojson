@@ -26,6 +26,12 @@
     "lbl:bbox":"72.02959,30.85858,72.06959,30.89858",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8098043216866: \"c59459bc-b2e9-4469-8ef8-fa541e7bd0f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1177027
+        "gn:id":1177027,
+        "ovtr:id":"c59459bc-b2e9-4469-8ef8-fa541e7bd0f8"
     },
     "wof:country":"PK",
     "wof:geomhash":"5e2d5ef8f4a5eb40705641f7f889eb40",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259582893,
-    "wof:lastmodified":1566593796,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hassuana",
     "wof:parent_id":1108692223,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"74.65016,32.0946,74.69016,32.1346",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8195608128235: \"1b46066c-3952-44ff-a7be-2c2f7a7cb8fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1180426
+        "gn:id":1180426,
+        "ovtr:id":"1b46066c-3952-44ff-a7be-2c2f7a7cb8fa"
     },
     "wof:country":"PK",
     "wof:geomhash":"05a7c047569e06853df7cf8850915d3b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293098341,
-    "wof:lastmodified":1566585076,
+    "wof:lastmodified":1796066469,
     "wof:name":"Datewal",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

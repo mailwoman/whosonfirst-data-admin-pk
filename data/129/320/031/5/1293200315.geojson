@@ -26,6 +26,12 @@
     "lbl:bbox":"75.1763,32.15086,75.2163,32.19086",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8595625957960: \"095ffba4-31da-4437-bd88-608f4f98a36b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1170560
+        "gn:id":1170560,
+        "ovtr:id":"095ffba4-31da-4437-bd88-608f4f98a36b"
     },
     "wof:country":"PK",
     "wof:geomhash":"50eeda591ee57aea14b28ae742baa3b5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293200315,
-    "wof:lastmodified":1566586120,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mehripur",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

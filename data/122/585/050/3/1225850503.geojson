@@ -26,6 +26,12 @@
     "lbl:bbox":"73.80534,32.49672,73.84534,32.53672",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8510447473966: \"d2ea3e43-f60a-46b0-8109-ad456e01ce27\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1380292
+        "gn:id":1380292,
+        "ovtr:id":"d2ea3e43-f60a-46b0-8109-ad456e01ce27"
     },
     "wof:country":"PK",
     "wof:geomhash":"2dedc9ee2aa6d486bec2cf1e2152550a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1225850503,
-    "wof:lastmodified":1566595156,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gakran Kalan",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

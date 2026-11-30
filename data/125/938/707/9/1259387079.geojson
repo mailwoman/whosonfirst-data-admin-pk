@@ -26,6 +26,12 @@
     "lbl:bbox":"68.07167,26.73601,68.11167,26.77601",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8962825366063: \"b28a993f-8847-4f80-a5df-e730479caa4c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1368614
+        "gn:id":1368614,
+        "ovtr:id":"b28a993f-8847-4f80-a5df-e730479caa4c"
     },
     "wof:country":"PK",
     "wof:geomhash":"06edd4908715c9877fe343b71490bb13",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259387079,
-    "wof:lastmodified":1566593165,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rais Gul Muhammad Mubejo",
     "wof:parent_id":1108692329,
     "wof:placetype":"locality",

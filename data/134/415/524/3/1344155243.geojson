@@ -26,6 +26,12 @@
     "lbl:bbox":"70.7345,24.33732,70.7745,24.37732",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8800263759325: \"7371ca63-b73e-409d-9b8e-3d52cc8c3cdc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1169550
+        "gn:id":1169550,
+        "ovtr:id":"7371ca63-b73e-409d-9b8e-3d52cc8c3cdc"
     },
     "wof:country":"PK",
     "wof:geomhash":"08a18f0c94ecfaa6619031fb3bc2502f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344155243,
-    "wof:lastmodified":1566583634,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nagar Parkar",
     "wof:parent_id":1108692409,
     "wof:placetype":"locality",

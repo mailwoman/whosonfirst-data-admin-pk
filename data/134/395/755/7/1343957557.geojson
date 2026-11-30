@@ -26,6 +26,12 @@
     "lbl:bbox":"73.6536,30.66272,73.6936,30.70272",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8140613211281: \"60fc7cfa-81a5-4333-8647-da72254f99b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11544387
+        "gn:id":11544387,
+        "ovtr:id":"60fc7cfa-81a5-4333-8647-da72254f99b8"
     },
     "wof:country":"PK",
     "wof:geomhash":"44e855d0e4e4c2566270c2b13882bce5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343957557,
-    "wof:lastmodified":1566584044,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mir Amanullah",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

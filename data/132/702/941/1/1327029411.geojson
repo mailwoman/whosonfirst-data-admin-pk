@@ -26,6 +26,12 @@
     "lbl:bbox":"74.20126,31.40506,74.24126,31.44506",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8452057922824: \"d4bb5fb4-c82f-4dcc-8948-562192c85296\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,7 +68,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1330714
+        "gn:id":1330714,
+        "ovtr:id":"d4bb5fb4-c82f-4dcc-8948-562192c85296"
     },
     "wof:country":"PK",
     "wof:geomhash":"a6271df75d3341f5ac8e1c601d4423ad",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1327029411,
-    "wof:lastmodified":1566582205,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fatehabad",
     "wof:parent_id":1108692273,
     "wof:placetype":"locality",

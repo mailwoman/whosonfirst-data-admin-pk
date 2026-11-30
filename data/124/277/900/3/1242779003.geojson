@@ -26,6 +26,12 @@
     "lbl:bbox":"73.39209,34.03474,73.43209,34.07474",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8689603373776: \"3cfbc972-9612-47e9-8871-1e494a4c12dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10988757
+        "gn:id":10988757,
+        "ovtr:id":"3cfbc972-9612-47e9-8871-1e494a4c12dc"
     },
     "wof:country":"PK",
     "wof:geomhash":"6d11029fe6135d9e70fc36fb1496a887",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242779003,
-    "wof:lastmodified":1566592648,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dunga Gali",
     "wof:parent_id":1108692115,
     "wof:placetype":"locality",

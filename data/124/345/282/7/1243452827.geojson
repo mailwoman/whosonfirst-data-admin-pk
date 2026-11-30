@@ -26,6 +26,12 @@
     "lbl:bbox":"69.3669,28.30016,69.4069,28.34016",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8865417198104: \"9dddd768-85b7-47de-a2ad-89cd16c78418\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1400696
+        "gn:id":1400696,
+        "ovtr:id":"9dddd768-85b7-47de-a2ad-89cd16c78418"
     },
     "wof:country":"PK",
     "wof:geomhash":"b83d40b82e6f78d6fd3a255455c8c138",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243452827,
-    "wof:lastmodified":1566592956,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haji Khan",
     "wof:parent_id":1108692237,
     "wof:placetype":"locality",

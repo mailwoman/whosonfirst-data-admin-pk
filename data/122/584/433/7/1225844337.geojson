@@ -26,6 +26,12 @@
     "lbl:bbox":"74.10608,31.46276,74.14608,31.50276",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8222927315352: \"95419871-f6dd-47ed-909e-29b38733f636\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1330753
+        "gn:id":1330753,
+        "ovtr:id":"95419871-f6dd-47ed-909e-29b38733f636"
     },
     "wof:country":"PK",
     "wof:geomhash":"961a94542693f0b0a5af903b41979b91",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1225844337,
-    "wof:lastmodified":1566595202,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sajehwal",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

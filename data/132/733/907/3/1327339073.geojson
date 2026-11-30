@@ -26,6 +26,12 @@
     "lbl:bbox":"73.30815,31.78181,73.34815,31.82181",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8007196576252: \"f4918371-9fe6-4d36-9eb8-577f47e20185\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -98,7 +104,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1173546
+        "gn:id":1173546,
+        "ovtr:id":"f4918371-9fe6-4d36-9eb8-577f47e20185"
     },
     "wof:country":"PK",
     "wof:geomhash":"45fb6a1c2ae48f1424b364536a780022",
@@ -112,7 +119,7 @@
         }
     ],
     "wof:id":1327339073,
-    "wof:lastmodified":1566582262,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kishangarh",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

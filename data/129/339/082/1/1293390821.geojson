@@ -26,6 +26,12 @@
     "lbl:bbox":"71.44964,34.09596,71.48964,34.13596",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8866656399423: \"59c7ed0b-9334-45d5-892e-4c1caeb39d93\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1428101
+        "gn:id":1428101,
+        "ovtr:id":"59c7ed0b-9334-45d5-892e-4c1caeb39d93"
     },
     "wof:country":"PK",
     "wof:geomhash":"444192b2562f769bff514a032d836f24",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293390821,
-    "wof:lastmodified":1566585182,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghalji Kandar Khel",
     "wof:parent_id":1108692347,
     "wof:placetype":"locality",

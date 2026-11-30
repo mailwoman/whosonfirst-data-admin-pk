@@ -26,6 +26,12 @@
     "lbl:bbox":"73.21545,33.3129,73.25545,33.3529",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8420558393040: \"dedca6e4-3b2e-47c3-b1fc-db2ca9e403bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7090703
+        "gn:id":7090703,
+        "ovtr:id":"dedca6e4-3b2e-47c3-b1fc-db2ca9e403bc"
     },
     "wof:country":"PK",
     "wof:geomhash":"e0db02fcb7fdf9c54a49b6376d46e2f2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293806915,
-    "wof:lastmodified":1566586344,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nathe Kalan",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

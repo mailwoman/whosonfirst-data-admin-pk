@@ -26,6 +26,12 @@
     "lbl:bbox":"74.28016,32.43905,74.32016,32.47905",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8091925170389: \"969e5012-9578-4e17-b56e-159386734d47\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1380605
+        "gn:id":1380605,
+        "ovtr:id":"969e5012-9578-4e17-b56e-159386734d47"
     },
     "wof:country":"PK",
     "wof:geomhash":"5954547da9fb49232a2b5902a2ef5b96",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309809217,
-    "wof:lastmodified":1566591726,
+    "wof:lastmodified":1796066469,
     "wof:name":"Miani Kotli",
     "wof:parent_id":1108692381,
     "wof:placetype":"locality",

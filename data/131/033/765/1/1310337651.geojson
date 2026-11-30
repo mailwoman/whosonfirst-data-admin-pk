@@ -26,6 +26,12 @@
     "lbl:bbox":"74.90439,32.13027,74.94439,32.17027",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8481362965256: \"23328a68-b695-4242-8933-500a334748a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11466318
+        "gn:id":11466318,
+        "ovtr:id":"23328a68-b695-4242-8933-500a334748a0"
     },
     "wof:country":"PK",
     "wof:geomhash":"d191218d6967c751ad55e80b05ca2699",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310337651,
-    "wof:lastmodified":1566590932,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thilla Kalan",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"73.84318,32.31648,73.88318,32.35648",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8570556478619: \"e2d660e0-43f7-49d4-890d-6974f1b73ac9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1386563
+        "gn:id":1386563,
+        "ovtr:id":"e2d660e0-43f7-49d4-890d-6974f1b73ac9"
     },
     "wof:country":"PK",
     "wof:geomhash":"76b33740f5b6e723725ceeab8d44228e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259985435,
-    "wof:lastmodified":1566593255,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mandiala Chatha",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

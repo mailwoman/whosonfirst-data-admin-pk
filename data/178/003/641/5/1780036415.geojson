@@ -26,6 +26,12 @@
     "lbl:bbox":"69.68249,28.03361,69.72249,28.07361",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=1108692191 name=Ghotki: \"Daharki is its own city in Ghotki District, and the Khairpur record it hangs from sits at Daharki's own point while carrying the names of Khairpur city 200 km away.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:is_funky":0,
@@ -47,11 +53,10 @@
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
-        102191569,
         85632659,
-        890441759,
-        1108692191,
-        85675757
+        85675757,
+        102191569,
+        1108692191
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -64,15 +69,14 @@
             "continent_id":102191569,
             "country_id":85632659,
             "county_id":1108692191,
-            "locality_id":890441759,
             "neighbourhood_id":1780036415,
             "region_id":85675757
         }
     ],
     "wof:id":1780036415,
-    "wof:lastmodified":1660243683,
+    "wof:lastmodified":1796066469,
     "wof:name":"Daharki",
-    "wof:parent_id":890441759,
+    "wof:parent_id":1108692191,
     "wof:placetype":"neighbourhood",
     "wof:repo":"whosonfirst-data-admin-pk",
     "wof:superseded_by":[],

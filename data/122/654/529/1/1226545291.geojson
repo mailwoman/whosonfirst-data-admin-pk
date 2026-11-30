@@ -26,6 +26,12 @@
     "lbl:bbox":"73.86226,32.74638,73.90226,32.78638",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8063509762326: \"5db6ca2f-5db7-4e35-b589-23b1bc5c1577\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1179333
+        "gn:id":1179333,
+        "ovtr:id":"5db6ca2f-5db7-4e35-b589-23b1bc5c1577"
     },
     "wof:country":"PK",
     "wof:geomhash":"5bc7f7ab8127d7cb33129be33528454f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226545291,
-    "wof:lastmodified":1566595046,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fategarh",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

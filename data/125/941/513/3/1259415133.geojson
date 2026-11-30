@@ -26,6 +26,12 @@
     "lbl:bbox":"74.56098,32.03302,74.60098,32.07302",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8790861299690: \"b3af4a39-48f4-489c-9bdc-468a5d7a9bca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1176031
+        "gn:id":1176031,
+        "ovtr:id":"b3af4a39-48f4-489c-9bdc-468a5d7a9bca"
     },
     "wof:country":"PK",
     "wof:geomhash":"f35b95fbc71ce502b8ec8de3cd4b632b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259415133,
-    "wof:lastmodified":1566593528,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jatrike",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

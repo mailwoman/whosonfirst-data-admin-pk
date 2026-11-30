@@ -26,6 +26,12 @@
     "lbl:bbox":"74.61862,31.41038,74.65862,31.45038",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8799382000754: \"9e783653-8921-4f4a-8979-59067e27d1de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1163464
+        "gn:id":1163464,
+        "ovtr:id":"9e783653-8921-4f4a-8979-59067e27d1de"
     },
     "wof:country":"PK",
     "wof:geomhash":"00df37cc527d3f5a614213192444a535",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276226855,
-    "wof:lastmodified":1566587381,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarja Marja",
     "wof:parent_id":1108692273,
     "wof:placetype":"locality",

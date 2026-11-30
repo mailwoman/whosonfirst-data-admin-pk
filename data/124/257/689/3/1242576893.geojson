@@ -26,6 +26,12 @@
     "lbl:bbox":"75.07531,32.11429,75.11531,32.15429",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8249606112657: \"19616796-232e-4078-93e5-1c5b36bc9f78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1171127
+        "gn:id":1171127,
+        "ovtr:id":"19616796-232e-4078-93e5-1c5b36bc9f78"
     },
     "wof:country":"PK",
     "wof:geomhash":"2ec6a120722fa9d6bd6942112cf2e4b4",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242576893,
-    "wof:lastmodified":1566592283,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mandiala Kalan",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

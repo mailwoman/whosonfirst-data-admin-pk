@@ -26,6 +26,12 @@
     "lbl:bbox":"73.05064,33.94313,73.09064,33.98313",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8464937107938: \"b06aa130-97a9-4bff-a93c-41bce7e059b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7075879
+        "gn:id":7075879,
+        "ovtr:id":"b06aa130-97a9-4bff-a93c-41bce7e059b5"
     },
     "wof:country":"PK",
     "wof:geomhash":"f9fcf911e926c3fabfdbdf57aa45c98a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276442835,
-    "wof:lastmodified":1566586841,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhajwala",
     "wof:parent_id":1108692205,
     "wof:placetype":"locality",

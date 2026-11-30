@@ -26,6 +26,12 @@
     "lbl:bbox":"74.20558,31.07273,74.24558,31.11273",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8148179366682: \"47d8ddd6-6c7e-4695-8d7f-91b547b698c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11520611
+        "gn:id":11520611,
+        "ovtr:id":"47d8ddd6-6c7e-4695-8d7f-91b547b698c7"
     },
     "wof:country":"PK",
     "wof:geomhash":"52150e932018f08e0c93e504851b4811",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293883165,
-    "wof:lastmodified":1566586552,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kot Asa Singhwala",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

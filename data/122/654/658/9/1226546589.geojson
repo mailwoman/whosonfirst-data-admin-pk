@@ -26,6 +26,12 @@
     "lbl:bbox":"71.96286,33.84593,72.00286,33.88593",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8717086822866: \"ce4ac847-5afa-4e13-85d8-514cb8bdfc7e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1175067
+        "gn:id":1175067,
+        "ovtr:id":"ce4ac847-5afa-4e13-85d8-514cb8bdfc7e"
     },
     "wof:country":"PK",
     "wof:geomhash":"2c635a59b54b195f1fb6ab8f8b516064",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226546589,
-    "wof:lastmodified":1566595037,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kanrah Khel",
     "wof:parent_id":1108692335,
     "wof:placetype":"locality",

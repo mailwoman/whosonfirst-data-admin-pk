@@ -26,6 +26,12 @@
     "lbl:bbox":"68.04473,27.61087,68.08473,27.65087",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8084130765139: \"ee1ceb55-6cca-4d2c-9111-ed22ec8a9b86\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11347842
+        "gn:id":11347842,
+        "ovtr:id":"ee1ceb55-6cca-4d2c-9111-ed22ec8a9b86"
     },
     "wof:country":"PK",
     "wof:geomhash":"cc43f36378a1b96a731303788419ebf9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243447175,
-    "wof:lastmodified":1566593155,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dad Muhammad Mughairi",
     "wof:parent_id":1108692355,
     "wof:placetype":"locality",

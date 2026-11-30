@@ -26,6 +26,12 @@
     "lbl:bbox":"66.43643,29.71421,66.47643,29.75421",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8382371614352: \"e15ae396-bff0-4c1c-87e7-49713dc951bb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1174802
+        "gn:id":1174802,
+        "ovtr:id":"e15ae396-bff0-4c1c-87e7-49713dc951bb"
     },
     "wof:country":"PK",
     "wof:geomhash":"347936a5d4f16643863e74c322914f3a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259892409,
-    "wof:lastmodified":1566593969,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kardgap",
     "wof:parent_id":1108692301,
     "wof:placetype":"locality",

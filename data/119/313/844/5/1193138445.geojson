@@ -26,6 +26,12 @@
     "lbl:bbox":"72.72656,35.04354,72.76656,35.08354",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8476678540151: \"6089b263-4f91-4a0b-bab1-b440975081f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1377409
+        "gn:id":1377409,
+        "ovtr:id":"6089b263-4f91-4a0b-bab1-b440975081f1"
     },
     "wof:country":"PK",
     "wof:geomhash":"f535d919087e7bd23d056f9a2ce27321",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1193138445,
-    "wof:lastmodified":1566589542,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bar Gansnal",
     "wof:parent_id":1108692373,
     "wof:placetype":"locality",

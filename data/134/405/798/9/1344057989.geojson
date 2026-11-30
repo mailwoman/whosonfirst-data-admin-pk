@@ -26,6 +26,12 @@
     "lbl:bbox":"73.05382,34.35311,73.09382,34.39311",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8761128021643: \"ec2adef2-4558-413d-9bcc-9c25cf0c94ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1390192
+        "gn:id":1390192,
+        "ovtr:id":"ec2adef2-4558-413d-9bcc-9c25cf0c94ab"
     },
     "wof:country":"PK",
     "wof:geomhash":"b29fac09a02dd3acc96334327b921b04",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344057989,
-    "wof:lastmodified":1566584565,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thakar Maira",
     "wof:parent_id":1108692295,
     "wof:placetype":"locality",

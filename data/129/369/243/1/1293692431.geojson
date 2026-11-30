@@ -26,6 +26,12 @@
     "lbl:bbox":"73.7484,30.80412,73.7884,30.84412",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8997575606992: \"333447ac-822c-4c7d-81ff-2cbbbd54184f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11544412
+        "gn:id":11544412,
+        "ovtr:id":"333447ac-822c-4c7d-81ff-2cbbbd54184f"
     },
     "wof:country":"PK",
     "wof:geomhash":"1995f4c82ecd05fb7ab98e84e11b01e2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293692431,
-    "wof:lastmodified":1566585809,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Twenty-two D",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

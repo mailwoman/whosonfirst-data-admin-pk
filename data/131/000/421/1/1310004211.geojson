@@ -26,6 +26,12 @@
     "lbl:bbox":"68.00108,27.48941,68.04108,27.52941",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8632866315823: \"11fd8246-6470-4e8e-8412-ee280c98c4d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1357496
+        "gn:id":1357496,
+        "ovtr:id":"11fd8246-6470-4e8e-8412-ee280c98c4d8"
     },
     "wof:country":"PK",
     "wof:geomhash":"ad32fec8aec6098682a7ac69d9223bf0",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310004211,
-    "wof:lastmodified":1566590427,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sabhago Mughairi",
     "wof:parent_id":1108692355,
     "wof:placetype":"locality",

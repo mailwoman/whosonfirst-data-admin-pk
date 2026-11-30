@@ -26,6 +26,12 @@
     "lbl:bbox":"72.17674,31.37859,72.21674,31.41859",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8497439431574: \"286c09a0-cb46-46d8-81db-4d63e65fbb0d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1176983
+        "gn:id":1176983,
+        "ovtr:id":"286c09a0-cb46-46d8-81db-4d63e65fbb0d"
     },
     "wof:country":"PK",
     "wof:geomhash":"0c845fd0aa0a5dc5d214d903d2665c2a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343364613,
-    "wof:lastmodified":1566583337,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haveli Shaikh Raju",
     "wof:parent_id":1108692223,
     "wof:placetype":"locality",

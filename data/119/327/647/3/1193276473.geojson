@@ -26,6 +26,12 @@
     "lbl:bbox":"71.47138,34.05203,71.51138,34.09203",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8118503448639: \"944f2d75-f7df-4d2e-a968-03c065bc9881\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1168219
+        "gn:id":1168219,
+        "ovtr:id":"944f2d75-f7df-4d2e-a968-03c065bc9881"
     },
     "wof:country":"PK",
     "wof:geomhash":"e51052a03b2b784cb7a841d28f306ce6",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1193276473,
-    "wof:lastmodified":1566589714,
+    "wof:lastmodified":1796066469,
     "wof:name":"Patwar Payan",
     "wof:parent_id":1108692347,
     "wof:placetype":"locality",

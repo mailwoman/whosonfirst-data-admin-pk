@@ -26,6 +26,12 @@
     "lbl:bbox":"68.33609,25.9774,68.37609,26.0174",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8649478396953: \"28433902-e470-4ced-a28c-f8dff08456f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1361060
+        "gn:id":1361060,
+        "ovtr:id":"28433902-e470-4ced-a28c-f8dff08456f5"
     },
     "wof:country":"PK",
     "wof:geomhash":"49e6c153ef9913b50b2c26605c49f161",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310004277,
-    "wof:lastmodified":1566590431,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Pir Jhanda",
     "wof:parent_id":1108692303,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"73.99337,31.14561,74.03337,31.18561",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8203344501078: \"8deb9153-b34b-4bee-8319-46f7aabb189f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1346992
+        "gn:id":1346992,
+        "ovtr:id":"8deb9153-b34b-4bee-8319-46f7aabb189f"
     },
     "wof:country":"PK",
     "wof:geomhash":"650a202b37ecd0534187b530fe033c09",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242970397,
-    "wof:lastmodified":1566592816,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kot Baba Ujagar Singh",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

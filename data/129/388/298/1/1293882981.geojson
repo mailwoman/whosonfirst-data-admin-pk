@@ -26,6 +26,12 @@
     "lbl:bbox":"74.24255,32.50704,74.28255,32.54704",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8016337493973: \"f0dd6d02-e322-48ce-b120-d4c6675b4467\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1386688
+        "gn:id":1386688,
+        "ovtr:id":"f0dd6d02-e322-48ce-b120-d4c6675b4467"
     },
     "wof:country":"PK",
     "wof:geomhash":"51944601c5d81d1802f5dbfa0c2f6e29",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293882981,
-    "wof:lastmodified":1566586537,
+    "wof:lastmodified":1796066469,
     "wof:name":"Husainpur",
     "wof:parent_id":1108692381,
     "wof:placetype":"locality",

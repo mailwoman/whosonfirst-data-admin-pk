@@ -26,6 +26,12 @@
     "lbl:bbox":"73.82417,32.55037,73.86417,32.59037",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8724388868004: \"0f34e876-3b72-47f8-a481-82795a8db42a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1163884
+        "gn:id":1163884,
+        "ovtr:id":"0f34e876-3b72-47f8-a481-82795a8db42a"
     },
     "wof:country":"PK",
     "wof:geomhash":"955dbff60e1f28e5a3675af4ed6bbc98",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259689341,
-    "wof:lastmodified":1566593721,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tapiala",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

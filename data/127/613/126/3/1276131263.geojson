@@ -26,6 +26,12 @@
     "lbl:bbox":"67.714,30.80428,67.754,30.84428",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8375257161066: \"8b1e2954-744b-491e-8f4d-6e2d119b45f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1169625
+        "gn:id":1169625,
+        "ovtr:id":"8b1e2954-744b-491e-8f4d-6e2d119b45f3"
     },
     "wof:country":"PK",
     "wof:geomhash":"55f4640604438158839e18ae878ca781",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276131263,
-    "wof:lastmodified":1566587317,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muslimbagh",
     "wof:parent_id":1108692259,
     "wof:placetype":"locality",

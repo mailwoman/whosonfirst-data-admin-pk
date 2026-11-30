@@ -26,6 +26,12 @@
     "lbl:bbox":"68.62668,26.02885,68.66668,26.06885",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8656286804549: \"50c91aa0-d7f9-4fd9-ada4-21d1c576687c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1403921
+        "gn:id":1403921,
+        "ovtr:id":"50c91aa0-d7f9-4fd9-ada4-21d1c576687c"
     },
     "wof:country":"PK",
     "wof:geomhash":"e8c96ef93d65a70cc46b6b92faa8281a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326934639,
-    "wof:lastmodified":1566581735,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nichaio Bhanojo",
     "wof:parent_id":1108692365,
     "wof:placetype":"locality",

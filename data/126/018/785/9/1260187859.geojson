@@ -26,6 +26,12 @@
     "lbl:bbox":"73.53632,30.52312,73.57632,30.56312",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8562002231972: \"d35f8c3b-566f-49ed-a28e-78f2c2b8a882\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,6 +49,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1165546,
+        "ovtr:id":"d35f8c3b-566f-49ed-a28e-78f2c2b8a882",
         "wk:page":"Shah_Nawaz_Khan%2C_Punjab"
     },
     "wof:country":"PK",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260187859,
-    "wof:lastmodified":1566589967,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shah Nawaz Khan",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

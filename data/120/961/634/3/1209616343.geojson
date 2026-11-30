@@ -26,6 +26,12 @@
     "lbl:bbox":"71.81745,34.29677,71.85745,34.33677",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8743415960303: \"fb063677-b2ba-48ae-9d90-71aa4da65921\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1163197
+        "gn:id":1163197,
+        "ovtr:id":"fb063677-b2ba-48ae-9d90-71aa4da65921"
     },
     "wof:country":"PK",
     "wof:geomhash":"38a86bbc28ee2e26b9ce98b7fcaa242f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209616343,
-    "wof:lastmodified":1566588780,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tor Dher",
     "wof:parent_id":1108692299,
     "wof:placetype":"locality",

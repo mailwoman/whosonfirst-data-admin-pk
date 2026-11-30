@@ -26,6 +26,12 @@
     "lbl:bbox":"72.7375,34.60814,72.7775,34.64814",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8851024549752: \"cb8429ba-b5d8-4d51-bbc2-eccad5bba037\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1482470
+        "gn:id":1482470,
+        "ovtr:id":"cb8429ba-b5d8-4d51-bbc2-eccad5bba037"
     },
     "wof:country":"PK",
     "wof:geomhash":"7d51c324845e00bd92c515ce224cd50a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242874829,
-    "wof:lastmodified":1566592163,
+    "wof:lastmodified":1796066469,
     "wof:name":"Churanai",
     "wof:parent_id":1108692373,
     "wof:placetype":"locality",

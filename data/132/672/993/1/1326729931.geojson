@@ -26,6 +26,12 @@
     "lbl:bbox":"74.03444,32.30198,74.07444,32.34198",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8176791269102: \"9a1490e7-f741-42cc-9e40-340658ab0523\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1413066
+        "gn:id":1413066,
+        "ovtr:id":"9a1490e7-f741-42cc-9e40-340658ab0523"
     },
     "wof:country":"PK",
     "wof:geomhash":"39ccee6f1828b15955339a40f9269d4d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326729931,
-    "wof:lastmodified":1566581565,
+    "wof:lastmodified":1796066469,
     "wof:name":"Punjgarain",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

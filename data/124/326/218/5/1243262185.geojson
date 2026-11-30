@@ -26,6 +26,12 @@
     "lbl:bbox":"67.23857,24.95433,67.27857,24.99433",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8779745707010: \"fc0f8485-cff2-4f87-8fa5-0b2d21f99c77\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7046247
+        "gn:id":7046247,
+        "ovtr:id":"fc0f8485-cff2-4f87-8fa5-0b2d21f99c77"
     },
     "wof:country":"PK",
     "wof:geomhash":"2f82f1133157045d3d446bff3fe04dfc",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243262185,
-    "wof:lastmodified":1566593086,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Dumba",
     "wof:parent_id":1108692233,
     "wof:placetype":"locality",

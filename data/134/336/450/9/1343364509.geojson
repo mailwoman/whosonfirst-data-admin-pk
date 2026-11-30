@@ -26,6 +26,12 @@
     "lbl:bbox":"74.67728,31.94916,74.71728,31.98916",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8144461161525: \"cc0eb125-d544-4c8f-88e4-c937b0da0d7d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1183102
+        "gn:id":1183102,
+        "ovtr:id":"cc0eb125-d544-4c8f-88e4-c937b0da0d7d"
     },
     "wof:country":"PK",
     "wof:geomhash":"534be37f7c7718456166d0450f41cb2d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343364509,
-    "wof:lastmodified":1566583336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bathanwala",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

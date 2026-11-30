@@ -26,6 +26,12 @@
     "lbl:bbox":"74.10115,32.33441,74.14115,32.37441",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8673842438619: \"7f855942-dabb-454c-9d29-789de501b693\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1413037
+        "gn:id":1413037,
+        "ovtr:id":"7f855942-dabb-454c-9d29-789de501b693"
     },
     "wof:country":"PK",
     "wof:geomhash":"2b21a28fcc01355fa60e26db6fa5ee7f",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209129095,
-    "wof:lastmodified":1566588530,
+    "wof:lastmodified":1796066469,
     "wof:name":"Langainwali",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

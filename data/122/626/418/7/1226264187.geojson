@@ -26,6 +26,12 @@
     "lbl:bbox":"74.20019,32.87579,74.24019,32.91579",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8124529715736: \"36450e9d-23e9-49e2-b6a3-94d2e3ee866d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1371614
+        "gn:id":1371614,
+        "ovtr:id":"36450e9d-23e9-49e2-b6a3-94d2e3ee866d"
     },
     "wof:country":"PK",
     "wof:geomhash":"14e8aba17dc98649fd660c67c6836df4",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226264187,
-    "wof:lastmodified":1566594236,
+    "wof:lastmodified":1796066469,
     "wof:name":"Piruwala",
     "wof:parent_id":1108692167,
     "wof:placetype":"locality",

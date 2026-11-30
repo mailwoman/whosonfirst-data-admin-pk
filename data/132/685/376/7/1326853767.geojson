@@ -26,6 +26,12 @@
     "lbl:bbox":"72.81689,29.84685,72.85689,29.88685",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8439222201454: \"a23d2570-6bc4-4ae1-9116-983443c0a9a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1171603
+        "gn:id":1171603,
+        "ovtr:id":"a23d2570-6bc4-4ae1-9116-983443c0a9a8"
     },
     "wof:country":"PK",
     "wof:geomhash":"1de0240eeed19d3d246e79c495f40d11",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326853767,
-    "wof:lastmodified":1566582586,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahar Sharif",
     "wof:parent_id":1108692127,
     "wof:placetype":"locality",

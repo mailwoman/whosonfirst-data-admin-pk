@@ -26,6 +26,12 @@
     "lbl:bbox":"67.77861,26.43738,67.81861,26.47738",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8877832007245: \"3a70f549-5fc1-4c83-85ed-66ae51c182c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7351991
+        "gn:id":7351991,
+        "ovtr:id":"3a70f549-5fc1-4c83-85ed-66ae51c182c9"
     },
     "wof:country":"PK",
     "wof:geomhash":"f083b584778ac3ba004b3a848c59ee39",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276655277,
-    "wof:lastmodified":1566587811,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tando Shahbaz",
     "wof:parent_id":1108692219,
     "wof:placetype":"locality",

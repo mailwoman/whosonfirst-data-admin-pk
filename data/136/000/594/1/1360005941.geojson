@@ -26,6 +26,12 @@
     "lbl:bbox":"76.2051,34.92302,76.2451,34.96302",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8316837672111: \"bfde98d9-e2c0-4b4d-b2be-6502598680d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11538653
+        "gn:id":11538653,
+        "ovtr:id":"bfde98d9-e2c0-4b4d-b2be-6502598680d8"
     },
     "wof:country":"PK",
     "wof:geomhash":"30865b1a0c849ec761571881b503f030",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1360005941,
-    "wof:lastmodified":1566591071,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rambukha",
     "wof:parent_id":1108692133,
     "wof:placetype":"locality",

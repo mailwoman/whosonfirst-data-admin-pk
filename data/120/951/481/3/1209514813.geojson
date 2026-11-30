@@ -26,6 +26,12 @@
     "lbl:bbox":"73.84812,32.88364,73.88812,32.92364",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8206859570142: \"760e9b2b-2f96-469c-ab76-306cd7840122\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1371506
+        "gn:id":1371506,
+        "ovtr:id":"760e9b2b-2f96-469c-ab76-306cd7840122"
     },
     "wof:country":"PK",
     "wof:geomhash":"9f280b5e4353be170eb27db3e2c44b98",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209514813,
-    "wof:lastmodified":1566588970,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dandi Lohara",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

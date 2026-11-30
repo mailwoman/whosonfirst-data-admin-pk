@@ -26,6 +26,12 @@
     "lbl:bbox":"70.03459,33.8114,70.07459,33.8514",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8088839293140: \"223cf8b7-1cc9-4204-80b4-d00dd0d89387\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1343798
+        "gn:id":1343798,
+        "ovtr:id":"223cf8b7-1cc9-4204-80b4-d00dd0d89387"
     },
     "wof:country":"PK",
     "wof:geomhash":"7fdbc605c9ac0b79cd423520baa16526",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310314189,
-    "wof:lastmodified":1566590477,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saiyid Akbar Kalle",
     "wof:parent_id":1108692271,
     "wof:placetype":"locality",

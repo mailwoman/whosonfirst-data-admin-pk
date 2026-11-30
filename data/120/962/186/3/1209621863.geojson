@@ -26,6 +26,12 @@
     "lbl:bbox":"73.40789,34.00125,73.44789,34.04125",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8813899145782: \"7ecdcc2f-5c04-48b8-a3a7-21ef82f22355\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,6 +45,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1174128,
+        "ovtr:id":"7ecdcc2f-5c04-48b8-a3a7-21ef82f22355",
         "wk:page":"Khanspur"
     },
     "wof:country":"PK",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209621863,
-    "wof:lastmodified":1566588269,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khanspur",
     "wof:parent_id":1108692115,
     "wof:placetype":"locality",

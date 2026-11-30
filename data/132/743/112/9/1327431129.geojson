@@ -26,6 +26,12 @@
     "lbl:bbox":"71.51731,29.83285,71.55731,29.87285",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8727893302359: \"62caf4a1-5a60-494b-a349-2a8927e92ba0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1183162,
+        "ovtr:id":"62caf4a1-5a60-494b-a349-2a8927e92ba0",
         "wk:page":"Basti_Maluk"
     },
     "wof:country":"PK",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327431129,
-    "wof:lastmodified":1566583226,
+    "wof:lastmodified":1796066469,
     "wof:name":"Basti Maluk",
     "wof:parent_id":1108692287,
     "wof:placetype":"locality",

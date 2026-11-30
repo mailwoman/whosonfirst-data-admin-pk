@@ -26,6 +26,12 @@
     "lbl:bbox":"73.88253,32.25881,73.92253,32.29881",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8886370871999: \"6e7b2eac-127f-48ad-be56-0d9e0d45192d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1165152
+        "gn:id":1165152,
+        "ovtr:id":"6e7b2eac-127f-48ad-be56-0d9e0d45192d"
     },
     "wof:country":"PK",
     "wof:geomhash":"e4a3e436e176bf9c470173e22d81a0d1",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1210016163,
-    "wof:lastmodified":1566589380,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sherpur",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

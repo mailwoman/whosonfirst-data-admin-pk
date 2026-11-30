@@ -26,6 +26,12 @@
     "lbl:bbox":"73.3766,31.99691,73.4166,32.03691",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8703871125813: \"9293407a-d4bd-4281-bf98-11307e90f67c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1174935
+        "gn:id":1174935,
+        "ovtr:id":"9293407a-d4bd-4281-bf98-11307e90f67c"
     },
     "wof:country":"PK",
     "wof:geomhash":"6eccc087a54e2c11a99ec7b4f5008cb3",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1344162351,
-    "wof:lastmodified":1566584497,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maneke",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

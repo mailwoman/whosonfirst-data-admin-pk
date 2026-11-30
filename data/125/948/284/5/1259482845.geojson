@@ -26,6 +26,12 @@
     "lbl:bbox":"73.1053,33.40243,73.1453,33.44243",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8851184938901: \"d92ce202-19a4-479c-9e71-b67038b6d25b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7082986
+        "gn:id":7082986,
+        "ovtr:id":"d92ce202-19a4-479c-9e71-b67038b6d25b"
     },
     "wof:country":"PK",
     "wof:geomhash":"056e739bde1795acc4fa2a368d7d3b53",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259482845,
-    "wof:lastmodified":1566593439,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maira Mohra",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

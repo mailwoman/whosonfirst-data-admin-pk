@@ -26,6 +26,12 @@
     "lbl:bbox":"71.10956,32.61274,71.14956,32.65274",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8931422700279: \"14fbbe0a-4818-491e-a215-20c71ed9b4d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1365591
+        "gn:id":1365591,
+        "ovtr:id":"14fbbe0a-4818-491e-a215-20c71ed9b4d1"
     },
     "wof:country":"PK",
     "wof:geomhash":"60b03346678fd6806cee78a78d0cb88d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327432263,
-    "wof:lastmodified":1566583149,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qubul Khel",
     "wof:parent_id":1108692275,
     "wof:placetype":"locality",

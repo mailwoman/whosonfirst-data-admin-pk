@@ -26,6 +26,12 @@
     "lbl:bbox":"74.39436,31.7737,74.43436,31.8137",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8420070171441: \"b90b2ae0-95c3-42de-8534-bcbf2a046ce2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1331325
+        "gn:id":1331325,
+        "ovtr:id":"b90b2ae0-95c3-42de-8534-bcbf2a046ce2"
     },
     "wof:country":"PK",
     "wof:geomhash":"efaf5ac7cbbb75f567cb9c2bdc10af90",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243195349,
-    "wof:lastmodified":1566593055,
+    "wof:lastmodified":1796066469,
     "wof:name":"Makuwala",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

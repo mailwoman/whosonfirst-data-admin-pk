@@ -26,6 +26,12 @@
     "lbl:bbox":"73.69429,32.33893,73.73429,32.37893",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8349535795832: \"793729e4-4c96-45e0-b8a6-5f8b6849102e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1380173
+        "gn:id":1380173,
+        "ovtr:id":"793729e4-4c96-45e0-b8a6-5f8b6849102e"
     },
     "wof:country":"PK",
     "wof:geomhash":"0c16d4f7209988786ef579c29b176209",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276117241,
-    "wof:lastmodified":1566587041,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chhanni Manga",
     "wof:parent_id":1108692293,
     "wof:placetype":"locality",

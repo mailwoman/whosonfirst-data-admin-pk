@@ -26,6 +26,12 @@
     "lbl:bbox":"70.69765,29.24949,70.73765,29.28949",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8475113343234: \"3527fb92-07ff-474d-a20e-96b5c605183e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1172177
+        "gn:id":1172177,
+        "ovtr:id":"3527fb92-07ff-474d-a20e-96b5c605183e"
     },
     "wof:country":"PK",
     "wof:geomhash":"9c6ed20c57372d9de08eab7a41d32d9d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259506865,
-    "wof:lastmodified":1566593639,
+    "wof:lastmodified":1796066469,
     "wof:name":"Langar Wah",
     "wof:parent_id":1108692321,
     "wof:placetype":"locality",

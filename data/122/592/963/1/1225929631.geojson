@@ -26,6 +26,12 @@
     "lbl:bbox":"74.68462,36.72619,74.72462,36.76619",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8992164359227: \"43ad67d9-1517-4476-87f8-c16f5f85ddef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7427788
+        "gn:id":7427788,
+        "ovtr:id":"43ad67d9-1517-4476-87f8-c16f5f85ddef"
     },
     "wof:country":"PK",
     "wof:geomhash":"f35225a3aa2c9070e5d2195ac16a86fc",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1225929631,
-    "wof:lastmodified":1566594103,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yarz Rich",
     "wof:parent_id":1108692193,
     "wof:placetype":"locality",

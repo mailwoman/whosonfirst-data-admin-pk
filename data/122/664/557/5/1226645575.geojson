@@ -26,6 +26,12 @@
     "lbl:bbox":"73.20086,33.41914,73.24086,33.45914",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8717674179300: \"78d99a0a-1f3f-4e39-a83d-f8d968fd5722\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7090677
+        "gn:id":7090677,
+        "ovtr:id":"78d99a0a-1f3f-4e39-a83d-f8d968fd5722"
     },
     "wof:country":"PK",
     "wof:geomhash":"d92f88f59c3f2ad1365082d108cafa7a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226645575,
-    "wof:lastmodified":1566594893,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chhani Alam Sher",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

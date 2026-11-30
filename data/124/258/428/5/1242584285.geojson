@@ -26,6 +26,12 @@
     "lbl:bbox":"71.46772,33.96096,71.50772,34.00096",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8701242111704: \"72184611-25bd-433a-90bd-06176ac1da85\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1450912
+        "gn:id":1450912,
+        "ovtr:id":"72184611-25bd-433a-90bd-06176ac1da85"
     },
     "wof:concordances_alt":{
         "gn:id":[
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1242584285,
-    "wof:lastmodified":1706240592,
+    "wof:lastmodified":1796066469,
     "wof:name":"Safaid Dheri",
     "wof:parent_id":1108692347,
     "wof:placetype":"locality",

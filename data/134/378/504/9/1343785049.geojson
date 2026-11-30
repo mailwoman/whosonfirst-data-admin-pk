@@ -26,6 +26,12 @@
     "lbl:bbox":"73.41889,32.00436,73.45889,32.04436",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8728206248341: \"010824f2-d899-4f4f-a367-ed2ce537350d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1166429
+        "gn:id":1166429,
+        "ovtr:id":"010824f2-d899-4f4f-a367-ed2ce537350d"
     },
     "wof:country":"PK",
     "wof:geomhash":"26b30f39e61df9bec01fdc19bfc948fe",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343785049,
-    "wof:lastmodified":1566584010,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saiyyidwaia",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

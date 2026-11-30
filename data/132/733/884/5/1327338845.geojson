@@ -26,6 +26,12 @@
     "lbl:bbox":"73.93002,30.84782,73.97002,30.88782",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8710264907778: \"e76cc1a2-d32b-4743-846e-3f6167cacab3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11544621
+        "gn:id":11544621,
+        "ovtr:id":"e76cc1a2-d32b-4743-846e-3f6167cacab3"
     },
     "wof:country":"PK",
     "wof:geomhash":"c99cd83fec218dc69f1b3bf462940f24",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327338845,
-    "wof:lastmodified":1566582328,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kot Faiz",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

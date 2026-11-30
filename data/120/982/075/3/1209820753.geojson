@@ -26,6 +26,12 @@
     "lbl:bbox":"73.98259,32.67475,74.02259,32.71475",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8927917754983: \"33b774e7-78a7-4a28-95e3-7020b85d273d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1412722
+        "gn:id":1412722,
+        "ovtr:id":"33b774e7-78a7-4a28-95e3-7020b85d273d"
     },
     "wof:country":"PK",
     "wof:geomhash":"8ed76eb4405de210f0759a276047bb5d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209820753,
-    "wof:lastmodified":1566588690,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nandowal",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

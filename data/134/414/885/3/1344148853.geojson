@@ -26,6 +26,12 @@
     "lbl:bbox":"73.64207,33.03019,73.68207,33.07019",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8061900704616: \"e90a09bc-3847-4e9e-bd83-61dbdac7c6d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1181837
+        "gn:id":1181837,
+        "ovtr:id":"e90a09bc-3847-4e9e-bd83-61dbdac7c6d3"
     },
     "wof:country":"PK",
     "wof:geomhash":"4fdf25df8897885951e54b5775fb9170",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344148853,
-    "wof:lastmodified":1566583574,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Darya",
     "wof:parent_id":1108692227,
     "wof:placetype":"locality",

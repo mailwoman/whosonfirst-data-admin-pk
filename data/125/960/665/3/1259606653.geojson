@@ -26,6 +26,12 @@
     "lbl:bbox":"73.82743,31.96999,73.86743,32.00999",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8047284910767: \"f7cf2f74-5211-416d-b67e-2a4c7dab3315\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7322843
+        "gn:id":7322843,
+        "ovtr:id":"f7cf2f74-5211-416d-b67e-2a4c7dab3315"
     },
     "wof:country":"PK",
     "wof:geomhash":"04341fa852c8d81882eff624b49363f2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259606653,
-    "wof:lastmodified":1566593874,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pipli Sahib",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

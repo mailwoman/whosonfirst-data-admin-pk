@@ -26,6 +26,12 @@
     "lbl:bbox":"72.4552,35.00728,72.4952,35.04728",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8221770335608: \"7a6d5b65-fb7e-4415-8fe6-9cef7463aae4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1478563
+        "gn:id":1478563,
+        "ovtr:id":"7a6d5b65-fb7e-4415-8fe6-9cef7463aae4"
     },
     "wof:country":"PK",
     "wof:geomhash":"51ebc74563e9e1bfdc490ab959457157",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293001745,
-    "wof:lastmodified":1566585005,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghar Shin",
     "wof:parent_id":1108692399,
     "wof:placetype":"locality",

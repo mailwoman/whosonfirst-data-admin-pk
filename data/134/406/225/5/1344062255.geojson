@@ -26,6 +26,12 @@
     "lbl:bbox":"74.03373,31.08102,74.07373,31.12102",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8583803593425: \"91e15afd-81ac-411d-9956-917ec03db327\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1347053
+        "gn:id":1347053,
+        "ovtr:id":"91e15afd-81ac-411d-9956-917ec03db327"
     },
     "wof:country":"PK",
     "wof:geomhash":"9704b55fcbc2aa7b3a8e53c9841e6dc0",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1344062255,
-    "wof:lastmodified":1566583685,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak 18",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

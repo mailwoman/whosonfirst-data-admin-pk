@@ -26,6 +26,12 @@
     "lbl:bbox":"73.21726,34.25093,73.25726,34.29093",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8155157106406: \"a2a05dad-e0eb-4f27-9b59-0fc8d111aea5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11424833
+        "gn:id":11424833,
+        "ovtr:id":"a2a05dad-e0eb-4f27-9b59-0fc8d111aea5"
     },
     "wof:country":"PK",
     "wof:geomhash":"bc116c2ad47f05b8c8f2ef65a8c2d5a9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343365721,
-    "wof:lastmodified":1566583310,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lodhlabad",
     "wof:parent_id":1108692115,
     "wof:placetype":"locality",

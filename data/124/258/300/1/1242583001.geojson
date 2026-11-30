@@ -26,6 +26,12 @@
     "lbl:bbox":"73.66611,31.20778,73.70611,31.24778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8767449134297: \"a30298aa-f6cf-4894-b6d1-fdb9b0c6496a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1419953
+        "gn:id":1419953,
+        "ovtr:id":"a30298aa-f6cf-4894-b6d1-fdb9b0c6496a"
     },
     "wof:country":"PK",
     "wof:geomhash":"769815c260d76403a00450408b931183",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242583001,
-    "wof:lastmodified":1566592454,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thatti Bhatia",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

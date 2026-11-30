@@ -26,6 +26,12 @@
     "lbl:bbox":"72.13495,33.668,72.17495,33.708",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8025766640078: \"6ebbcdfc-b8e0-4675-9c2d-4632717e9e0d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1340951
+        "gn:id":1340951,
+        "ovtr:id":"6ebbcdfc-b8e0-4675-9c2d-4632717e9e0d"
     },
     "wof:country":"PK",
     "wof:geomhash":"0ea28fc3228c650df0d768de1f21bc44",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260289965,
-    "wof:lastmodified":1566590055,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Tahlian",
     "wof:parent_id":1108692119,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"73.12981,29.53424,73.16981,29.57424",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8863878548382: \"fc741263-e912-45a4-9e60-d95e0204dd86\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11086913
+        "gn:id":11086913,
+        "ovtr:id":"fc741263-e912-45a4-9e60-d95e0204dd86"
     },
     "wof:country":"PK",
     "wof:geomhash":"0395166bf7a24e5a9dca94f912da9ccb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343261225,
-    "wof:lastmodified":1566584823,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Eighty-seven - Five Right",
     "wof:parent_id":1108692127,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"72.00381,30.29647,72.04381,30.33647",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8042096368376: \"b0da49d7-4225-4650-b2e6-ded2649681a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1382640
+        "gn:id":1382640,
+        "ovtr:id":"b0da49d7-4225-4650-b2e6-ded2649681a2"
     },
     "wof:country":"PK",
     "wof:geomhash":"228a3e7f1861d21f8bc3c8ec5d79ba69",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209038747,
-    "wof:lastmodified":1566588875,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Eighty-one- Eighty-two- Ten Right",
     "wof:parent_id":85632659,
     "wof:placetype":"locality",

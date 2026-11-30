@@ -26,6 +26,12 @@
     "lbl:bbox":"72.96642,34.39395,73.00642,34.43395",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8796070946396: \"a5f29a99-ab0b-49ff-976f-fdae302c27bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1378699
+        "gn:id":1378699,
+        "ovtr:id":"a5f29a99-ab0b-49ff-976f-fdae302c27bd"
     },
     "wof:country":"PK",
     "wof:geomhash":"2e9cb5d584abe807160bab9002e53192",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209722363,
-    "wof:lastmodified":1566589350,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gakkhar",
     "wof:parent_id":1108692295,
     "wof:placetype":"locality",

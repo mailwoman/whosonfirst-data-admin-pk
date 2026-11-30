@@ -26,6 +26,12 @@
     "lbl:bbox":"73.1329,33.29738,73.1729,33.33738",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8586411730005: \"889c2657-0a8a-4cd0-a0cb-59d1117af374\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11424977
+        "gn:id":11424977,
+        "ovtr:id":"889c2657-0a8a-4cd0-a0cb-59d1117af374"
     },
     "wof:country":"PK",
     "wof:geomhash":"e73303e1032fb1417f143a75dcc5ff3c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259689367,
-    "wof:lastmodified":1566593667,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mohra Sadhal",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

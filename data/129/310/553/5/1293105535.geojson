@@ -26,6 +26,12 @@
     "lbl:bbox":"72.99148,34.39684,73.03148,34.43684",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8307827667702: \"7fa2d38f-d374-4dda-842d-ef8c758daa36\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1390241
+        "gn:id":1390241,
+        "ovtr:id":"7fa2d38f-d374-4dda-842d-ef8c758daa36"
     },
     "wof:country":"PK",
     "wof:geomhash":"3b1abc25ec996ccf4278f068d8ccf826",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293105535,
-    "wof:lastmodified":1566586394,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kharmaira",
     "wof:parent_id":1108692295,
     "wof:placetype":"locality",

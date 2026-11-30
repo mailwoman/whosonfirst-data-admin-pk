@@ -26,6 +26,12 @@
     "lbl:bbox":"73.38787,36.23338,73.42787,36.27338",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8909718615408: \"66aaae3d-fa07-467c-becf-99264f1d6dd8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7450985
+        "gn:id":7450985,
+        "ovtr:id":"66aaae3d-fa07-467c-becf-99264f1d6dd8"
     },
     "wof:country":"PK",
     "wof:geomhash":"3ed949358d22c60dd80bdec9c701e452",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1260066025,
-    "wof:lastmodified":1566589901,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sili Harang",
     "wof:parent_id":1108692187,
     "wof:placetype":"locality",

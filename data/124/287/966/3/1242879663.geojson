@@ -26,6 +26,12 @@
     "lbl:bbox":"74.18785,31.34205,74.22785,31.38205",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8231584339497: \"cd70904f-d725-4006-be96-bfca3ea4ddc0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1163776
+        "gn:id":1163776,
+        "ovtr:id":"cd70904f-d725-4006-be96-bfca3ea4ddc0"
     },
     "wof:country":"PK",
     "wof:geomhash":"6ed95ee91d0af208a58f65baf362549f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242879663,
-    "wof:lastmodified":1566592192,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bakhewal",
     "wof:parent_id":1108692273,
     "wof:placetype":"locality",

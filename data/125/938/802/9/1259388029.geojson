@@ -26,6 +26,12 @@
     "lbl:bbox":"72.85946,33.03149,72.89946,33.07149",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8820875030434: \"8241d5e5-59d7-49c9-918a-d31df7935382\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1341445
+        "gn:id":1341445,
+        "ovtr:id":"8241d5e5-59d7-49c9-918a-d31df7935382"
     },
     "wof:country":"PK",
     "wof:geomhash":"26e12616cd6138d462b2778458feb1c6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259388029,
-    "wof:lastmodified":1566593184,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Panjain",
     "wof:parent_id":1108692149,
     "wof:placetype":"locality",

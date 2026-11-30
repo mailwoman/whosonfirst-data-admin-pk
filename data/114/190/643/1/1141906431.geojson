@@ -15,6 +15,13 @@
     "lbl:longitude":70.295182,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1167460: \"Rahim Yar Khan\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/1167460"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -275,6 +282,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":1167460,
         "wd:id":"Q989297"
     },
     "wof:country":"PK",
@@ -290,7 +298,7 @@
         }
     ],
     "wof:id":1141906431,
-    "wof:lastmodified":1690854303,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rahim Yar Khan",
     "wof:parent_id":1108692357,
     "wof:placetype":"locality",

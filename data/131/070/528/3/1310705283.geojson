@@ -26,6 +26,12 @@
     "lbl:bbox":"70.12242,33.81334,70.16242,33.85334",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8651349808427: \"06d3e02d-1eec-44f9-8656-0d0822478a7f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1179232
+        "gn:id":1179232,
+        "ovtr:id":"06d3e02d-1eec-44f9-8656-0d0822478a7f"
     },
     "wof:country":"PK",
     "wof:geomhash":"fc284b01632389d65696ea4ab41bb426",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310705283,
-    "wof:lastmodified":1566590262,
+    "wof:lastmodified":1796066469,
     "wof:name":"Firoza Khel",
     "wof:parent_id":1108692271,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"67.78151,26.6768,67.82151,26.7168",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8533808154534: \"9993641b-075d-45cd-9a20-f80e46f658c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11120674
+        "gn:id":11120674,
+        "ovtr:id":"9993641b-075d-45cd-9a20-f80e46f658c8"
     },
     "wof:country":"PK",
     "wof:geomhash":"320a8e25d2a14f1d99c2058ca3ac2a12",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293876367,
-    "wof:lastmodified":1566586325,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jiando Lashari",
     "wof:parent_id":1108692159,
     "wof:placetype":"locality",

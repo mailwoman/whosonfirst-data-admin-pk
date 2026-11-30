@@ -26,6 +26,12 @@
     "lbl:bbox":"67.9022,28.3954,67.9422,28.4354",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8043480856675: \"9b2d445a-0914-4335-ae0e-f1a04e2ba81c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7567078
+        "gn:id":7567078,
+        "ovtr:id":"9b2d445a-0914-4335-ae0e-f1a04e2ba81c"
     },
     "wof:country":"PK",
     "wof:geomhash":"a7eb5a70785eff7c064a20fdf797cd74",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226755513,
-    "wof:lastmodified":1566594119,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Pehlwan Khan",
     "wof:parent_id":1108692327,
     "wof:placetype":"locality",

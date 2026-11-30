@@ -26,6 +26,12 @@
     "lbl:bbox":"74.15294,33.87095,74.19294,33.91095",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8746510118410: \"e501c075-4dbf-46ad-a93a-33c38f3026c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1414993
+        "gn:id":1414993,
+        "ovtr:id":"e501c075-4dbf-46ad-a93a-33c38f3026c1"
     },
     "wof:country":"PK",
     "wof:geomhash":"ada21ef6dda2af2bb5b8fb618da82752",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1243475825,
-    "wof:lastmodified":1566592546,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haji Bal",
     "wof:parent_id":1108692125,
     "wof:placetype":"locality",

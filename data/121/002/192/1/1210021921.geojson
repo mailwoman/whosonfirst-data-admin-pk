@@ -26,6 +26,12 @@
     "lbl:bbox":"72.2129,31.36863,72.2529,31.40863",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8379587235152: \"29a57417-038f-4fee-bc7d-2a45e10d0b4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1177057
+        "gn:id":1177057,
+        "ovtr:id":"29a57417-038f-4fee-bc7d-2a45e10d0b4f"
     },
     "wof:country":"PK",
     "wof:geomhash":"2b7b41e4e3e1c7642bfe249793e2a86b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1210021921,
-    "wof:lastmodified":1566589426,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hasan Khan",
     "wof:parent_id":1108692223,
     "wof:placetype":"locality",

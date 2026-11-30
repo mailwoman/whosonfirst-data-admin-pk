@@ -26,6 +26,12 @@
     "lbl:bbox":"73.26697,32.13006,73.30697,32.17006",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8052947286892: \"87044db7-35ec-450d-971c-fdc0cd153491\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7326449
+        "gn:id":7326449,
+        "ovtr:id":"87044db7-35ec-450d-971c-fdc0cd153491"
     },
     "wof:country":"PK",
     "wof:geomhash":"49864d917d99084bfed015a1ae7a1fc5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276799703,
-    "wof:lastmodified":1566587654,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fattuwala",
     "wof:parent_id":1108692293,
     "wof:placetype":"locality",

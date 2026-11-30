@@ -26,6 +26,12 @@
     "lbl:bbox":"72.43668,33.50115,72.47668,33.54115",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8466360123543: \"469c83fe-9b8e-4eed-b44c-41c16b3e9310\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1340687
+        "gn:id":1340687,
+        "ovtr:id":"469c83fe-9b8e-4eed-b44c-41c16b3e9310"
     },
     "wof:country":"PK",
     "wof:geomhash":"0a2d30702c2516ab92ede78e71141910",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259588645,
-    "wof:lastmodified":1566593851,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Ghebe",
     "wof:parent_id":1108692119,
     "wof:placetype":"locality",

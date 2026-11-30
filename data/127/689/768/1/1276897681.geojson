@@ -26,6 +26,12 @@
     "lbl:bbox":"73.44166,32.03756,73.48166,32.07756",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8809425944136: \"931465c8-90f3-4f83-9ceb-263c4a308262\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1167057
+        "gn:id":1167057,
+        "ovtr:id":"931465c8-90f3-4f83-9ceb-263c4a308262"
     },
     "wof:country":"PK",
     "wof:geomhash":"43966b0faae93bdd3e8ca8f115e34065",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276897681,
-    "wof:lastmodified":1566586927,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rasulpur Tarar",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

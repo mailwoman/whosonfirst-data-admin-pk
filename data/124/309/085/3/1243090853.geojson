@@ -26,6 +26,12 @@
     "lbl:bbox":"74.20111,32.44326,74.24111,32.48326",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8546781707473: \"912e17ba-65dc-4f8a-a82a-d032ed858875\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11452204
+        "gn:id":11452204,
+        "ovtr:id":"912e17ba-65dc-4f8a-a82a-d032ed858875"
     },
     "wof:country":"PK",
     "wof:geomhash":"f877dc9b6baefb6b6d662a8d016a29ca",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243090853,
-    "wof:lastmodified":1566591961,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kot Haya",
     "wof:parent_id":1108692381,
     "wof:placetype":"locality",

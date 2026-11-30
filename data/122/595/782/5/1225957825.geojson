@@ -26,6 +26,12 @@
     "lbl:bbox":"69.80456,32.60709,69.84456,32.64709",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8164041903973: \"85500c14-b9a7-43c9-a3dc-2b4c4cda71e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1426144
+        "gn:id":1426144,
+        "ovtr:id":"85500c14-b9a7-43c9-a3dc-2b4c4cda71e3"
     },
     "wof:country":"PK",
     "wof:geomhash":"a0daa714fef015f0e52088a6e30381b4",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1225957825,
-    "wof:lastmodified":1566594109,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bahadur Khel",
     "wof:parent_id":1108692389,
     "wof:placetype":"locality",

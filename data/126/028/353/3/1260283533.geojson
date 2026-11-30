@@ -26,6 +26,12 @@
     "lbl:bbox":"74.24345,31.00442,74.28345,31.04442",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8535845659585: \"3ab2c66a-bec8-4b94-88f8-b484f7eb5d69\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1331673
+        "gn:id":1331673,
+        "ovtr:id":"3ab2c66a-bec8-4b94-88f8-b484f7eb5d69"
     },
     "wof:country":"PK",
     "wof:geomhash":"967b7a835901a5d318b3f870db561389",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260283533,
-    "wof:lastmodified":1566590055,
+    "wof:lastmodified":1796066469,
     "wof:name":"Harike Naui",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

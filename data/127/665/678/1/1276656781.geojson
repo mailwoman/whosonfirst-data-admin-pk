@@ -26,6 +26,12 @@
     "lbl:bbox":"73.63954,31.56669,73.67954,31.60669",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8958705631232: \"73c46585-946f-4bd8-95c8-4b6f1c3d4bc9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1419786
+        "gn:id":1419786,
+        "ovtr:id":"73c46585-946f-4bd8-95c8-4b6f1c3d4bc9"
     },
     "wof:country":"PK",
     "wof:geomhash":"e96f556a9cf4c74505127470adb291ab",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276656781,
-    "wof:lastmodified":1566587823,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qila Shabdeo Singh",
     "wof:parent_id":1108692323,
     "wof:placetype":"locality",

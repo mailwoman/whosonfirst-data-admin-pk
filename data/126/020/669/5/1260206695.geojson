@@ -26,6 +26,12 @@
     "lbl:bbox":"70.54734,29.57192,70.58734,29.61192",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8186110233344: \"dfc0d24f-e784-419c-b6b9-65d54e5310ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7329597
+        "gn:id":7329597,
+        "ovtr:id":"dfc0d24f-e784-419c-b6b9-65d54e5310ea"
     },
     "wof:country":"PK",
     "wof:geomhash":"8a25e117aee733a62d5de0f9ebed5701",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260206695,
-    "wof:lastmodified":1566589906,
+    "wof:lastmodified":1796066469,
     "wof:name":"Machhiwala",
     "wof:parent_id":1108692359,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"74.04733,31.7512,74.08733,31.7912",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8228501527339: \"f3f5d4cc-a5a9-4c78-9c00-c5cbffd8f253\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1171270
+        "gn:id":1171270,
+        "ovtr:id":"f3f5d4cc-a5a9-4c78-9c00-c5cbffd8f253"
     },
     "wof:country":"PK",
     "wof:geomhash":"92990768ed814f779a2fc99e13f2b559",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1277079931,
-    "wof:lastmodified":1566586660,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mallian Kalan",
     "wof:parent_id":1108692377,
     "wof:placetype":"locality",

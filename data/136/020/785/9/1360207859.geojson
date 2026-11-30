@@ -26,6 +26,12 @@
     "lbl:bbox":"74.03648,31.06694,74.07648,31.10694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8759878270427: \"4acdfa31-0166-45b5-bacd-699890fc61de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11520633
+        "gn:id":11520633,
+        "ovtr:id":"4acdfa31-0166-45b5-bacd-699890fc61de"
     },
     "wof:country":"PK",
     "wof:geomhash":"7ce913160b99043f9d1bedfe8a8a2fe7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360207859,
-    "wof:lastmodified":1566591190,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jorian Khuian",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

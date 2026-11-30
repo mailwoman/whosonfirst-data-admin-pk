@@ -26,6 +26,12 @@
     "lbl:bbox":"73.81925,32.94234,73.85925,32.98234",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8400107768668: \"b65e652b-0207-49bb-a775-7c7200a2c9db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1180660
+        "gn:id":1180660,
+        "ovtr:id":"b65e652b-0207-49bb-a775-7c7200a2c9db"
     },
     "wof:country":"PK",
     "wof:geomhash":"3d73b94b898b5183974a43872988d138",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259806925,
-    "wof:lastmodified":1566593951,
+    "wof:lastmodified":1796066469,
     "wof:name":"Damu Chak",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

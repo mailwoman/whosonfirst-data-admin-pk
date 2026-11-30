@@ -26,6 +26,12 @@
     "lbl:bbox":"73.86048,32.18743,73.90048,32.22743",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8485031494292: \"dff65ceb-3008-4659-94aa-91a10ec5a56e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1173284
+        "gn:id":1173284,
+        "ovtr:id":"dff65ceb-3008-4659-94aa-91a10ec5a56e"
     },
     "wof:country":"PK",
     "wof:geomhash":"214dcf116d69f37941a0be2e40f15292",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276340531,
-    "wof:lastmodified":1566587138,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kot Fazia",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

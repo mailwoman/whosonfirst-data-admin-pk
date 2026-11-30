@@ -26,6 +26,12 @@
     "lbl:bbox":"70.87711,32.96127,70.91711,33.00127",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8545516146590: \"b98b7884-7227-429c-ae6f-f67f5260165b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1334660
+        "gn:id":1334660,
+        "ovtr:id":"b98b7884-7227-429c-ae6f-f67f5260165b"
     },
     "wof:country":"PK",
     "wof:geomhash":"7c64815d5cf3077af6b0835577d8fa33",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310012661,
-    "wof:lastmodified":1566590585,
+    "wof:lastmodified":1796066469,
     "wof:name":"Miri Khel",
     "wof:parent_id":1108692137,
     "wof:placetype":"locality",

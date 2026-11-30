@@ -26,6 +26,12 @@
     "lbl:bbox":"71.59971,35.98823,71.63971,36.02823",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8924705343999: \"33aa082f-ee81-45c8-8ab1-c819006f971d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10999679
+        "gn:id":10999679,
+        "ovtr:id":"33aa082f-ee81-45c8-8ab1-c819006f971d"
     },
     "wof:country":"PK",
     "wof:geomhash":"dee14ee7bd3a914066efa96ba021c52c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276234639,
-    "wof:lastmodified":1566587535,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maizhigram",
     "wof:parent_id":1108692157,
     "wof:placetype":"locality",

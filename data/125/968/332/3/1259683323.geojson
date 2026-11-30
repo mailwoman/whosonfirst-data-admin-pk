@@ -26,6 +26,12 @@
     "lbl:bbox":"71.90712,32.41829,71.94712,32.45829",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8633699784522: \"c19fd264-bb89-4e32-8da1-11b2e9b0d050\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1404327
+        "gn:id":1404327,
+        "ovtr:id":"c19fd264-bb89-4e32-8da1-11b2e9b0d050"
     },
     "wof:country":"PK",
     "wof:geomhash":"e4e31d0691bd65641cd79d53b1b4076e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259683323,
-    "wof:lastmodified":1566593715,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dewali",
     "wof:parent_id":1108692251,
     "wof:placetype":"locality",

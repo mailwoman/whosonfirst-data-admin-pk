@@ -26,6 +26,12 @@
     "lbl:bbox":"74.08216,31.24828,74.12216,31.28828",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8558471558829: \"cdb04bea-f6e3-48a4-b21e-e1955e33d211\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1330612
+        "gn:id":1330612,
+        "ovtr:id":"cdb04bea-f6e3-48a4-b21e-e1955e33d211"
     },
     "wof:country":"PK",
     "wof:geomhash":"31613ea6a3a7431a4db27b95f90662a4",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276986025,
-    "wof:lastmodified":1566587860,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tatab Sarae",
     "wof:parent_id":1108692239,
     "wof:placetype":"locality",

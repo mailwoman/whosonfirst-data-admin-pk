@@ -26,6 +26,12 @@
     "lbl:bbox":"73.39777,32.5934,73.43777,32.6334",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8047105758456: \"4613c2f7-4291-4d14-9c45-8c25a1719937\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1371279
+        "gn:id":1371279,
+        "ovtr:id":"4613c2f7-4291-4d14-9c45-8c25a1719937"
     },
     "wof:country":"PK",
     "wof:geomhash":"68660f1cc0d543346d1f98dd8b7efb31",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276334023,
-    "wof:lastmodified":1566587112,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Dwarka",
     "wof:parent_id":1108692293,
     "wof:placetype":"locality",

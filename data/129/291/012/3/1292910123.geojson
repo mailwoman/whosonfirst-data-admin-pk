@@ -26,6 +26,12 @@
     "lbl:bbox":"72.74008,34.03792,72.78008,34.07792",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8323525547496: \"7957da1c-4305-4d20-aea1-292f63cad387\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1378944
+        "gn:id":1378944,
+        "ovtr:id":"7957da1c-4305-4d20-aea1-292f63cad387"
     },
     "wof:country":"PK",
     "wof:geomhash":"24231275b4172e8eb75cecec5c111a3a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1292910123,
-    "wof:lastmodified":1566585954,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chauntrai",
     "wof:parent_id":1108692205,
     "wof:placetype":"locality",

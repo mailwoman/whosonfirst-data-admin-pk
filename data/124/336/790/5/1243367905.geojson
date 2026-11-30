@@ -26,6 +26,12 @@
     "lbl:bbox":"69.35417,27.85466,69.39417,27.89466",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8383919079144: \"b8c4fc7f-fdac-4f73-b70b-c584d6b51cd4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1170204
+        "gn:id":1170204,
+        "ovtr:id":"b8c4fc7f-fdac-4f73-b70b-c584d6b51cd4"
     },
     "wof:country":"PK",
     "wof:geomhash":"a8da6c7bb593844d65f8f6b510f41734",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243367905,
-    "wof:lastmodified":1566591887,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mithi Goth",
     "wof:parent_id":1108692191,
     "wof:placetype":"locality",

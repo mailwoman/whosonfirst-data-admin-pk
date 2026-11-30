@@ -26,6 +26,12 @@
     "lbl:bbox":"72.28236,33.46682,72.32236,33.50682",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8054549371945: \"8b596257-db60-43e7-8b21-905edd1f3e61\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1169131
+        "gn:id":1169131,
+        "ovtr:id":"8b596257-db60-43e7-8b21-905edd1f3e61"
     },
     "wof:country":"PK",
     "wof:geomhash":"addd25ad6a05ce2c1308abe27c0224bc",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293395501,
-    "wof:lastmodified":1566585171,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nouthain",
     "wof:parent_id":1108692119,
     "wof:placetype":"locality",

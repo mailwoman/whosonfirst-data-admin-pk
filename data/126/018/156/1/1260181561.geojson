@@ -26,6 +26,12 @@
     "lbl:bbox":"72.95426,31.0236,72.99426,31.0636",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8193037030528: \"afda35bc-fc2a-48c6-b225-75f7ec432956\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1167199
+        "gn:id":1167199,
+        "ovtr:id":"afda35bc-fc2a-48c6-b225-75f7ec432956"
     },
     "wof:country":"PK",
     "wof:geomhash":"6f214d24426462d39ab4732429329447",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260181561,
-    "wof:lastmodified":1566589943,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Four Hundred Seventy-one Gugera Branch",
     "wof:parent_id":1108692169,
     "wof:placetype":"locality",

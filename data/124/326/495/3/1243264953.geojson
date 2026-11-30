@@ -26,6 +26,12 @@
     "lbl:bbox":"72.90826,36.722,72.94826,36.762",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8679203095032: \"edee3021-7fb1-4d96-b072-1b9e4a240ea0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7457785
+        "gn:id":7457785,
+        "ovtr:id":"edee3021-7fb1-4d96-b072-1b9e4a240ea0"
     },
     "wof:country":"PK",
     "wof:geomhash":"d7bb5694b3e1838c987f36713d9c1797",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243264953,
-    "wof:lastmodified":1566593135,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yushkist",
     "wof:parent_id":1108692157,
     "wof:placetype":"locality",

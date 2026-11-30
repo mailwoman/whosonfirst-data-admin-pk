@@ -26,6 +26,12 @@
     "lbl:bbox":"74.18141,32.56406,74.22141,32.60406",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8066918834914: \"8e42bb9f-fd3e-4ef5-ab22-f8709a43f674\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11450556
+        "gn:id":11450556,
+        "ovtr:id":"8e42bb9f-fd3e-4ef5-ab22-f8709a43f674"
     },
     "wof:country":"PK",
     "wof:geomhash":"00f2473263a4f167eb6da780e8e760cc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310405383,
-    "wof:lastmodified":1566590382,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sohil Khurd",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

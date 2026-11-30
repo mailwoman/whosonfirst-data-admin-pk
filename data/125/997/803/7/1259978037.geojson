@@ -26,6 +26,12 @@
     "lbl:bbox":"68.4962,25.36121,68.5362,25.40121",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8648462689422: \"263a9086-cad8-48ea-96d8-33eff821f52c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1163950
+        "gn:id":1163950,
+        "ovtr:id":"263a9086-cad8-48ea-96d8-33eff821f52c"
     },
     "wof:country":"PK",
     "wof:geomhash":"11ed4aefce5f9f9b759c042a629bbace",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259978037,
-    "wof:lastmodified":1566593330,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tando Qaisar",
     "wof:parent_id":1108692211,
     "wof:placetype":"locality",

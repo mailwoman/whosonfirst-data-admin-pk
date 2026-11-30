@@ -26,6 +26,12 @@
     "lbl:bbox":"76.15376,34.8275,76.19376,34.8675",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8018790549559: \"7eb6ca5e-b3d5-48e0-8e14-2b41c4050eba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11538611
+        "gn:id":11538611,
+        "ovtr:id":"7eb6ca5e-b3d5-48e0-8e14-2b41c4050eba"
     },
     "wof:country":"PK",
     "wof:geomhash":"0406ba7686420bb98d60b21a5afc0018",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1360204877,
-    "wof:lastmodified":1566591198,
+    "wof:lastmodified":1796066469,
     "wof:name":"Toluling",
     "wof:parent_id":1108692133,
     "wof:placetype":"locality",

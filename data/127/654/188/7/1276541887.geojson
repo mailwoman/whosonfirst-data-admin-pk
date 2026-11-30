@@ -26,6 +26,12 @@
     "lbl:bbox":"68.5335,27.53714,68.5735,27.57714",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8303173382352: \"190c8e9f-6a01-4fa8-a9ed-027fb2768abb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1184852
+        "gn:id":1184852,
+        "ovtr:id":"190c8e9f-6a01-4fa8-a9ed-027fb2768abb"
     },
     "wof:country":"PK",
     "wof:geomhash":"dd6e56a3bb752c38a2c24a297487fcb1",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276541887,
-    "wof:lastmodified":1566587939,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahmadpur",
     "wof:parent_id":1108692245,
     "wof:placetype":"locality",

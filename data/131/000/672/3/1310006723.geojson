@@ -26,6 +26,12 @@
     "lbl:bbox":"70.59786,32.47139,70.63786,32.51139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8583239977968: \"9abec307-350c-4a31-b37d-eecf003e9fec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1168637
+        "gn:id":1168637,
+        "ovtr:id":"9abec307-350c-4a31-b37d-eecf003e9fec"
     },
     "wof:country":"PK",
     "wof:geomhash":"a28e87e9e97849db0e9470b2948c5011",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310006723,
-    "wof:lastmodified":1566590407,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pahar Khel",
     "wof:parent_id":1108692275,
     "wof:placetype":"locality",

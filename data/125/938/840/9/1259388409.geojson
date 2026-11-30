@@ -26,6 +26,12 @@
     "lbl:bbox":"73.11947,32.47032,73.15947,32.51032",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8397022369355: \"f1474524-ed42-415d-971d-c60156a81708\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1177637
+        "gn:id":1177637,
+        "ovtr:id":"f1474524-ed42-415d-971d-c60156a81708"
     },
     "wof:country":"PK",
     "wof:geomhash":"c1c1ec8e4e80ae5e2c35a69e73e0abff",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259388409,
-    "wof:lastmodified":1566593210,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gulabpur",
     "wof:parent_id":1108692367,
     "wof:placetype":"locality",

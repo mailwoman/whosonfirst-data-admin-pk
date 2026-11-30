@@ -26,6 +26,12 @@
     "lbl:bbox":"73.81545,32.46125,73.85545,32.50125",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8433739657960: \"0827dc90-41ce-46bb-8bd6-8260ff11fca6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1174978
+        "gn:id":1174978,
+        "ovtr:id":"0827dc90-41ce-46bb-8bd6-8260ff11fca6"
     },
     "wof:country":"PK",
     "wof:geomhash":"d7b43e643a8a1e702d18bb1408c194a0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344256699,
-    "wof:lastmodified":1566583518,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kang Chanan",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

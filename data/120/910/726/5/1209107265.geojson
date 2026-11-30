@@ -26,6 +26,12 @@
     "lbl:bbox":"71.96243,34.24144,72.00243,34.28144",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8294902423212: \"7b28baa3-1b22-4c3d-9815-b6b3fde8efc7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1449523
+        "gn:id":1449523,
+        "ovtr:id":"7b28baa3-1b22-4c3d-9815-b6b3fde8efc7"
     },
     "wof:country":"PK",
     "wof:geomhash":"552a091231755e20c4cf3abed6170a1f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209107265,
-    "wof:lastmodified":1566589247,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khatam Jan Kalle",
     "wof:parent_id":1108692299,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"73.95478,31.92268,73.99478,31.96268",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8227392226205: \"a5b53986-a085-4a6b-a481-6ffb3d8e251c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1331126
+        "gn:id":1331126,
+        "ovtr:id":"a5b53986-a085-4a6b-a481-6ffb3d8e251c"
     },
     "wof:country":"PK",
     "wof:geomhash":"083e1fb323aeb6d9e9d90d26eefc5a66",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293612463,
-    "wof:lastmodified":1566585645,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mata Virkan",
     "wof:parent_id":1108692195,
     "wof:placetype":"locality",

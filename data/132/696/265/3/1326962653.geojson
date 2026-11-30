@@ -26,6 +26,12 @@
     "lbl:bbox":"73.75481,32.43386,73.79481,32.47386",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8940747342638: \"8ae99d92-8aa4-4145-9b9e-f489dce8491a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1172928
+        "gn:id":1172928,
+        "ovtr:id":"8ae99d92-8aa4-4145-9b9e-f489dce8491a"
     },
     "wof:country":"PK",
     "wof:geomhash":"bff743f54389f3a74d5742243806388a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326962653,
-    "wof:lastmodified":1566582993,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kot Phul Shah",
     "wof:parent_id":1108692293,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"75.246,32.20194,75.286,32.24194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8912709890889: \"cc05e3b2-bcd7-4eee-bee7-5cd7cf8e57e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1171580
+        "gn:id":1171580,
+        "ovtr:id":"cc05e3b2-bcd7-4eee-bee7-5cd7cf8e57e2"
     },
     "wof:country":"PK",
     "wof:geomhash":"c32583ac5e14f0d448ffe68daa168722",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310506971,
-    "wof:lastmodified":1566590912,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahitpur",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

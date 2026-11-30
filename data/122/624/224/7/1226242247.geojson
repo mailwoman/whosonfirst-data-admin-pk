@@ -26,6 +26,12 @@
     "lbl:bbox":"72.30603,32.04824,72.34603,32.08824",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8510882053513: \"89b17e8d-7eea-4569-a2cb-0a309121665a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1163497
+        "gn:id":1163497,
+        "ovtr:id":"89b17e8d-7eea-4569-a2cb-0a309121665a"
     },
     "wof:country":"PK",
     "wof:geomhash":"a647a4be370533cf011931d532d7c5fe",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226242247,
-    "wof:lastmodified":1566594819,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thatti Lambi",
     "wof:parent_id":1108692251,
     "wof:placetype":"locality",

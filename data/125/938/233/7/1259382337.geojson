@@ -26,6 +26,12 @@
     "lbl:bbox":"73.56502,31.97108,73.60502,32.01108",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8063395001409: \"01b38dc0-78ef-43ea-94a7-e5aa686ca0da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1181505
+        "gn:id":1181505,
+        "ovtr:id":"01b38dc0-78ef-43ea-94a7-e5aa686ca0da"
     },
     "wof:country":"PK",
     "wof:geomhash":"895771726aed9c74e00d5f0c167f4dc7",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259382337,
-    "wof:lastmodified":1566593185,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chhanni Churera",
     "wof:parent_id":1108692201,
     "wof:placetype":"locality",

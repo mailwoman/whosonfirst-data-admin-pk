@@ -26,6 +26,12 @@
     "lbl:bbox":"74.02361,32.85725,74.06361,32.89725",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8527312662562: \"df9cd0a1-3ba4-43b2-b8b2-decdde7e30cd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1371642
+        "gn:id":1371642,
+        "ovtr:id":"df9cd0a1-3ba4-43b2-b8b2-decdde7e30cd"
     },
     "wof:country":"PK",
     "wof:geomhash":"fab4f1fe9612f6b85dc375bcf24e0edd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226347807,
-    "wof:lastmodified":1566594418,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Loharan",
     "wof:parent_id":1108692197,
     "wof:placetype":"locality",

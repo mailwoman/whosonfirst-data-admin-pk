@@ -26,6 +26,12 @@
     "lbl:bbox":"75.07549,32.112,75.11549,32.152",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036775288263: \"54128d4e-1f86-45d9-9899-5a34d6bc59c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1171126
+        "gn:id":1171126,
+        "ovtr:id":"54128d4e-1f86-45d9-9899-5a34d6bc59c1"
     },
     "wof:country":"PK",
     "wof:geomhash":"f98ddffed94f41a9658e71e4316759b6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293023947,
-    "wof:lastmodified":1566585941,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mandiala Khurd",
     "wof:parent_id":1108692325,
     "wof:placetype":"locality",

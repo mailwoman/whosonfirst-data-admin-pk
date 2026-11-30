@@ -26,6 +26,12 @@
     "lbl:bbox":"72.97614,33.22318,73.01614,33.26318",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8906963920814: \"96ef4ca9-1566-4c13-9452-490574d4cb86\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1341412
+        "gn:id":1341412,
+        "ovtr:id":"96ef4ca9-1566-4c13-9452-490574d4cb86"
     },
     "wof:country":"PK",
     "wof:geomhash":"55fd963bf3fea7a477fb21f6b32cd3c5",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260181777,
-    "wof:lastmodified":1566590000,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhok Ghazian",
     "wof:parent_id":1108692361,
     "wof:placetype":"locality",

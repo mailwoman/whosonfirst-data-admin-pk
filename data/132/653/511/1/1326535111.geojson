@@ -26,6 +26,12 @@
     "lbl:bbox":"72.78142,30.66513,72.82142,30.70513",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8259853644689: \"5114b344-170c-40e4-a410-d407b6787e1b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1182138
+        "gn:id":1182138,
+        "ovtr:id":"5114b344-170c-40e4-a410-d407b6787e1b"
     },
     "wof:country":"PK",
     "wof:geomhash":"d1e74e03ce369823d936956d407954fa",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326535111,
-    "wof:lastmodified":1566583061,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banga Bahawal",
     "wof:parent_id":1108692169,
     "wof:placetype":"locality",

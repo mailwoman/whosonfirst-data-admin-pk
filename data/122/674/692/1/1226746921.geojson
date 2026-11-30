@@ -26,6 +26,12 @@
     "lbl:bbox":"74.43,32.49389,74.47,32.53389",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8781849770525: \"caa4bad8-1689-46e2-868c-610469408f03\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1386680
+        "gn:id":1386680,
+        "ovtr:id":"caa4bad8-1689-46e2-868c-610469408f03"
     },
     "wof:country":"PK",
     "wof:geomhash":"32cc3e9d1216179f0746ed511061e107",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226746921,
-    "wof:lastmodified":1566594270,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jaurian Khurd",
     "wof:parent_id":1108692381,
     "wof:placetype":"locality",

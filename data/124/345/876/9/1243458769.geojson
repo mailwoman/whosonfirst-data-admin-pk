@@ -26,6 +26,12 @@
     "lbl:bbox":"69.51393,28.12206,69.55393,28.16206",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8751054866343: \"d8b24a64-03c6-43be-8f96-89560f43949a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1401311
+        "gn:id":1401311,
+        "ovtr:id":"d8b24a64-03c6-43be-8f96-89560f43949a"
     },
     "wof:country":"PK",
     "wof:geomhash":"cee8f439f0ee41b0ba3b6104aafe4fe0",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243458769,
-    "wof:lastmodified":1566592954,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dring Chacher",
     "wof:parent_id":1108692357,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"68.07037,28.35549,68.11037,28.39549",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8263718576901: \"df48076f-ac19-4c5a-bb7c-46e2d1273fc6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7371835
+        "gn:id":7371835,
+        "ovtr:id":"df48076f-ac19-4c5a-bb7c-46e2d1273fc6"
     },
     "wof:country":"PK",
     "wof:geomhash":"a6a40b72420311f03a05ed19e302b442",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276764655,
-    "wof:lastmodified":1566587430,
+    "wof:lastmodified":1796066469,
     "wof:name":"Behrom Khan Balaidi",
     "wof:parent_id":1108692217,
     "wof:placetype":"locality",

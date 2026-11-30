@@ -26,6 +26,12 @@
     "lbl:bbox":"67.2748,24.84725,67.3148,24.88725",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8265848516423: \"262802be-8aed-4ce9-a885-96daa7c17323\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11120966
+        "gn:id":11120966,
+        "ovtr:id":"262802be-8aed-4ce9-a885-96daa7c17323"
     },
     "wof:country":"PK",
     "wof:geomhash":"3f094d996b041a0ef3cc76422a7f3806",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293776869,
-    "wof:lastmodified":1566585360,
+    "wof:lastmodified":1796066469,
     "wof:name":"Razakabad",
     "wof:parent_id":1108692233,
     "wof:placetype":"locality",

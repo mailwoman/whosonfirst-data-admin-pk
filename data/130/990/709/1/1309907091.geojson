@@ -26,6 +26,12 @@
     "lbl:bbox":"72.355,34.13,72.395,34.17",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8029137264238: \"1eeaf339-5131-457c-84b1-b1f345f3fb5e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1385017
+        "gn:id":1385017,
+        "ovtr:id":"1eeaf339-5131-457c-84b1-b1f345f3fb5e"
     },
     "wof:country":"PK",
     "wof:geomhash":"f8eca5311d9d7cc502d6f4526ccd3f3c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309907091,
-    "wof:lastmodified":1566591444,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sahdat Khan Kili",
     "wof:parent_id":1108692397,
     "wof:placetype":"locality",

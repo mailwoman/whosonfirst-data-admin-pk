@@ -26,6 +26,12 @@
     "lbl:bbox":"67.11321,25.00732,67.15321,25.04732",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8723199419183: \"06a61eeb-cf84-450f-99a6-0da92dfd4f6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":0,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7045976
+        "gn:id":7045976,
+        "ovtr:id":"06a61eeb-cf84-450f-99a6-0da92dfd4f6f"
     },
     "wof:country":"PK",
     "wof:geomhash":"407b9805c6dab4062a9229dc6cc535a5",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242575947,
-    "wof:lastmodified":1660245008,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghulshan-e-Maymar",
     "wof:parent_id":1108692233,
     "wof:placetype":"locality",

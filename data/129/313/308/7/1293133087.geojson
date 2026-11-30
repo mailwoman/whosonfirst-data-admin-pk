@@ -26,6 +26,12 @@
     "lbl:bbox":"71.57264,32.6899,71.61264,32.7299",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8867183618277: \"a93386c1-0a96-4204-b5a9-b3053ddd6177\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1333617
+        "gn:id":1333617,
+        "ovtr:id":"a93386c1-0a96-4204-b5a9-b3053ddd6177"
     },
     "wof:country":"PK",
     "wof:geomhash":"887f15974583178dfa0abddc2f4a2e66",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293133087,
-    "wof:lastmodified":1566585592,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chah Khalilwala",
     "wof:parent_id":1108692305,
     "wof:placetype":"locality",

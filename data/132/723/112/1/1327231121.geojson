@@ -26,6 +26,12 @@
     "lbl:bbox":"73.34993,30.30722,73.38993,30.34722",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8272159287600: \"55f3083a-bd9c-42e0-9080-468ef2343b89\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11543725
+        "gn:id":11543725,
+        "ovtr:id":"55f3083a-bd9c-42e0-9080-468ef2343b89"
     },
     "wof:country":"PK",
     "wof:geomhash":"a1e8470fc1e1ff9e2fe3336bc9d46ec8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327231121,
-    "wof:lastmodified":1566582115,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kot Khuda Bakhsh",
     "wof:parent_id":1108692343,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"73.79078,30.79451,73.83078,30.83451",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8214185202470: \"41e40389-4ca5-449a-95be-178998ff59fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11544414
+        "gn:id":11544414,
+        "ovtr:id":"41e40389-4ca5-449a-95be-178998ff59fd"
     },
     "wof:country":"PK",
     "wof:geomhash":"9d5589a7932a60e3acd83cc9a9191c20",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209821075,
-    "wof:lastmodified":1566588684,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chak Seventeen D",
     "wof:parent_id":1108692339,
     "wof:placetype":"locality",

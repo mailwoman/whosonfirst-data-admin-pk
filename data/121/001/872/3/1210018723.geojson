@@ -26,6 +26,12 @@
     "lbl:bbox":"68.28782,28.40838,68.32782,28.44838",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8931926521517: \"cd9c1ece-e761-4978-beee-665181974d89\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11146480
+        "gn:id":11146480,
+        "ovtr:id":"cd9c1ece-e761-4978-beee-665181974d89"
     },
     "wof:country":"PK",
     "wof:geomhash":"77cec01d70512d6fd5b85415b10d4b1c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1210018723,
-    "wof:lastmodified":1566589379,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goth Muhamad Bakhsh",
     "wof:parent_id":1108692217,
     "wof:placetype":"locality",

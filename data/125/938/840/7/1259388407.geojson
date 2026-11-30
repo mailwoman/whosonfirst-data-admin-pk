@@ -26,6 +26,12 @@
     "lbl:bbox":"72.27968,32.92112,72.31968,32.96112",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8484264748808: \"c56ca883-75bc-4154-9abd-00b956837c7b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1172808
+        "gn:id":1172808,
+        "ovtr:id":"c56ca883-75bc-4154-9abd-00b956837c7b"
     },
     "wof:country":"PK",
     "wof:geomhash":"7daba948d62f1a14efd19159f542a68d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259388407,
-    "wof:lastmodified":1566593210,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kufri",
     "wof:parent_id":1108692149,
     "wof:placetype":"locality",
